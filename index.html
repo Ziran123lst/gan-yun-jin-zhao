@@ -389,6 +389,9 @@ strong{color:var(--cinnabar);font-weight:600}
   backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);
   box-shadow:0 22px 60px rgba(60,110,160,.20),inset 0 1px 0 rgba(255,255,255,.98),
     inset 0 -1px 0 rgba(120,160,200,.10)}
+/* 面板内波浪缓慢流动（仅移动第一层波浪，蜂窝与渐变保持不动） */
+.s-glass .site .body::before{animation:panelWaveFlow 13s ease-in-out infinite alternate}
+@keyframes panelWaveFlow{from{background-position:0 0,0 0,0 0}to{background-position:-447px 0,0 0,0 0}}
 .s-glass .site .body::after{content:"";position:absolute;z-index:-1;
   inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);border-radius:20px;pointer-events:none;overflow:hidden;
   background:
@@ -413,6 +416,10 @@ strong{color:var(--cinnabar);font-weight:600}
 
 /* 霓虹装饰层 */
 .neon-ray{position:absolute;pointer-events:none;mix-blend-mode:screen}
+/* 波浪横向流动：往复平移，营造水波荡漾感 */
+.deco .neon-ray use[href="#streaks"]{animation:waveFlow 9s ease-in-out infinite alternate}
+.deco .neon-ray~.neon-ray use[href="#streaks"]{animation-duration:11.5s;animation-delay:-3s;animation-direction:alternate-reverse}
+@keyframes waveFlow{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
 .hexfield{position:absolute;pointer-events:none;opacity:.5}
 /* 玻璃卡 */
 .gcard{position:relative;border-radius:16px;overflow:hidden;
@@ -593,7 +600,8 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 /* ══════════════════════════════════════════════════════════════
    19 · 轉場 · 每頁一套（依目標頁 data-trans 選用）
    ══════════════════════════════════════════════════════════════ */
-.fx{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
+.fx{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;transition:opacity .25s ease}
+.fx.fade-out{opacity:0}
 .fx>*,.fx div,.fx span,.fx svg,.fx path{position:absolute}
 .fx>*{inset:0}
 
@@ -702,43 +710,35 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   100%{opacity:0;transform:scale(1.7)}}
 @keyframes curOpen{to{opacity:0;transform:scale(1.06)}}
 
-/* ── 飛鳥掠過轉場 ── */
-.f-birds{background:linear-gradient(180deg,rgba(250,244,230,0),rgba(238,226,200,.0))}
-.f-birds .wash{left:-6%;right:-6%;top:-20%;height:140%;
-  background:linear-gradient(105deg,rgba(46,32,18,.92) 0%,rgba(60,44,26,.96) 34%,rgba(36,24,14,.98) 62%,rgba(52,38,22,.94) 100%);
-  transform:translateX(-110%);animation:bwWash 1.2s cubic-bezier(.45,0,.3,1) forwards}
-@keyframes bwWash{0%{transform:translateX(-110%)}34%{transform:translateX(0)}64%{transform:translateX(0)}100%{transform:translateX(110%)}}
-.f-birds .flock{inset:0}
-.f-birds .b{position:absolute;width:clamp(96px,12vw,200px);height:auto;color:#F4E6C8;opacity:.95;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4))}
-.f-birds .b .wl{transform-origin:60px 40px;animation:bwWingL .34s ease-in-out infinite}
-.f-birds .b .wr{transform-origin:60px 40px;animation:bwWingR .34s ease-in-out infinite}
-@keyframes bwWingL{0%,100%{transform:rotate(0)}50%{transform:rotate(-26deg)}}
-@keyframes bwWingR{0%,100%{transform:rotate(0)}50%{transform:rotate(26deg)}}
-.f-birds .b1{left:-14%;top:22%;animation:bwFly1 1s linear .08s forwards}
-.f-birds .b2{left:-18%;top:38%;width:clamp(52px,6vw,100px);opacity:.72;animation:bwFly2 .95s linear .14s forwards}
-.f-birds .b3{left:-16%;top:14%;width:clamp(44px,5vw,84px);opacity:.6;animation:bwFly1 1.05s linear .2s forwards}
-.f-birds .b4{left:-20%;top:52%;width:clamp(40px,4.5vw,72px);opacity:.5;animation:bwFly2 1s linear .24s forwards}
-@keyframes bwFly1{0%{transform:translateX(0) translateY(0)}100%{transform:translateX(135vw) translateY(-9vh)}}
-@keyframes bwFly2{0%{transform:translateX(0) translateY(0)}100%{transform:translateX(132vw) translateY(7vh)}}
-.f-birds .hint{left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--kai);
-  font-size:clamp(14px,1.4vw,22px);letter-spacing:.5em;color:rgba(255,240,210,.98);text-shadow:0 2px 16px rgba(0,0,0,.6);opacity:0;
-  animation:bwHint 1.2s ease forwards}
-@keyframes bwHint{0%{opacity:0}35%{opacity:1}70%{opacity:1}100%{opacity:0}}
-
-/* ── 動車開過轉場 ── */
-.f-train{background:linear-gradient(180deg,rgba(10,40,70,.0),rgba(10,40,70,.12))}
-.f-train .speed{inset:0;opacity:0;
-  background:repeating-linear-gradient(96deg,transparent 0 40px,rgba(120,200,250,.28) 40px 43px,transparent 43px 90px);
-  animation:trSpeed .8s linear forwards}
-@keyframes trSpeed{0%{opacity:0;transform:translateX(0)}20%{opacity:.7}100%{opacity:0;transform:translateX(-30%)}}
-.f-train .body{left:0;top:50%;width:100%;height:clamp(200px,40vh,420px);margin-top:calc(clamp(200px,40vh,420px)/-2);
-  transform:translateX(105%);animation:trPass 1.15s cubic-bezier(.4,0,.5,1) forwards}
-.f-train .body svg{width:100%;height:100%;color:#2A7FC4;filter:drop-shadow(0 12px 26px rgba(0,20,40,.45))}
-@keyframes trPass{0%{transform:translateX(105%)}52%{transform:translateX(0)}100%{transform:translateX(-105%)}}
-.f-train .glint{left:0;right:0;top:50%;height:clamp(200px,40vh,420px);margin-top:calc(clamp(200px,40vh,420px)/-2);
-  background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);opacity:0;
-  animation:trGlint .9s ease .18s forwards}
-@keyframes trGlint{0%{opacity:0;transform:translateX(40%)}50%{opacity:.6}100%{opacity:0;transform:translateX(-40%)}}
+/* ── 城市藍圖轉場（規劃展示中心 · 沙盤線框升起 + 掃描光束） ── */
+.f-cbp{background:radial-gradient(120% 100% at 50% 42%,#0E3450 0%,#061A2C 58%,#030C16 100%)}
+.f-cbp .cbp-grid{inset:-20%;opacity:0;
+  background-image:linear-gradient(rgba(80,200,230,.22) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(80,200,230,.22) 1px,transparent 1px);
+  background-size:5.2% 6.4%;transform:perspective(780px) rotateX(62deg) scale(1.25);
+  transform-origin:50% 76%;animation:cbpGrid .7s var(--ease) .04s forwards,cbpGridOut .4s ease 1.02s forwards}
+@keyframes cbpGrid{to{opacity:.85}}
+@keyframes cbpGridOut{to{opacity:.12}}
+.f-cbp .cbp-city{left:0;right:0;bottom:20%;height:56%;opacity:.98}
+.f-cbp .cbp-city .tw{position:absolute;bottom:0;background:linear-gradient(180deg,rgba(120,224,240,.85),rgba(20,90,130,.55));
+  border:1px solid rgba(150,235,250,.85);border-bottom:0;transform:scaleY(0);transform-origin:bottom;
+  box-shadow:0 0 14px rgba(80,210,235,.35),inset 0 0 12px rgba(120,220,240,.25)}
+.f-cbp .cbp-city .tw::after{content:"";position:absolute;inset:8% 18% 12%;background:repeating-linear-gradient(0deg,transparent 0 9px,rgba(180,240,255,.35) 9px 10px)}
+@keyframes cbpTower{to{transform:scaleY(1)}}
+.f-cbp .cbp-scan{left:0;right:0;height:16%;top:-20%;opacity:0;
+  background:linear-gradient(180deg,transparent,rgba(90,220,240,.10) 40%,rgba(120,235,250,.55) 88%,rgba(200,250,255,.9) 100%);
+  box-shadow:0 0 40px rgba(110,225,245,.55);animation:cbpScan 1.08s cubic-bezier(.4,0,.6,1) .12s forwards}
+@keyframes cbpScan{0%{top:-20%;opacity:0}14%{opacity:1}86%{opacity:.9}100%{top:96%;opacity:0}}
+.f-cbp .cbp-core{left:50%;top:46%;width:min(30vw,34vh);height:min(30vw,34vh);margin:calc(min(30vw,34vh)/-2) 0 0 calc(min(30vw,34vh)/-2)}
+.f-cbp .cbp-core i{position:absolute;inset:0;border:1px solid rgba(130,225,245,.75);border-radius:50%;
+  opacity:0;animation:cbpRing 1.05s var(--ease) forwards}
+.f-cbp .cbp-core i:nth-child(2){inset:16%;border-style:dashed;animation-delay:.1s}
+.f-cbp .cbp-core i:nth-child(3){inset:32%;border-width:2px;animation-delay:.2s}
+@keyframes cbpRing{0%{opacity:0;transform:scale(.4) rotate(-40deg)}55%{opacity:.9}100%{opacity:.35;transform:scale(1) rotate(24deg)}}
+.f-cbp .cbp-cap{left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font-family:var(--kai);
+  font-size:clamp(15px,1.7vw,26px);letter-spacing:.42em;color:#DCF6FF;text-shadow:0 0 22px rgba(90,220,245,.85),0 2px 10px rgba(0,0,0,.5);
+  opacity:0;animation:cbpCap 1.15s ease forwards}
+@keyframes cbpCap{0%{opacity:0;letter-spacing:.7em}32%{opacity:1}72%{opacity:1}100%{opacity:0;letter-spacing:.5em}}
 
 
 /* ── 水墨薄霧漸顯（認識城市 · 柔和自然） ── */
@@ -1525,7 +1525,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 </section>
 
 <!-- ════════════════ 08 · 規劃展示中心 · 毛玻璃青藍 ════════════════ -->
-<section class="slide s-glass" data-theme="glass" data-trans="trainPass" data-accent="#45D9E0" data-section="貳 · 五境巡禮"
+<section class="slide s-glass" data-theme="glass" data-trans="cityBlueprint" data-accent="#45D9E0" data-section="貳 · 五境巡禮"
   style="--glow:#00BFA5;--glow-soft:#5FE6D0;--glow-d:#00897B;--gl1:rgba(0,191,165,.22);--gl2:rgba(255,120,180,.20);--gl3:rgba(238,250,248,.6)">
   <div class="bg">
     <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
@@ -1589,7 +1589,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 </section>
 
 <!-- ════════════════ 09 · 軍事主題公園 · 赤金黨風 ════════════════ -->
-<section class="slide s-party" data-theme="party" data-trans="birdsFly" data-accent="#B23127" data-section="貳 · 五境巡禮">
+<section class="slide s-party" data-theme="party" data-trans="starBurst" data-accent="#B23127" data-section="貳 · 五境巡禮">
   <div class="bg"></div>
   <div class="deco">
     <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.18)"></div>    <svg class="dy" style="left:3%;top:4%;width:min(13vw,160px);height:auto;color:var(--gold);opacity:.34" viewBox="0 0 120 180"><use href="#knot"/></svg>
@@ -2065,8 +2065,7 @@ var FX = {
   mosaic:    {d:980, m:440, h:'<div class="f-mos"></div>'},
   gridFade:  {d:1040, m:300, h:'<div class="f-gr"><div class="veil"></div><div class="ln" style="top:22%"></div><div class="ln" style="top:40%;animation-delay:.05s"></div><div class="ln" style="top:58%;animation-delay:.1s"></div><div class="ln" style="top:76%;animation-delay:.15s"></div></div>'},
   glowRise:  {d:1120, m:480, h:'<div class="f-gw"><div class="bloom"></div></div>'},
-  birdsFly:  {d:1200, m:600, h:'<div class="f-birds"><div class="wash"></div><div class="flock"><svg class="b b1" viewBox="0 0 120 70"><use href="#bird"/></svg><svg class="b b2" viewBox="0 0 120 70"><use href="#bird"/></svg><svg class="b b3" viewBox="0 0 120 70"><use href="#bird"/></svg><svg class="b b4" viewBox="0 0 120 70"><use href="#bird"/></svg></div><div class="hint">鴻雁掠影</div></div>'},
-  trainPass: {d:1240, m:620, h:'<div class="f-train"><div class="speed"></div><div class="body"><svg viewBox="0 0 1000 240" preserveAspectRatio="xMidYMid meet"><use href="#train"/></svg></div><div class="glint"></div></div>'}
+  cityBlueprint:{d:1460, m:800, h:'<div class="f-cbp"><div class="cbp-grid"></div><div class="cbp-city"></div><div class="cbp-scan"></div><div class="cbp-core"><i></i><i></i><i></i></div><div class="cbp-cap">城市規劃 · 願景藍圖</div></div>'}
 };
 
 /* 拼貼格 / 光點：動態生成 */
@@ -2085,6 +2084,18 @@ function buildSparks(box){
     html += '<div class="sp" style="left:'+(10+Math.random()*80)+'%;bottom:'+(4+Math.random()*30)+'%;animation-delay:'+(Math.random()*420)+'ms;opacity:'+(.4+Math.random()*.6)+'"></div>';
   }
   box.insertAdjacentHTML('beforeend', html);
+}
+/* 城市天際線線框：動態生成高低錯落的樓宇 */
+function buildCity(box){
+  var html='', n=26;
+  for(var i=0;i<n;i++){
+    var w = 2.2 + Math.random()*3.4;
+    var h = 16 + Math.random()*66;
+    var left = i*(100/n) + .4;
+    var dl = .18 + Math.random()*.42;
+    html += '<div class="tw" style="left:'+left.toFixed(2)+'%;width:'+w.toFixed(2)+'%;height:'+h.toFixed(1)+'%;animation:cbpTower .62s cubic-bezier(.2,.75,.25,1) '+dl.toFixed(2)+'s both"></div>';
+  }
+  box.innerHTML = html;
 }
 
 var fxLayer = document.createElement('div');
@@ -2123,8 +2134,13 @@ function go(n){
 
   /* 建構轉場層 */
   fxLayer.innerHTML = cfg.h;
+  fxLayer.classList.remove('fade-out');
   if(cfg === FX.mosaic){ buildMosaic(fxLayer.querySelector('.f-mos')); }
   if(cfg === FX.glowRise){ buildSparks(fxLayer.querySelector('.f-gw')); }
+  if(cfg === FX.cityBlueprint){ buildCity(fxLayer.querySelector('.cbp-city')); }
+
+  /* 統一遍隱：轉場尾段整層淡出，讓畫面銜接順滑 */
+  window.setTimeout(function(){ fxLayer.classList.add('fade-out'); }, Math.max(0, cfg.d - 260));
 
   /* 中點換頁 */
   window.setTimeout(function(){
