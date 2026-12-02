@@ -340,82 +340,90 @@ strong{color:var(--cinnabar);font-weight:600}
 .s-ink .site-t em{color:var(--cinnabar)}
 
 /* ───────── 10 · 毛玻璃景點 ───────── */
-.s-glass{color:#E9F2FB}
-.s-glass .bg{background:radial-gradient(80% 70% at 78% 18%,var(--gl1),transparent 66%),
-  radial-gradient(70% 66% at 12% 88%,var(--gl2),transparent 70%),
-  linear-gradient(158deg,#06121F 0%,#081A2C 52%,#040C16 100%)}
-.s-glass .bg img{opacity:.34;filter:blur(1.6px) saturate(.62) contrast(1.08);transform:scale(1.06)}
-.s-glass .bg .tint{position:absolute;inset:0;
-  background:linear-gradient(158deg,rgba(6,20,38,.82),rgba(8,28,52,.66) 50%,rgba(3,10,20,.9));
-  mix-blend-mode:multiply}
-.s-glass .grain{mix-blend-mode:overlay;opacity:.18}
-.s-glass .vig{background:radial-gradient(120% 100% at 50% 42%,transparent 44%,rgba(0,6,14,.62) 100%)}
-/* 光斑 */
-.blob{position:absolute;border-radius:50%;filter:blur(72px);pointer-events:none;z-index:1;opacity:.62}
-.s-glass .site .photo::before{content:"";position:absolute;inset:0;z-index:2;
-  background:linear-gradient(155deg,#2A6C9E 0%,#12395F 46%,#071A2E 100%);
-  mix-blend-mode:color;opacity:.78;pointer-events:none}
-.s-glass .site .photo{border-right:1px solid rgba(255,255,255,.10)}
-.s-glass .site.rev .photo{border-right:0;border-left:1px solid rgba(255,255,255,.10)}
-.s-glass .site .photo img{filter:saturate(.55) contrast(1.08) brightness(.66)}
-.s-glass .site .photo::after{content:"";position:absolute;inset:0;z-index:2;
-  background:linear-gradient(100deg,rgba(10,34,60,.10) 0%,rgba(12,40,70,.42) 52%,var(--gl3) 100%);
-  mix-blend-mode:multiply}
-.s-glass .site.rev .photo::after{background:linear-gradient(260deg,rgba(10,34,60,.10) 0%,rgba(12,40,70,.42) 52%,var(--gl3) 100%)}
+/* ───────── 10 · 明亮霓虹毛玻璃（方大 / 二中 / 規劃館） ───────── */
+.s-glass{color:#173A57}
+.s-glass .deco{z-index:2}
+.s-glass .site{z-index:3}
+/* 明亮底：白 + 淡青粉渐变，承托霓虹 */
+.s-glass .bg{background:
+  radial-gradient(70% 60% at 16% 12%,var(--gl1),transparent 66%),
+  radial-gradient(64% 58% at 88% 86%,var(--gl2),transparent 66%),
+  linear-gradient(158deg,#F4FBFF 0%,#EAF3FC 48%,#E4ECFA 100%)}
+.s-glass .bg img{opacity:.16;filter:saturate(1.1) contrast(1.05);transform:scale(1.05)}
+.s-glass .bg .tint{display:none}
+.s-glass .grain{mix-blend-mode:multiply;opacity:.10}
+.s-glass .vig{background:radial-gradient(125% 105% at 50% 42%,transparent 52%,rgba(120,150,190,.16) 100%)}
+/* 彩色光斑 */
+.blob{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none;z-index:1;opacity:.5}
+/* 照片：保持原色、清晰、不压暗；仅轻微提亮 */
+.s-glass .site .photo{border-right:1px solid rgba(255,255,255,.7)}
+.s-glass .site.rev .photo{border-right:0;border-left:1px solid rgba(255,255,255,.7)}
+.s-glass .site .photo img{filter:saturate(1.04) contrast(1.03) brightness(1.02)}
+.s-glass .site .photo::before{display:none}
+.s-glass .site .photo::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(200deg,rgba(255,255,255,.10),transparent 42%,rgba(30,60,90,.14))}
+/* 文字：浅色毛玻璃面板 + 深蓝字，保证可读 */
 .s-glass .site .body::before{content:"";position:absolute;z-index:-1;
-  inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);
-  border-radius:20px;
-  background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.035) 46%,rgba(255,255,255,.07));
-  border:1px solid rgba(255,255,255,.17);
-  backdrop-filter:blur(26px) saturate(155%);-webkit-backdrop-filter:blur(26px) saturate(155%);
-  box-shadow:0 26px 70px rgba(0,10,24,.42),inset 0 1px 0 rgba(255,255,255,.34),
-    inset 0 -1px 0 rgba(255,255,255,.06)}
+  inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);border-radius:20px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96' viewBox='0 0 56 96'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17z' fill='none' stroke='%236FC3F2' stroke-opacity='.16' stroke-width='1'/%3E%3Cpath d='M28 50 54 65v30L28 110 2 95V65z' fill='none' stroke='%236FC3F2' stroke-opacity='.16' stroke-width='1' transform='translate(0,-48)'/%3E%3C/svg%3E"),
+    linear-gradient(150deg,rgba(255,255,255,.74),rgba(255,255,255,.46) 52%,rgba(255,255,255,.66));
+  border:1px solid rgba(255,255,255,.95);
+  backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);
+  box-shadow:0 22px 60px rgba(60,110,160,.20),inset 0 1px 0 rgba(255,255,255,.98),
+    inset 0 -1px 0 rgba(120,160,200,.10)}
 .s-glass .site .body::after{content:"";position:absolute;z-index:-1;
-  inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);border-radius:20px;pointer-events:none;
-  background:radial-gradient(120% 60% at 20% 0%,rgba(255,255,255,.16),transparent 60%)}
-.s-glass .site-t{color:#F4FAFF;text-shadow:0 4px 30px rgba(0,20,40,.6)}
-.s-glass .site-t em{color:var(--glow)}
-.s-glass .site-m{color:var(--glow-soft)}
-.s-glass .site-d{color:rgba(226,240,252,.80)}
-.s-glass .site-idx .n,.s-glass .site-idx .bar{color:var(--glow-soft)}
-.s-glass .site-idx .cat{color:rgba(200,222,242,.6)}
-.s-glass .mets{border-color:rgba(255,255,255,.14)}
-.s-glass .met dt{color:rgba(190,214,236,.62)}
-.s-glass .met dd{color:var(--glow)}
-.s-glass .pts li{color:rgba(226,240,252,.80)}
-.s-glass .pts li::before{border-color:var(--glow)}
-.s-glass .goal b{background:linear-gradient(140deg,var(--glow),var(--glow-d));color:#04101C;
-  box-shadow:0 6px 20px rgba(90,170,235,.35)}
-.s-glass .goal p{color:rgba(200,222,242,.66)}
-.s-glass .pnum{-webkit-text-stroke:1px rgba(140,200,240,.16)}
+  inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);border-radius:20px;pointer-events:none;overflow:hidden;
+  background:
+    radial-gradient(circle at 78% 46%,color-mix(in srgb,var(--glow) 26%,transparent),transparent 42%),
+    radial-gradient(circle at 18% 88%,color-mix(in srgb,var(--glow-soft) 22%,transparent),transparent 38%)}
+.s-glass .site-t{color:#123A5C;text-shadow:none}
+.s-glass .site-t em{color:var(--glow-d);text-shadow:0 0 24px color-mix(in srgb,var(--glow) 45%,transparent)}
+.s-glass .site-m{color:var(--glow-d)}
+.s-glass .site-d{color:rgba(28,64,96,.86)}
+.s-glass .site-idx .n,.s-glass .site-idx .bar{color:var(--glow-d)}
+.s-glass .site-idx .cat{color:rgba(40,86,124,.62)}
+.s-glass .mets{border-color:rgba(40,100,150,.18)}
+.s-glass .met dt{color:rgba(40,86,124,.66)}
+.s-glass .met dd{color:var(--glow-d)}
+.s-glass .pts li{color:rgba(28,64,96,.86)}
+.s-glass .pts li::before{border-color:var(--glow-d)}
+.s-glass .goal b{background:linear-gradient(140deg,var(--glow),var(--glow-d));color:#fff;
+  box-shadow:0 6px 20px color-mix(in srgb,var(--glow) 45%,transparent)}
+.s-glass .goal p{color:rgba(40,86,124,.72)}
+.s-glass .pnum{-webkit-text-stroke:1px rgba(40,100,150,.20)}
+.s-glass .site .photo .cap{color:#fff}
 
+/* 霓虹装饰层 */
+.neon-ray{position:absolute;pointer-events:none;mix-blend-mode:screen}
+.hexfield{position:absolute;pointer-events:none;opacity:.5}
 /* 玻璃卡 */
 .gcard{position:relative;border-radius:16px;overflow:hidden;
-  background:linear-gradient(150deg,rgba(255,255,255,.105),rgba(255,255,255,.028) 52%,rgba(255,255,255,.06));
-  border:1px solid rgba(255,255,255,.16);
-  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
-  box-shadow:0 22px 60px rgba(0,10,24,.46),inset 0 1px 0 rgba(255,255,255,.28),
-    inset 0 -1px 0 rgba(255,255,255,.05)}
+  background:linear-gradient(150deg,rgba(255,255,255,.9),rgba(255,255,255,.66) 52%,rgba(255,255,255,.82));
+  border:1px solid rgba(255,255,255,.95);
+  backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);
+  box-shadow:0 18px 44px rgba(60,110,160,.18),inset 0 1px 0 rgba(255,255,255,.98),
+    inset 0 -1px 0 rgba(120,160,200,.1)}
 .gcard::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;
   background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent)}
 .gchip{position:relative;border-radius:12px;padding:9px 12px;
-  background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.03));
-  border:1px solid rgba(255,255,255,.14);
+  background:linear-gradient(150deg,rgba(255,255,255,.9),rgba(255,255,255,.64));
+  border:1px solid rgba(255,255,255,.96);
   backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
-  box-shadow:0 10px 26px rgba(0,10,24,.34),inset 0 1px 0 rgba(255,255,255,.24)}
-.gchip dt{font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:rgba(190,214,236,.6);margin-bottom:3px}
-.gchip dd{font-family:var(--serif);font-size:clamp(12px,.94vw,16px);font-weight:700;color:#F2F9FF;letter-spacing:.04em}
+  box-shadow:0 10px 24px rgba(60,110,160,.16),inset 0 1px 0 rgba(255,255,255,.98)}
+.gchip dt{font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:rgba(40,86,124,.66);margin-bottom:3px}
+.gchip dd{font-family:var(--serif);font-size:clamp(12px,.94vw,16px);font-weight:700;color:#153A5A;letter-spacing:.04em}
 .gchip dd em{color:var(--glow);font-size:.8em;margin-left:2px}
-.s-glass .seal{background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.06));
-  color:var(--glow);box-shadow:0 8px 26px rgba(0,0,0,.3),inset 0 0 0 1px rgba(255,255,255,.3)}
-.s-glass .seal::after{border-color:rgba(255,255,255,.32)}
+.s-glass .seal{background:linear-gradient(150deg,rgba(255,255,255,.86),rgba(255,255,255,.6));
+  color:var(--glow-d);box-shadow:0 8px 24px rgba(40,90,140,.22),inset 0 0 0 1px rgba(255,255,255,.95)}
+.s-glass .seal::after{border-color:rgba(40,110,160,.32)}
 /* 玻璃頁的科技線 */
 .wire{position:absolute;left:0;right:0;bottom:0;height:30%;z-index:4;pointer-events:none;opacity:.34}
 .wire path{stroke:var(--glow);stroke-width:1;fill:none;opacity:.35;
   stroke-dasharray:1200;stroke-dashoffset:1200}
 .slide.on .wire path{animation:draw 3.4s var(--ease) forwards .3s}
 .scanline{position:absolute;left:0;right:0;height:1px;z-index:1;pointer-events:none;
-  background:linear-gradient(90deg,transparent,var(--glow),transparent);opacity:.5;
+  background:linear-gradient(90deg,transparent,var(--glow-d),transparent);opacity:.32;
   animation:scanY 7s linear infinite}
 @keyframes scanY{0%{top:8%;opacity:0}12%{opacity:.55}88%{opacity:.55}100%{top:92%;opacity:0}}
 
@@ -646,15 +654,51 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 .f-cur .door::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,224,170,.3)}
 .f-cur .ring{left:50%;top:50%;width:130px;height:130px;margin:-65px 0 0 -65px;border-radius:50%;
   border:2px solid rgba(232,196,137,.85);box-shadow:0 0 40px rgba(232,196,137,.4),inset 0 0 30px rgba(232,196,137,.24);
-  animation:ringIn .8s var(--ease) forwards}
+  animation:ringIn .62s var(--ease) forwards}
 .f-cur .ring::before{content:"贛";position:absolute;inset:0;display:grid;place-items:center;
   font-family:var(--serif);font-size:46px;color:rgba(255,232,190,.94)}
 .f-cur .open{inset:0;animation:curOpen .46s cubic-bezier(.7,0,.2,1) .56s forwards}
+/* 題詩牌匾（滕王閣） */
+.f-cur .plaque{left:50%;top:50%;z-index:5;min-width:min(60vw,540px);padding:clamp(16px,2.2vw,28px) clamp(26px,3.4vw,52px);
+  transform:translate(-50%,-50%) scale(.86);text-align:center;
+  background:linear-gradient(160deg,rgba(52,22,16,.96),rgba(30,12,10,.97));
+  border:1px solid rgba(232,196,137,.55);border-radius:2px;
+  box-shadow:0 24px 70px rgba(0,0,0,.5),inset 0 0 0 5px rgba(212,175,55,.07);
+  opacity:0;animation:plqIn .38s var(--ease) .52s forwards,plqOut .34s var(--ease) .94s forwards}
+.f-cur .plaque>.tag,.f-cur .plaque>.ttl,.f-cur .plaque>.poem,.f-cur .plaque>.rule{position:relative;display:block}
+.f-cur .plaque::before,.f-cur .plaque::after{content:"";position:absolute;width:12px;height:12px;border:1px solid rgba(232,196,137,.8)}
+.f-cur .plaque::before{left:7px;top:7px;border-right:0;border-bottom:0}
+.f-cur .plaque::after{right:7px;bottom:7px;border-left:0;border-top:0}
+.f-cur .plaque .tag{display:inline-block;font-family:var(--sans);font-size:9px;letter-spacing:.36em;
+  color:rgba(253,230,138,.82);border:1px solid rgba(212,175,55,.4);padding:4px 12px;margin-bottom:12px}
+.f-cur .plaque .ttl{font-family:var(--serif);font-weight:900;font-size:clamp(30px,3vw,46px);
+  color:#F6E3BA;letter-spacing:.16em;line-height:1.1}
+.f-cur .plaque .poem{font-family:var(--kai);font-size:clamp(12px,1vw,16px);
+  color:rgba(246,227,186,.84);letter-spacing:.1em;margin-top:12px}
+.f-cur .plaque .rule{height:1px;width:44%;margin:14px auto 0;
+  background:linear-gradient(90deg,transparent,rgba(232,196,137,.65),transparent)}
+@keyframes plqIn{from{opacity:0;transform:translate(-50%,-50%) scale(.86)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes plqOut{to{opacity:0;transform:translate(-50%,-50%) scale(1.06)}}
 @keyframes doorL{to{transform:translateX(0)}}
 @keyframes doorR{to{transform:translateX(0)}}
 @keyframes ringIn{0%{opacity:0;transform:scale(.4) rotate(-40deg)}60%{opacity:1;transform:scale(1) rotate(0)}
   100%{opacity:0;transform:scale(1.7)}}
 @keyframes curOpen{to{opacity:0;transform:scale(1.06)}}
+
+/* ── 水墨薄霧漸顯（認識城市 · 柔和自然） ── */
+.f-mist{background:linear-gradient(180deg,#F7F2E6,#EFE6D2)}
+.f-mist .veil{inset:0;opacity:0;
+  background:radial-gradient(90% 80% at 22% 78%,rgba(92,139,121,.46),transparent 66%),
+             radial-gradient(80% 70% at 84% 18%,rgba(190,138,63,.30),transparent 64%),
+             linear-gradient(0deg,rgba(252,247,236,.98),rgba(252,247,236,.5) 60%,transparent);
+  animation:mistIn .58s var(--ease) forwards,mistOut .44s var(--ease) .46s forwards}
+.f-mist .ring2{left:50%;top:50%;width:64vmax;height:64vmax;margin:-32vmax 0 0 -32vmax;border-radius:50%;
+  border:1px solid rgba(92,139,121,.18);opacity:0;
+  animation:mrIn .7s var(--ease) forwards,mrOut .4s ease .4s forwards}
+@keyframes mistIn{to{opacity:1}}
+@keyframes mistOut{to{opacity:0;transform:scale(1.04)}}
+@keyframes mrIn{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:scale(1)}}
+@keyframes mrOut{to{opacity:0;transform:scale(1.25)}}
 
 /* ⑤ 毛玻璃橫掠 */
 .f-gl .pane{top:-16%;height:132%;width:52%;transform:skewX(-13deg);
@@ -842,6 +886,10 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#E6C489"/><stop offset=".5" stop-color="#C0904A"/><stop offset="1" stop-color="#8C6224"/>
   </linearGradient>
+  <pattern id="hex" width="56" height="96" patternUnits="userSpaceOnUse" patternTransform="scale(.55)">
+    <path d="M28 2 54 17v30L28 62 2 47V17z" fill="none" stroke="currentColor" stroke-width="1.1"/>
+    <path d="M28 50 54 65v30L28 110 2 95V65z" fill="none" stroke="currentColor" stroke-width="1.1" transform="translate(0,-48)"/>
+  </pattern>
 </defs>
 
 <symbol id="ruyi" viewBox="0 0 120 70">
@@ -1011,6 +1059,15 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <path d="M12 12h276v176H12z" fill="none" stroke="currentColor" stroke-width="1.2"/>
   <path d="M30 40h240M30 60h200M30 80h240M30 100h170M30 120h240M30 140h210M30 160h150" stroke="currentColor" stroke-width="1" opacity=".35"/>
 </symbol>
+<symbol id="neon" viewBox="0 0 400 400">
+  <g stroke="currentColor" stroke-linecap="round" fill="none">
+    <path d="M200 200 12 26" stroke-width="5"/><path d="M200 200 120 6" stroke-width="3"/>
+    <path d="M200 200 268 8" stroke-width="4"/><path d="M200 200 392 54" stroke-width="6"/>
+    <path d="M200 200 396 168" stroke-width="3"/><path d="M200 200 388 330" stroke-width="5"/>
+    <path d="M200 200 300 392" stroke-width="4"/><path d="M200 200 176 396" stroke-width="3"/>
+    <path d="M200 200 44 372" stroke-width="5"/><path d="M200 200 8 232" stroke-width="3"/>
+  </g>
+</symbol>
 </svg>
 
 <div class="progress"><i id="bar"></i></div>
@@ -1111,7 +1168,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 </section>
 
 <!-- ════════════════ 03 · 資料搜集 ════════════════ -->
-<section class="slide" data-theme="celadon" data-trans="mountainRise" data-accent="#5C8B79" data-section="壹 · 資料搜集">
+<section class="slide" data-theme="celadon" data-trans="mistReveal" data-accent="#5C8B79" data-section="壹 · 資料搜集">
   <div class="bg" style="background:radial-gradient(60% 50% at 10% 10%,rgba(92,139,121,.14),transparent 60%),linear-gradient(160deg,#FCF7EC,#F7EDDA 52%,#EFE0C4)"></div>
   <div class="deco">
     <svg style="right:-8%;bottom:-10%;width:62%;height:auto;color:var(--celadon);opacity:.10" viewBox="0 0 1200 320" preserveAspectRatio="none"><use href="#mtn1"/></svg>
@@ -1180,47 +1237,19 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <div class="pnum">03</div>
 </section>
 
-<!-- ════════════════ 04 · 章節 · 五境巡禮 ════════════════ -->
-<section class="slide divider" data-theme="ink" data-trans="curtain" data-accent="#C0904A" data-section="貳 · 五境巡禮">
-  <div class="bg"><img src="assets/img2/tengwang-alt.jpg" alt="滕王閣憑欄遠眺贛江"></div>
-  <div class="scrim"></div>
-  <div class="deco">
-    <svg style="left:0;right:0;bottom:0;width:100%;height:26vh;color:#0E0A06;opacity:.55" viewBox="0 0 1200 320" preserveAspectRatio="none"><use href="#mtn1"/></svg>
-    <svg style="left:0;right:0;bottom:0;width:100%;height:16vh;color:#0E0A06;opacity:.75" viewBox="0 0 1200 200" preserveAspectRatio="none"><use href="#mtn3"/></svg>
-    <svg class="drift" style="right:8%;top:12%;width:min(24vw,340px);height:auto;color:var(--gold-l);opacity:.30" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
-  </div>
-  <div class="grain" style="opacity:.14;mix-blend-mode:overlay"></div>
-  <div class="inner">
-    <div class="box">
-      <div class="chap">
-        <div class="num" data-anim style="--d:100">貳</div>
-        <div>
-          <div class="eyebrow" data-anim style="--d:200">Five Sites · One Aesthetic Each</div>
-          <div class="ttl" data-anim style="--d:260">五境巡禮</div>
-        </div>
-      </div>
-      <p data-anim style="--d:360">
-        從「江南第一樓」的千載文脈，走進綠色鋼鐵的智造現場、國際課堂的青春對話、城市規劃的未來藍圖，最後站在鋼鐵長城之下。<br>
-        每一站配以專屬色調、紋樣與轉場，讓風格隨場景流轉。
-      </p>
-      <div class="quote" data-anim style="--d:460">江南多臨觀之美，而滕王閣獨為第一，有瑰偉絕特之稱。—— 韓愈</div>
-    </div>
-  </div>
-</section>
-
 <!-- ════════════════ 05 · 滕王閣 · 宣紙水墨 ════════════════ -->
-<section class="slide s-ink" data-theme="ink" data-trans="inkBloom" data-accent="#B23127" data-section="貳 · 五境巡禮">
+<section class="slide s-ink" data-theme="ink" data-trans="curtain" data-accent="#B23127" data-section="貳 · 五境巡禮">
   <div class="bg"></div>
   <div class="deco">
-    <svg class="drift" style="right:24%;top:30%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.24" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
-    <svg style="left:44%;bottom:0;width:56%;height:8vh;color:var(--gold-d);opacity:.16" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg class="dy" style="right:6%;top:2%;width:min(13vw,180px);height:auto;color:var(--gold-d);opacity:.30" viewBox="0 0 240 300"><use href="#pagoda"/></svg>
+    <svg class="drift" style="right:24%;top:30%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.36" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:44%;bottom:0;width:56%;height:8vh;color:var(--gold-d);opacity:.26" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
     <svg class="tw" style="right:12%;bottom:22%;width:8px;height:8px;color:var(--cinnabar)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
   </div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site">
     <div class="photo">
       <img src="assets/img2/tengwang.jpg" alt="滕王閣主閣實景">
-      <svg class="dy-s" style="left:5%;top:3%;width:min(10vw,140px);height:auto;color:#3F3020;opacity:.34" viewBox="0 0 240 300"><use href="#pagoda"/></svg>
       <div class="cap">滕王閣主閣 · 實景拍攝</div>
       <div class="seal">滕王<br>閣序</div>
     </div>
@@ -1249,30 +1278,35 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
         <b>思</b>
         <p>樓閣若不存在，這篇千古名文便失去具體的空間依託；「文以閣名，閣以文傳」，保存建築，也就保存了詩文、書畫與文人雅集的物質載體。</p>
       </div>
-      <svg class="dy-s" style="right:-3%;bottom:4%;width:min(14vw,200px);height:auto;color:var(--cinnabar);opacity:.26" viewBox="0 0 240 240"><use href="#plum"/></svg>
+      <svg class="dy-s" style="right:-3%;bottom:4%;width:min(14vw,200px);height:auto;color:var(--cinnabar);opacity:.36" viewBox="0 0 240 240"><use href="#plum"/></svg>
     </div>
   </div>
   </section>
 
 <!-- ════════════════ 06 · 方大特鋼 · 毛玻璃鋼藍 ════════════════ -->
 <section class="slide s-glass" data-theme="glass" data-trans="glassWipe" data-accent="#6FC3F2" data-section="貳 · 五境巡禮"
-  style="--glow:#6FC3F2;--glow-soft:#A9DCF8;--glow-d:#2E86C4;--gl1:rgba(56,138,198,.30);--gl2:rgba(255,132,70,.13);--gl3:rgba(16,62,104,.62)">
+  style="--glow:#26C6DA;--glow-soft:#7DE8F5;--glow-d:#0E7C9C;--gl1:rgba(38,198,218,.28);--gl2:rgba(255,120,180,.20);--gl3:rgba(240,250,255,.6)">
   <div class="bg">
     <img src="assets/img2/fangda.jpg" alt="方大特鋼廠區">
     <div class="tint"></div>
   </div>
-  <div class="blob" style="right:-8%;top:-12%;width:52vw;height:52vw;background:radial-gradient(circle,rgba(86,180,235,.55),transparent 66%)"></div>
-  <div class="blob" style="left:26%;bottom:-24%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(255,138,72,.34),transparent 66%)"></div>
+  <div class="blob" style="right:-6%;top:-14%;width:50vw;height:50vw;background:radial-gradient(circle,rgba(38,198,218,.42),transparent 66%)"></div>
+  <div class="blob" style="left:20%;bottom:-26%;width:44vw;height:44vw;background:radial-gradient(circle,rgba(255,120,180,.34),transparent 66%)"></div>
+  <div class="blob" style="right:30%;top:8%;width:26vw;height:26vw;background:radial-gradient(circle,rgba(255,214,64,.30),transparent 66%)"></div>
   <div class="deco">
-    <g class="tw" style="position:absolute;left:38%;top:44%;width:3px;height:3px;background:var(--glow);border-radius:50%;box-shadow:0 0 12px var(--glow)"></g>
+    <svg class="spin" style="left:-7%;top:8%;width:min(22vw,300px);height:auto;color:#0E7C9C;opacity:.26" viewBox="0 0 100 100"><use href="#gear"/></svg>
+    <svg class="spin-r" style="left:14%;bottom:-6%;width:min(14vw,180px);height:auto;color:#0E7C9C;opacity:.20" viewBox="0 0 100 100"><use href="#gear"/></svg>
+    <svg class="hexfield" style="right:-2%;top:-6%;width:46vw;height:70vh;color:#26C6DA;opacity:.36" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice"><rect width="300" height="300" fill="url(#hex)"/></svg>
+    <svg class="neon-ray" style="right:-8%;top:-16%;width:56vw;height:auto;color:#26C6DA;opacity:.34" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="neon-ray" style="left:-12%;bottom:-18%;width:46vw;height:auto;color:#FF78B4;opacity:.30;transform:rotate(180deg)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="neon-ray" style="right:22%;bottom:-22%;width:34vw;height:auto;color:#FFD640;opacity:.28;transform:scaleY(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <g class="tw" style="position:absolute;left:38%;top:44%;width:4px;height:4px;background:var(--glow-d);border-radius:50%;box-shadow:0 0 14px var(--glow)"></g>
   </div>
   <div class="scanline"></div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site">
     <div class="photo">
       <img src="assets/img2/fangda.jpg" alt="方大特鋼軋鋼車間">
-      <svg class="spin" style="left:2%;top:6%;width:min(26vw,350px);height:auto;color:#CFEBFF;opacity:.22" viewBox="0 0 100 100"><use href="#gear"/></svg>
-      <svg class="spin-r" style="right:4%;bottom:2%;width:min(15vw,200px);height:auto;color:#CFEBFF;opacity:.16" viewBox="0 0 100 100"><use href="#gear"/></svg>
       <div class="cap">方大特鋼廠區 · 實景拍攝</div>
       <div class="seal">綠色<br>智造</div>
     </div>
@@ -1307,26 +1341,31 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 
 <!-- ════════════════ 07 · 南昌二中 · 毛玻璃鈷藍 ════════════════ -->
 <section class="slide s-glass" data-theme="glass" data-trans="shutter" data-accent="#8AA8FF" data-section="貳 · 五境巡禮"
-  style="--glow:#8FAEFF;--glow-soft:#BCCBFF;--glow-d:#4A6BE0;--gl1:rgba(88,110,232,.32);--gl2:rgba(60,206,222,.12);--gl3:rgba(24,44,116,.62)">
+  style="--glow:#7C6BF5;--glow-soft:#B4A8FF;--glow-d:#5644C8;--gl1:rgba(124,107,245,.24);--gl2:rgba(255,120,180,.20);--gl3:rgba(240,244,255,.6)">
   <div class="bg">
     <img src="assets/img2/erzhong.jpg" alt="南昌二中校園">
     <div class="tint"></div>
   </div>
-  <div class="blob" style="left:-10%;top:-14%;width:50vw;height:50vw;background:radial-gradient(circle,rgba(112,136,255,.52),transparent 66%)"></div>
-  <div class="blob" style="right:4%;bottom:-26%;width:44vw;height:44vw;background:radial-gradient(circle,rgba(70,214,226,.28),transparent 68%)"></div>
+  <div class="blob" style="left:-8%;top:-14%;width:50vw;height:50vw;background:radial-gradient(circle,rgba(124,107,245,.34),transparent 66%)"></div>
+  <div class="blob" style="right:2%;bottom:-26%;width:44vw;height:44vw;background:radial-gradient(circle,rgba(255,120,180,.30),transparent 68%)"></div>
+  <div class="blob" style="left:26%;top:6%;width:24vw;height:24vw;background:radial-gradient(circle,rgba(80,220,230,.26),transparent 66%)"></div>
   <div class="deco">
-    <svg style="left:4%;bottom:4%;width:min(13vw,170px);height:auto;color:var(--glow);opacity:.30" viewBox="0 0 140 100"><use href="#book"/></svg>
-    <svg class="tw" style="left:18%;top:16%;width:7px;height:7px;color:var(--glow)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
-    <svg class="tw" style="left:30%;top:34%;width:4px;height:4px;color:var(--glow-soft);animation-delay:1.4s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
-    <svg class="tw" style="left:8%;top:56%;width:5px;height:5px;color:var(--glow);animation-delay:2.3s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="spin" style="right:-6%;top:6%;width:min(22vw,300px);height:auto;color:#5644C8;opacity:.26" viewBox="0 0 200 200"><use href="#radar"/></svg>
+    <svg class="spin-r" style="right:14%;bottom:-8%;width:min(13vw,170px);height:auto;color:#5644C8;opacity:.20" viewBox="0 0 200 200"><use href="#radar"/></svg>
+    <svg class="hexfield" style="left:-2%;top:-4%;width:44vw;height:74vh;color:#7C6BF5;opacity:.36" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice"><rect width="300" height="300" fill="url(#hex)"/></svg>
+    <svg class="neon-ray" style="left:-10%;top:-16%;width:54vw;height:auto;color:#7C6BF5;opacity:.32;transform:scaleX(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="neon-ray" style="right:-12%;bottom:-18%;width:48vw;height:auto;color:#FF78B4;opacity:.30;transform:rotate(180deg)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="neon-ray" style="left:20%;bottom:-24%;width:34vw;height:auto;color:#4ED8E0;opacity:.28;transform:scaleY(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg style="right:3%;bottom:5%;width:min(13vw,170px);height:auto;color:#5644C8;opacity:.34" viewBox="0 0 140 100"><use href="#book"/></svg>
+    <svg class="tw" style="left:18%;top:16%;width:8px;height:8px;color:var(--glow-d)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:30%;top:34%;width:5px;height:5px;color:#0E7C9C;animation-delay:1.4s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:8%;top:56%;width:6px;height:6px;color:#FF78B4;animation-delay:2.3s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
   </div>
   <div class="scanline" style="animation-delay:2s"></div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site rev">
     <div class="photo">
       <img src="assets/img2/erzhong.jpg" alt="南昌二中校園">
-      <svg class="spin" style="right:2%;top:4%;width:min(24vw,320px);height:auto;color:#D6E2FF;opacity:.26" viewBox="0 0 200 200"><use href="#radar"/></svg>
-      <svg class="spin-r" style="left:6%;bottom:4%;width:min(14vw,190px);height:auto;color:#D6E2FF;opacity:.20" viewBox="0 0 200 200"><use href="#radar"/></svg>
       <div class="cap">南昌二中校園 · 資料圖片</div>
       <div class="seal">中加<br>雙學</div>
     </div>
@@ -1361,25 +1400,29 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 
 <!-- ════════════════ 08 · 規劃展示中心 · 毛玻璃青藍 ════════════════ -->
 <section class="slide s-glass" data-theme="glass" data-trans="scanBlueprint" data-accent="#45D9E0" data-section="貳 · 五境巡禮"
-  style="--glow:#4FE0E6;--glow-soft:#9BF0F3;--glow-d:#1D9AA6;--gl1:rgba(40,186,204,.28);--gl2:rgba(122,86,226,.18);--gl3:rgba(8,74,102,.62)">
+  style="--glow:#00BFA5;--glow-soft:#5FE6D0;--glow-d:#00897B;--gl1:rgba(0,191,165,.22);--gl2:rgba(255,120,180,.20);--gl3:rgba(238,250,248,.6)">
   <div class="bg">
     <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
     <div class="tint"></div>
   </div>
-  <div class="blob" style="right:-12%;bottom:-20%;width:56vw;height:56vw;background:radial-gradient(circle,rgba(64,214,224,.42),transparent 66%)"></div>
-  <div class="blob" style="left:-8%;top:-16%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(126,96,236,.34),transparent 68%)"></div>
+  <div class="blob" style="right:-10%;bottom:-22%;width:54vw;height:54vw;background:radial-gradient(circle,rgba(0,191,165,.30),transparent 66%)"></div>
+  <div class="blob" style="left:-8%;top:-16%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(255,120,180,.28),transparent 68%)"></div>
+  <div class="blob" style="right:28%;top:4%;width:24vw;height:24vw;background:radial-gradient(circle,rgba(255,214,64,.26),transparent 66%)"></div>
   <div class="deco">
-    <svg class="spin" style="right:8%;top:6%;width:min(20vw,280px);height:auto;color:var(--glow);opacity:.18" viewBox="0 0 200 200"><use href="#radar"/></svg>
-    <div style="position:absolute;inset:0;opacity:.10;background-image:linear-gradient(rgba(120,220,235,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(120,220,235,.5) 1px,transparent 1px);background-size:56px 56px"></div>
-    <svg class="tw" style="left:14%;top:24%;width:6px;height:6px;color:var(--glow)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
-    <svg class="tw" style="left:26%;top:62%;width:4px;height:4px;color:var(--glow-soft);animation-delay:1.7s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="hexfield" style="right:-2%;top:-6%;width:48vw;height:72vh;color:#00BFA5;opacity:.36" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice"><rect width="300" height="300" fill="url(#hex)"/></svg>
+    <svg class="neon-ray" style="right:-10%;top:-16%;width:56vw;height:auto;color:#00BFA5;opacity:.52;transform:scaleX(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="neon-ray" style="left:-12%;bottom:-20%;width:46vw;height:auto;color:#FF78B4;opacity:.4;transform:rotate(180deg)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="neon-ray" style="right:20%;bottom:-22%;width:32vw;height:auto;color:#FFD640;opacity:.26;transform:scaleY(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
+    <svg class="wire" style="left:0;right:0;bottom:0;width:100%;height:26vh;color:#00897B;opacity:.30" viewBox="0 0 640 200" preserveAspectRatio="none"><use href="#city"/></svg>
+    <svg class="spin" style="left:-6%;top:6%;width:min(20vw,280px);height:auto;color:#00897B;opacity:.24" viewBox="0 0 200 200"><use href="#radar"/></svg>
+    <svg class="tw" style="left:14%;top:24%;width:7px;height:7px;color:var(--glow-d)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:26%;top:62%;width:5px;height:5px;color:#FF78B4;animation-delay:1.7s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
   </div>
   <div class="scanline" style="animation-delay:3.4s"></div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site">
     <div class="photo">
       <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
-      <svg class="wire" style="left:0;right:0;bottom:6%;width:100%;height:32%;color:var(--glow);opacity:.42" viewBox="0 0 640 200" preserveAspectRatio="none"><use href="#city"/></svg>
       <div class="cap">規劃展示中心 · 城市沙盤</div>
       <div class="seal">一江<br>兩岸</div>
     </div>
@@ -1416,9 +1459,9 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 <section class="slide s-party" data-theme="party" data-trans="starBurst" data-accent="#B23127" data-section="貳 · 五境巡禮">
   <div class="bg"></div>
   <div class="deco">
-    <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.13)"></div>
-    <svg style="right:-4%;bottom:-2%;width:min(42vw,560px);height:auto;color:var(--cinnabar-d);opacity:.10" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
-    <svg class="dy" style="right:3%;top:5%;width:min(20vw,270px);height:auto;color:var(--cinnabar);opacity:.28" viewBox="0 0 200 140"><use href="#flag"/></svg>
+    <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.18)"></div>
+    <svg style="right:-4%;bottom:-2%;width:min(42vw,560px);height:auto;color:var(--cinnabar-d);opacity:.18" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
+    <svg class="dy" style="right:3%;top:5%;width:min(20vw,270px);height:auto;color:var(--cinnabar);opacity:.38" viewBox="0 0 200 140"><use href="#flag"/></svg>
     <svg class="tw" style="right:9%;top:12%;width:22px;height:22px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
     <svg class="drift" style="left:2%;top:6%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.34" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
   </div>
@@ -1464,7 +1507,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <div class="bg" style="background:radial-gradient(64% 56% at 88% 4%,rgba(214,64,48,.20),transparent 62%),radial-gradient(66% 58% at 2% 98%,rgba(160,32,26,.14),transparent 68%),linear-gradient(160deg,#FDF8EE,#F9EEDC 46%,#F2E0C6)"></div>
   <div class="deco">
     <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.075)"></div>
-    <svg style="left:-2%;bottom:-6%;width:min(34vw,450px);height:auto;color:var(--cinnabar-d);opacity:.10" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
+    <svg style="left:-2%;bottom:-6%;width:min(34vw,450px);height:auto;color:var(--cinnabar-d);opacity:.18" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
     <svg class="drift" style="left:6%;top:8%;width:min(14vw,200px);height:auto;color:var(--gold);opacity:.30" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
     <svg class="tw" style="right:12%;bottom:18%;width:16px;height:16px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
   </div>
@@ -1502,7 +1545,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       <span>回應學習目標 <b>1</b> · <b>2</b></span>
     </div>
   </div>
-  <div class="pnum">10</div>
+  <div class="pnum">09</div>
 </section>
 
 <!-- ════════════════ 11 · 三論 ════════════════ -->
@@ -1548,7 +1591,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       <strong>小結：</strong>文化傳承與現代發展並非對立——「形」的保存是基礎，「活」的體驗是橋樑，「城」的共生才是文化自信真正落地之處。保育既守住了中華文化的根，也讓它在當代找到新的生長方式。
     </div>
   </div>
-  <div class="pnum">11</div>
+  <div class="pnum">10</div>
 </section>
 
 <!-- ════════════════ 12 · 綜合結論 ════════════════ -->
@@ -1600,7 +1643,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       </div>
     </div>
   </div>
-  <div class="pnum">12</div>
+  <div class="pnum">11</div>
 </section>
 
 <!-- ════════════════ 13 · 個人反思 ════════════════ -->
@@ -1645,7 +1688,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       </article>
     </div>
   </div>
-  <div class="pnum">13</div>
+  <div class="pnum">12</div>
 </section>
 
 <!-- ════════════════ 14 · 影像誌 ════════════════ -->
@@ -1692,7 +1735,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       </article>
     </div>
   </div>
-  <div class="pnum">14</div>
+  <div class="pnum">13</div>
 </section>
 
 <!-- ════════════════ 15 · 參考資料 ════════════════ -->
@@ -1738,7 +1781,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       <div class="stat total"><dt>全文字數</dt><dd id="wc-total">--</dd></div>
     </div>
   </div>
-  <div class="pnum">15</div>
+  <div class="pnum">14</div>
 </section>
 
 <!-- ════════════════ 16 · 封底 ════════════════ -->
@@ -1838,7 +1881,8 @@ var FX = {
   inkBloom2: {d:1080, m:560, h:''},
   silkScroll:{d:1160, m:700, h:'<div class="f-scroll"><div class="wrap"><div class="paper"></div><div class="roll t"></div><div class="roll b"></div></div><div class="mk">贛</div></div>'},
   mountainRise:{d:1180, m:600, h:'<div class="f-mtn"><div class="out"><svg class="l1" viewBox="0 0 1200 200" preserveAspectRatio="none" style="height:34vh;color:#3C6B5B;opacity:.30"><use href="#mtn3"/></svg><svg class="l2" viewBox="0 0 1200 260" preserveAspectRatio="none" style="height:52vh;color:#2E5B4D;opacity:.45"><use href="#mtn2"/></svg><svg class="l3" viewBox="0 0 1200 320" preserveAspectRatio="none" style="height:76vh;color:#1F4438;opacity:.72"><use href="#mtn1"/></svg><svg class="l4" viewBox="0 0 1200 320" preserveAspectRatio="none" style="height:112vh;color:#123027"><use href="#mtn1"/></svg><div class="mist"></div></div></div>'},
-  curtain:   {d:1060, m:580, h:'<div class="f-cur"><div class="door l"></div><div class="door r"></div><div class="ring"></div><div class="open"></div></div>'},
+  curtain:   {d:1320, m:700, h:'<div class="f-cur"><div class="door l"></div><div class="door r"></div><div class="ring"></div><div class="plaque"><div class="tag">貳 · 五境巡禮</div><div class="ttl">滕王閣</div><div class="poem">落霞與孤鶩齊飛 · 秋水共長天一色</div><div class="rule"></div></div><div class="open"></div></div>'},
+  mistReveal:{d:1040, m:500, h:'<div class="f-mist"><div class="ring2"></div><div class="veil"></div></div>'},
   glassWipe: {d:1100, m:520, h:'<div class="f-gl"><div class="pane"></div><div class="pane"></div><div class="pane"></div></div>'},
   shutter:   {d:1000, m:500, h:'<div class="f-sh"><div class="blade"></div><div class="blade"></div><div class="blade"></div><div class="blade"></div><div class="blade"></div></div>'},
   scanBlueprint:{d:1220, m:820, h:'<div class="f-bp"><div class="grid"></div><div class="glow"></div><div class="beam"></div><div class="out"></div></div>'},
