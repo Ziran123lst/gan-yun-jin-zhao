@@ -5,1452 +5,1788 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>贛韻今朝｜江西南昌國防歷史與城市發展考察專題研習</title>
 <meta name="description" content="樂善堂梁銶琚書院 2026–2027 中五級公民與社會發展科內地考察專題研習簡報：滕王閣、方大特鋼、南昌二中中加班、南昌市規劃展示中心、南昌軍事主題公園。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23B3272D'/><text x='50' y='72' font-size='62' text-anchor='middle' fill='%23F6E7BE' font-family='serif'>贛</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23B23127'/><text x='50' y='72' font-size='62' text-anchor='middle' fill='%23F6E7BE' font-family='serif'>贛</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
 <style>
-/* ============================================================
-   贛韻今朝 · 宣紙朱砂版
-   設計語彙：宣紙底 · 朱砂字 · 暖金照片 · 祥雲回紋
-   ============================================================ */
+/* ══════════════════════════════════════════════════════════════
+   贛韻今朝 · 一景一格 · 五境五風
+   ─────────────────────────────────────────────────────────────
+   主題  ink      宣紙朱砂 · 水墨飛簷      滕王閣 / 封面 / 封底
+        celadon  青綠山水 · 金碧設色      目錄 / 資料搜集 / 反思
+        glass    毛玻璃 · 鋼藍／鈷藍／青藍  方大特鋼 / 二中 / 規劃館
+        party    赤金黨風 · 五角光芒       軍事公園 / 探究 / 結論
+   ══════════════════════════════════════════════════════════════ */
 
-/* ---------- 0. 變數 ---------- */
+/* ───────── 0 · 令牌 ───────── */
 :root{
-  --paper:#FBF5E9;
-  --paper-2:#F6EBD9;
-  --paper-3:#F1E2CB;
-  --crimson:#B23127;
-  --crimson-d:#8B2318;
-  --crimson-l:#D0574A;
-  --gold:#BE8A3F;
-  --ink:#33291F;
-  --ink-2:#5D4E41;
-  --muted:#8B7866;
-  --hair:rgba(178,49,39,.20);
-  --hair-soft:rgba(120,90,60,.14);
-  --accent:#B23127;
+  --paper:#FCF7EC; --paper2:#F6ECD8; --paper3:#EFE1C6;
+  --cinnabar:#B23127; --cinnabar-d:#8A2118; --cinnabar-l:#D45C4E;
+  --gold:#C0904A; --gold-l:#E6C489; --gold-d:#8C6224;
+  --ink:#2B2318; --ink2:#57483A; --muted:#8C7A66;
+  --celadon:#5C8B79; --celadon-d:#2E5B4D;
+  --line:rgba(178,49,39,.20); --line-soft:rgba(120,90,60,.13);
+  --accent:#B23127; --accent-soft:rgba(178,49,39,.14);
 
-  --font-serif:'Noto Serif TC',"Songti TC","Source Han Serif TC",serif;
-  --font-sans:'Noto Sans TC',"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
-  --font-kai:'LXGW WenKai TC',"Kaiti TC","Noto Serif TC",serif;
+  --serif:'Noto Serif TC',"Songti TC","Source Han Serif TC",serif;
+  --sans:'Noto Sans TC',"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --kai:'LXGW WenKai TC',"Kaiti TC",var(--serif);
 
-  --pad:clamp(28px,4.4vw,84px);
+  --pad:clamp(30px,4.2vw,84px);
   --ease:cubic-bezier(.16,1,.3,1);
-  --curtain:cubic-bezier(.77,0,.175,1);
+  --ease-io:cubic-bezier(.65,0,.35,1);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{
-  background:var(--paper);
-  color:var(--ink);
-  font-family:var(--font-sans);
-  font-weight:400;
-  overflow:hidden;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
+  background:#FCF7EC;color:var(--ink);font-family:var(--sans);
+  overflow:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   letter-spacing:.02em;
 }
-::selection{background:var(--crimson);color:#FDF6E8}
+::selection{background:var(--cinnabar);color:#FDF6E8}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 a{color:inherit;text-decoration:none}
-sup.cite{font-size:9px;color:var(--crimson);margin-left:2px;vertical-align:super;font-family:var(--font-serif)}
+sup.cite{font-size:.62em;color:var(--cinnabar);margin-left:2px;vertical-align:super;font-family:var(--serif);letter-spacing:0}
+em{font-style:normal}
+svg{display:block}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
 
-/* ---------- 1. 紙張與裝飾層 ---------- */
-.ambient{
-  position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:
-    radial-gradient(58% 52% at 82% 8%, rgba(190,138,63,.13) 0%, transparent 62%),
-    radial-gradient(52% 50% at 6% 92%, rgba(178,49,39,.09) 0%, transparent 66%),
-    linear-gradient(160deg,#FCF7EC 0%,#FAF2E4 46%,#F6EBD8 100%);
-}
-.ambient::after{
-  content:"";position:absolute;inset:0;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E");
-  opacity:.30;mix-blend-mode:multiply;
-}
-.vignette{
-  position:fixed;inset:0;z-index:1;pointer-events:none;
-  background:radial-gradient(120% 100% at 50% 45%,transparent 52%,rgba(120,80,50,.13) 100%);
-}
-/* 祥雲底紋（固定在紙面上） */
-.cloud-bed{
-  position:fixed;z-index:0;pointer-events:none;color:var(--crimson);opacity:.026;
-}
-.cloud-bed.a{left:-6vw;bottom:-4vh;width:46vw}
-.cloud-bed.b{right:-8vw;top:-6vh;width:38vw;transform:scaleX(-1)}
-
-/* ---------- 2. 進度與 HUD ---------- */
-.progress{
-  position:fixed;left:0;right:0;top:0;height:2px;z-index:60;
-  background:rgba(178,49,39,.10);
-}
-.progress i{
-  display:block;height:100%;width:0;background:linear-gradient(90deg,var(--crimson-d),var(--crimson),var(--gold));
-  transition:width .7s var(--ease);
-}
-.hud{
-  position:fixed;right:clamp(16px,2.6vw,40px);bottom:clamp(14px,2.4vh,30px);z-index:70;
-  display:flex;align-items:center;gap:10px;
-  padding:7px 10px;border:1px solid var(--hair);border-radius:2px;
-  background:rgba(251,245,233,.82);backdrop-filter:blur(12px);
-  transition:opacity .5s,transform .5s;
-}
-.hud .count{
-  font-family:var(--font-serif);font-size:12px;letter-spacing:.1em;color:var(--ink-2);
-  min-width:56px;text-align:center;
-}
-.hud .count b{color:var(--crimson);font-size:14px}
-.nav-btn{
-  width:26px;height:26px;display:grid;place-items:center;color:var(--crimson);
-  border:1px solid transparent;border-radius:2px;transition:.3s;
-}
-.nav-btn svg{width:15px;height:15px}
-.nav-btn:hover{border-color:var(--hair);background:rgba(178,49,39,.07)}
-.nav-btn:disabled{opacity:.22;cursor:default}
-.section-label{
-  position:fixed;left:clamp(18px,3vw,44px);top:clamp(14px,2.4vh,26px);z-index:70;
-  font-size:10.5px;letter-spacing:.3em;color:var(--muted);
-  transition:opacity .5s;font-family:var(--font-serif);
-}
-.dots{
-  position:fixed;left:50%;transform:translateX(-50%);bottom:clamp(16px,2.6vh,30px);z-index:70;
-  display:flex;gap:9px;transition:opacity .5s;
-}
-.dots button{
-  width:5px;height:5px;border-radius:50%;background:rgba(178,49,39,.26);transition:.35s;
-}
-.dots button.on{background:var(--crimson);width:18px;border-radius:3px}
-body.ui-hidden .hud{opacity:.16}
-body.ui-hidden .dots,body.ui-hidden .section-label{opacity:0}
-
-/* ---------- 3. 版面骨架 ---------- */
+/* ───────── 1 · 舞台 ───────── */
 .deck{position:fixed;inset:0;z-index:2}
 .slide{
-  position:absolute;inset:0;display:flex;flex-direction:column;
+  position:absolute;inset:0;overflow:hidden;
   opacity:0;visibility:hidden;pointer-events:none;
-  transition:opacity .62s var(--ease),transform .95s var(--ease),filter .7s ease;
-  transform:scale(1.012);filter:blur(4px);
+  will-change:opacity,transform;
+  transition:opacity .66s var(--ease),transform .66s var(--ease),visibility 0s linear .66s;
 }
-.slide.is-active{opacity:1;visibility:visible;pointer-events:auto;transform:none;filter:none}
-.slide.is-prev{transform:scale(.988) translateX(-1.6%)}
-.slide.is-next{transform:scale(.988) translateX(1.6%)}
-.slide-inner{
-  position:relative;z-index:3;flex:1;display:flex;flex-direction:column;
-  padding:clamp(46px,7vh,86px) var(--pad) clamp(46px,6.4vh,74px);
-  min-height:0;
-}
+.slide.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .66s var(--ease),transform .66s var(--ease),visibility 0s linear 0s}
+.slide.out-l{opacity:0;transform:scale(1.04) translateX(-2%)}
+.slide.out-r{opacity:0;transform:scale(1.04) translateX(2%)}
+.slide.out-z{opacity:0;transform:scale(.94)}
 
-/* 逐層進場 */
-[data-anim]{opacity:0;transform:translateY(16px);filter:blur(5px)}
-.is-active [data-anim]{
-  animation:riseIn .95s var(--ease) forwards;
-  animation-delay:var(--d,0ms);
+/* 背景層（每頁自帶） */
+.bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.bg img{width:100%;height:100%;object-fit:cover}
+.grain{
+  position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;opacity:.28;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='170' height='170' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");
 }
-@keyframes riseIn{to{opacity:1;transform:none;filter:none}}
+.vig{position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(125% 105% at 50% 44%,transparent 50%,rgba(110,74,44,.15) 100%)}
 
-/* ---------- 4. 通用文字 ---------- */
-.eyebrow{
-  font-family:var(--font-serif);font-size:10.5px;letter-spacing:.34em;
-  color:var(--gold);text-transform:uppercase;margin-bottom:10px;
-}
-h2{
-  font-family:var(--font-serif);font-weight:700;
-  font-size:clamp(25px,2.9vw,44px);line-height:1.24;letter-spacing:.04em;
-  color:var(--crimson-d);
-}
-.agenda-head{
-  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;
-  padding-bottom:clamp(12px,2vh,22px);
-  border-bottom:1px solid var(--hair-soft);
-  position:relative;
-}
-.agenda-head::after{
-  content:"";position:absolute;left:0;bottom:-1px;width:clamp(64px,7vw,110px);height:2px;
-  background:var(--crimson);
-}
-.kicker{
-  font-size:11px;line-height:1.9;letter-spacing:.16em;color:var(--muted);
-  font-family:var(--font-serif);
-}
-.lead{
-  font-size:clamp(13.5px,1.08vw,16.5px);line-height:2.2;color:var(--ink-2);
-  letter-spacing:.02em;
-}
-.lead-sm{font-size:clamp(12.5px,1vw,15.4px);line-height:2.15;color:var(--ink-2)}
-.lead strong,.lead-sm strong{color:var(--crimson-d);font-weight:700}
-.p-copy p{font-size:clamp(12px,.95vw,14.6px);line-height:2.15;color:var(--ink-2)}
-.p-copy p+p{margin-top:clamp(8px,1.3vh,14px)}
-.p-copy strong{color:var(--crimson-d);font-weight:700}
-.cap{
-  font-size:10.5px;letter-spacing:.2em;color:var(--muted);
-  font-family:var(--font-serif);margin-top:10px;
-}
+/* 裝飾層 */
+.deco{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.deco>*{position:absolute}
+.rays{border-radius:50%;pointer-events:none;
+  background:repeating-conic-gradient(from 0deg,currentColor 0 1.1deg,transparent 1.1deg 13deg);
+  -webkit-mask-image:radial-gradient(closest-side,transparent 10%,#000 34%,#000 60%,transparent 94%);
+  mask-image:radial-gradient(closest-side,transparent 10%,#000 34%,#000 60%,transparent 94%)}
+.deco svg{position:absolute}
+.dy{animation:floatY 9s ease-in-out infinite}
+.dy-s{animation:floatY 6.5s ease-in-out infinite}
+.drift{animation:driftX 26s linear infinite}
+.spin{animation:spin 42s linear infinite}
+.spin-r{animation:spin 30s linear infinite reverse}
+.tw{animation:twinkle 3.4s ease-in-out infinite}
+.breathe{animation:breathe 5.5s ease-in-out infinite}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes driftX{0%{transform:translateX(-4%)}50%{transform:translateX(4%)}100%{transform:translateX(-4%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:.95}}
+@keyframes breathe{0%,100%{opacity:.5;transform:scale(1)}50%{opacity:.9;transform:scale(1.06)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes shimmer{0%{background-position:-140% 0}100%{background-position:240% 0}}
 
-/* ---------- 5. 封面 ---------- */
-.cover{justify-content:flex-end}
-.cover-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
-.cover-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
-.cover-scrim{
-  position:absolute;inset:0;z-index:1;
-  background:
-    linear-gradient(98deg,rgba(251,245,233,.99) 0%,rgba(251,245,233,.97) 30%,rgba(251,245,233,.80) 38%,rgba(251,245,233,.34) 46%,rgba(251,245,233,.04) 54%,rgba(251,245,233,0) 60%),
-    linear-gradient(0deg,rgba(251,245,233,.55) 0%,transparent 20%);
+.deco::before,.deco::after{content:"";position:absolute;pointer-events:none}
+.slide[data-theme="ink"] .deco::before,.slide[data-theme="celadon"] .deco::before,.slide[data-theme="party"] .deco::before{
+  inset:clamp(15px,2.1vh,26px);border:1px solid rgba(176,132,62,.24)}
+.slide[data-theme="ink"] .deco::after,.slide[data-theme="celadon"] .deco::after,.slide[data-theme="party"] .deco::after{
+  inset:clamp(21px,2.9vh,33px);border:1px solid rgba(176,132,62,.10)}
+
+/* 內文層 */
+.inner{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;
+  padding:clamp(44px,5.4vh,72px) var(--pad) clamp(58px,7.6vh,96px)}
+
+/* ───────── 2 · 進場動效系統 ───────── */
+[data-anim]{opacity:0}
+.slide.on [data-anim]{
+  animation:riseIn .92s var(--ease) both;
+  animation-delay:calc(var(--d,0) * 1ms);
 }
-.cover-inner{justify-content:center;padding-bottom:clamp(50px,8vh,96px)}
-.cover-top{
-  position:absolute;left:var(--pad);right:var(--pad);top:clamp(30px,5vh,58px);
-  display:flex;justify-content:space-between;align-items:flex-start;gap:20px;
-}
-.school-mark{display:flex;align-items:center;gap:12px}
-.school-mark .dot{
-  width:34px;height:34px;display:grid;place-items:center;flex:none;
-  background:var(--crimson);color:#FDF3DF;font-family:var(--font-serif);
-  font-size:17px;font-weight:700;border-radius:2px;
-  box-shadow:0 3px 10px rgba(139,35,24,.28);
-}
-.school-mark p{font-size:11.5px;line-height:1.6;letter-spacing:.1em;color:var(--ink-2)}
-.school-mark p span{display:block;font-size:10px;letter-spacing:.16em;color:var(--muted);margin-top:2px}
-.cover-title{
-  font-family:var(--font-kai);font-weight:700;
-  font-size:clamp(58px,8.6vw,142px);line-height:1;letter-spacing:.06em;
-  color:var(--crimson);display:flex;gap:.02em;
-  text-shadow:0 2px 24px rgba(251,245,233,.5);
-}
-.cover-title .ch{display:inline-block}
-.cover-sub{
-  margin-top:clamp(10px,2vh,20px);display:flex;align-items:center;gap:14px;
-}
-.cover-sub i{width:clamp(38px,4vw,64px);height:1px;background:var(--crimson);opacity:.5}
-.cover-sub span{
-  font-family:var(--font-serif);font-size:clamp(12.5px,1.15vw,17px);
-  letter-spacing:.24em;color:var(--ink);
-}
-.cover-poem{
-  margin-top:clamp(12px,2.2vh,22px);font-family:var(--font-kai);
-  font-size:clamp(12px,1.05vw,15.5px);letter-spacing:.14em;color:var(--ink-2);opacity:.86;
-}
-.cover-meta{
-  margin-top:clamp(22px,4.4vh,44px);display:flex;gap:clamp(16px,3.4vw,52px);flex-wrap:wrap;
-  padding-top:clamp(14px,2.4vh,22px);border-top:1px solid var(--hair);
-  max-width:min(700px,54%);
-}
-.cover-meta dt{
-  font-family:var(--font-serif);font-size:9.5px;letter-spacing:.28em;
-  color:var(--gold);text-transform:uppercase;margin-bottom:6px;
-}
-.cover-meta dd{font-size:clamp(12px,1vw,14.5px);color:var(--ink);letter-spacing:.05em}
-.cover-meta > div:last-child{max-width:min(440px,38vw)}
-.cover-meta > div:last-child dd{line-height:1.85}
-.cover-meta .editable{
-  cursor:pointer;border-bottom:1px dashed rgba(178,49,39,.42);padding-bottom:1px;
-  transition:.3s;
-}
-.cover-meta .editable:hover{color:var(--crimson);border-bottom-color:var(--crimson)}
-.hint{
-  margin-top:clamp(18px,3.4vh,34px);display:flex;align-items:center;gap:9px;
-  font-size:11px;letter-spacing:.22em;color:var(--muted);
-}
-.hint .arrow{color:var(--crimson);animation:nudge 1.7s ease-in-out infinite}
-@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+[data-anim="fade"].slide.on{animation-name:fadeIn}
+.slide.on [data-anim="fade"]{animation-name:fadeIn}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.slide.on [data-anim="left"]{animation-name:inLeft}
+@keyframes inLeft{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
+.slide.on [data-anim="right"]{animation-name:inRight}
+@keyframes inRight{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}
+.slide.on [data-anim="zoom"]{animation-name:inZoom}
+@keyframes inZoom{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+.slide.on [data-anim="wipe"]{animation-name:inWipe;clip-path:inset(0 100% 0 0)}
+@keyframes inWipe{from{opacity:1;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+.slide.on [data-anim="blur"]{animation-name:inBlur}
+@keyframes inBlur{from{opacity:0;filter:blur(14px);transform:scale(1.03)}to{opacity:1;filter:none;transform:none}}
+
+/* ───────── 3 · 字 ───────── */
+.eyebrow{font-family:var(--sans);font-size:clamp(9.5px,.66vw,11px);font-weight:500;
+  letter-spacing:.42em;text-transform:uppercase;color:var(--gold-d);opacity:.9}
+h2{font-family:var(--serif);font-weight:700;line-height:1.16;letter-spacing:.03em;
+  font-size:clamp(26px,2.55vw,44px);color:var(--ink)}
+.kicker{font-family:var(--sans);font-size:clamp(10px,.72vw,12px);letter-spacing:.18em;
+  color:var(--muted);line-height:1.9;font-weight:400}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
+  padding-bottom:clamp(12px,2vh,24px);border-bottom:1px solid var(--line-soft);margin-bottom:clamp(16px,2.6vh,32px)}
+.head h2{margin-top:6px}
+p{font-size:clamp(12.5px,.86vw,15.5px);line-height:1.98;color:var(--ink2);text-align:justify}
+strong{color:var(--cinnabar);font-weight:600}
+.lead{font-size:clamp(13px,.92vw,16.5px);line-height:2}
+
+/* 頁碼浮水印 */
+.pnum{position:absolute;right:calc(var(--pad) - 10px);bottom:clamp(66px,9vh,104px);z-index:3;
+  font-family:var(--serif);font-size:clamp(52px,7vw,120px);font-weight:900;line-height:.8;
+  color:transparent;-webkit-text-stroke:1px rgba(140,98,36,.20);pointer-events:none;letter-spacing:-.02em}
 
 /* 印章 */
 .seal{
-  position:absolute;right:clamp(26px,5vw,78px);bottom:clamp(78px,11vh,120px);z-index:4;
-  width:clamp(58px,5.6vw,84px);height:clamp(58px,5.6vw,84px);
-  display:grid;place-items:center;text-align:center;
-  font-family:var(--font-serif);font-size:clamp(11px,1.05vw,15px);font-weight:700;
-  line-height:1.28;letter-spacing:.06em;color:#FDF3DF;
-  background:var(--crimson);border-radius:3px;
-  box-shadow:0 6px 22px rgba(139,35,24,.34), inset 0 0 0 2px rgba(253,243,223,.32);
-  opacity:0;transform:rotate(-9deg) scale(.86);
-  transition:opacity .9s var(--ease) .5s,transform .9s var(--ease) .5s;
+  position:absolute;z-index:6;right:calc(var(--pad) - 6px);bottom:clamp(28px,4.4vh,48px);width:clamp(58px,5.2vw,84px);aspect-ratio:1;
+  display:grid;place-items:center;border-radius:4px;
+  background:linear-gradient(150deg,#C0392B,#96231A);
+  color:#FBEED2;font-family:var(--serif);font-weight:700;
+  font-size:clamp(13px,1.05vw,17px);line-height:1.1;letter-spacing:.14em;text-align:center;
+  box-shadow:0 8px 26px rgba(120,30,20,.34),inset 0 0 0 1px rgba(255,240,210,.28);
+  transform:rotate(-7deg);opacity:.94;
 }
-.slide.is-active .seal{opacity:.94;transform:rotate(-7deg) scale(1)}
+.seal::after{content:"";position:absolute;inset:5px;border:1px solid rgba(255,240,210,.42);border-radius:2px}
+.cover .seal{bottom:clamp(96px,13vh,150px)}
+.photo .seal{left:clamp(16px,1.7vw,28px);right:auto;bottom:clamp(54px,8vh,82px);width:clamp(52px,4.4vw,72px);font-size:clamp(11px,.9vw,14px)}
 
-/* ---------- 6. 目錄 / 行程卡 ---------- */
-.route{
-  display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,1.3vw,20px);
-  margin-top:clamp(18px,3.4vh,36px);flex:1;min-height:0;
-}
-.route-card{
-  position:relative;display:flex;flex-direction:column;
-  background:#fff;border:1px solid var(--hair-soft);border-radius:2px;
-  overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s,border-color .5s;
-}
-.route-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(120,80,50,.16);border-color:var(--hair)}
-.route-card .no{
-  position:absolute;left:10px;top:8px;z-index:2;font-family:var(--font-serif);
-  font-size:11px;letter-spacing:.16em;color:#fff;
-  background:rgba(139,35,24,.78);padding:2px 7px;border-radius:1px;
-}
-.route-card .thumb{flex:1;min-height:0;overflow:hidden;position:relative}
-.route-card .thumb img{
-  width:100%;height:100%;object-fit:cover;
-  transition:transform 1.4s var(--ease);transform:scale(1.04);
-}
-.route-card:hover .thumb img{transform:scale(1.12)}
-.route-card h3{
-  font-family:var(--font-serif);font-size:clamp(13px,1.1vw,16.5px);font-weight:700;
-  color:var(--crimson-d);padding:11px 12px 3px;letter-spacing:.05em;
-}
-.route-card p{
-  font-size:10.5px;color:var(--muted);padding:0 12px 12px;letter-spacing:.08em;line-height:1.6;
-}
-.agenda-foot{
-  display:flex;flex-wrap:wrap;gap:clamp(10px,2vw,32px);
-  margin-top:clamp(14px,2.4vh,24px);padding-top:clamp(10px,1.8vh,18px);
-  border-top:1px solid var(--hair-soft);
-}
-.agenda-foot span{font-size:11px;letter-spacing:.16em;color:var(--muted);display:flex;align-items:center;gap:7px}
-.agenda-foot b{
-  font-family:var(--font-serif);color:var(--crimson);font-size:11px;
-  width:19px;height:19px;display:grid;place-items:center;border:1px solid var(--hair);border-radius:50%;
-}
+/* 金線 */
+.hair{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
 
-/* ---------- 7. 兩欄（資料搜集 / 結論） ---------- */
-.two-col{
-  display:grid;grid-template-columns:1.02fr 1.18fr;gap:clamp(20px,3.2vw,52px);
-  flex:1;min-height:0;align-items:center;margin-top:clamp(12px,2.2vh,22px);
+/* ───────── 4 · 封面 ───────── */
+.cover .bg img{filter:saturate(.86) contrast(1.04) brightness(1.02)}
+.cover .scrim{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(102deg,rgba(252,247,236,.995) 0%,rgba(252,247,236,.985) 26%,
+  rgba(252,247,236,.90) 40%,rgba(250,242,226,.52) 52%,rgba(248,238,218,.12) 66%,rgba(246,234,212,0) 80%)}
+.cover .scrim2{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(0deg,rgba(252,247,236,.96) 0%,rgba(252,247,236,.86) 7%,rgba(252,247,236,.42) 15%,transparent 28%),
+  linear-gradient(180deg,rgba(252,247,236,.55) 0%,transparent 16%)}
+.cover-inner{justify-content:space-between}
+.cover-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand .dot{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:var(--cinnabar);color:#FBEED2;font-family:var(--serif);font-weight:700;font-size:19px;
+  box-shadow:0 6px 18px rgba(140,35,24,.28)}
+.brand p{font-family:var(--serif);font-size:clamp(11.5px,.86vw,14px);letter-spacing:.16em;
+  color:var(--ink);line-height:1.7;font-weight:600}
+.brand span{display:block;font-family:var(--sans);font-size:clamp(9px,.66vw,11px);letter-spacing:.14em;
+  color:var(--muted);font-weight:400;margin-top:2px}
+.cover-title{
+  font-family:var(--serif);font-weight:900;line-height:1;letter-spacing:.06em;
+  font-size:clamp(64px,11.2vw,168px);color:var(--ink);
+  display:flex;gap:.03em;margin:auto 0;
+  text-shadow:0 2px 0 rgba(255,255,255,.5);
 }
-.two-col.top{align-items:start;padding-top:clamp(16px,3vh,34px)}
-.figure{position:relative;height:100%;max-height:100%;display:flex;flex-direction:column;justify-content:center}
-.figure img{
-  width:100%;height:100%;max-height:clamp(200px,52vh,460px);object-fit:cover;
-  border-radius:2px;box-shadow:0 16px 46px rgba(110,70,40,.18);
-}
-.figure::after{
-  content:"";position:absolute;left:0;bottom:-6px;width:clamp(52px,5vw,80px);height:3px;
-  background:var(--crimson);opacity:.7;
-}
-.dims{
-  display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.2vw,16px);
-  margin-top:clamp(12px,2.2vh,20px);
-}
-.dim{
-  border-left:2px solid rgba(178,49,39,.32);padding:4px 0 4px 12px;
-}
-.dim dt{font-family:var(--font-serif);font-size:10px;letter-spacing:.2em;color:var(--gold)}
-.dim dd{font-size:clamp(12px,.98vw,14px);font-weight:700;color:var(--ink);margin:3px 0 4px;letter-spacing:.03em}
-.dim p{font-size:10.5px;line-height:1.75;color:var(--muted)}
+.cover-title .ch{display:inline-block;opacity:0;transform:translateY(46px) rotate(3deg);
+  animation:chIn 1.15s var(--ease) forwards}
+.cover-title .ch:nth-child(1){animation-delay:.16s}
+.cover-title .ch:nth-child(2){animation-delay:.30s}
+.cover-title .ch:nth-child(3){animation-delay:.44s}
+.cover-title .ch:nth-child(4){animation-delay:.58s}
+.cover-title .ch:nth-child(2){color:var(--cinnabar)}
+@keyframes chIn{to{opacity:1;transform:none}}
+.cover-sub{display:flex;align-items:center;gap:16px;margin-top:clamp(10px,2vh,22px)}
+.cover-sub i{width:clamp(48px,5vw,84px);height:1px;background:var(--cinnabar);opacity:.6}
+.cover-sub span{font-family:var(--sans);font-size:clamp(11.5px,.9vw,15px);letter-spacing:.30em;color:var(--ink2)}
+.cover-poem{margin-top:14px;font-family:var(--kai);font-size:clamp(12.5px,.94vw,16px);
+  color:var(--gold-d);letter-spacing:.08em;line-height:1.8}
+.cover-meta{display:flex;gap:clamp(22px,3.4vw,58px);margin-top:clamp(18px,3vh,34px);
+  padding-top:clamp(14px,2vh,22px);border-top:1px solid var(--line);flex-wrap:wrap}
+.cover-meta dt{font-family:var(--sans);font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:6px}
+.cover-meta dd{font-family:var(--serif);font-size:clamp(13px,1vw,17px);color:var(--ink);letter-spacing:.06em;font-weight:600}
+.cover-meta dd.editable{cursor:pointer;border-bottom:1px dashed rgba(178,49,39,.35);transition:.3s}
+.cover-meta dd.editable:hover{color:var(--cinnabar)}
+.cover .kicker{color:rgba(255,250,240,.9);text-shadow:0 2px 14px rgba(30,18,8,.55)}
+.cover .brand p,.cover .brand span{text-shadow:0 1px 10px rgba(255,250,240,.8)}
+.cover-meta .wide{max-width:44ch}
+.cover-meta .wide dd{font-size:clamp(11px,.8vw,13.5px);font-weight:400;line-height:1.7;color:var(--ink2)}
+.hint{display:flex;align-items:center;gap:9px;font-family:var(--sans);font-size:10.5px;
+  letter-spacing:.24em;color:var(--muted);margin-top:clamp(14px,2.4vh,26px)}
+.hint .arrow{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;
+  border:1px solid rgba(178,49,39,.3);color:var(--cinnabar);animation:nudge 1.9s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
 
-/* ---------- 8. 章節頁 ---------- */
-.divider{background:var(--paper-2);position:absolute;inset:0;overflow:hidden}
-.divider-bg{position:absolute;right:0;top:0;bottom:0;width:45%;z-index:0}
-.divider-bg img{width:100%;height:100%;object-fit:cover;object-position:52% 46%}
-.divider-bg::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,var(--paper-2) 0%,rgba(246,235,217,.55) 22%,rgba(246,235,217,.06) 54%,transparent 76%);
-}
-.divider-text{max-width:min(620px,54%);position:relative;z-index:2;margin:auto 0}
-.chapter-num{
-  font-family:var(--font-serif);font-weight:900;
-  font-size:clamp(80px,9.4vw,140px);line-height:1;
-  color:rgba(178,49,39,.20);
-  letter-spacing:.02em;margin-bottom:clamp(6px,1.2vh,12px);
-}
-.divider-text h2{font-size:clamp(34px,4.4vw,68px);margin-bottom:clamp(12px,2vh,20px)}
-.divider-text p{font-size:clamp(12.5px,1vw,15px);line-height:2.15;color:var(--ink-2)}
+/* ───────── 5 · 目錄 · 五境卡 ───────── */
+.route{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,1.1vw,18px);flex:1;align-items:stretch}
+.rc{position:relative;display:flex;flex-direction:column;min-height:0;border-radius:3px;overflow:hidden;
+  background:rgba(255,255,255,.5);border:1px solid var(--line-soft);
+  box-shadow:0 10px 30px rgba(90,60,30,.07);transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
+.rc:hover{transform:translateY(-9px);box-shadow:0 22px 48px rgba(90,60,30,.15)}
+.rc .thumb{position:relative;flex:1;min-height:0;overflow:hidden}
+.rc .thumb img{width:100%;height:100%;object-fit:cover;filter:saturate(.88) contrast(1.03);
+  transition:transform 1.2s var(--ease)}
+.rc:hover .thumb img{transform:scale(1.08)}
+.rc .thumb::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(43,35,24,.62) 0%,rgba(43,35,24,.06) 46%,transparent 70%)}
+.rc .no{position:absolute;left:9px;top:8px;z-index:2;font-family:var(--serif);font-size:11px;
+  font-weight:700;letter-spacing:.1em;color:#FBF3E2;background:rgba(178,49,39,.9);
+  padding:2px 7px;border-radius:2px}
+.rc .nm{position:absolute;left:10px;bottom:8px;z-index:2;font-family:var(--serif);
+  font-size:clamp(13px,1.02vw,17px);font-weight:700;color:#FFF8EA;letter-spacing:.08em;
+  text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.rc .bd{padding:11px 12px 13px;flex:none;display:flex;flex-direction:column;gap:5px}
+.rc .bd p{font-size:clamp(10px,.7vw,12px);line-height:1.72;color:var(--muted);text-align:left}
+.rc .bd b{font-family:var(--serif);font-size:clamp(10.5px,.76vw,13px);color:var(--cinnabar);
+  letter-spacing:.1em;font-weight:600}
+.agenda-foot{display:flex;gap:clamp(12px,2.2vw,34px);margin-top:clamp(14px,2.4vh,28px);
+  padding-top:clamp(10px,1.6vh,18px);border-top:1px solid var(--line-soft);flex-wrap:wrap}
+.agenda-foot span{font-size:clamp(10px,.72vw,12.5px);letter-spacing:.1em;color:var(--ink2)}
+.agenda-foot b{font-family:var(--serif);color:var(--cinnabar);margin-right:7px;font-size:1.06em}
 
-/* ---------- 9. 五境內頁 ---------- */
-.slide--lm{
-  flex-direction:row;align-items:stretch;background:var(--paper);
-}
-.lm-photo{
-  position:relative;width:47%;flex:none;overflow:hidden;
-  clip-path:polygon(11% 0,100% 0,100% 100%,0 100%);
-}
-.lm-photo::after{
-  content:"";position:absolute;inset:0;z-index:3;pointer-events:none;
-  background:var(--crimson);
-  clip-path:polygon(11% 0,calc(11% + 7px) 0,7px 100%,0 100%);
-  opacity:.85;
-}
-.lm-photo img{
-  width:100%;height:100%;object-fit:cover;
-  transform:scale(1.08);transition:transform 9s var(--ease);
-}
-.is-active .lm-photo img{transform:scale(1.0)}
-.lm-photo .cap{
-  position:absolute;left:calc(11% + clamp(18px,2vw,34px));bottom:clamp(16px,2.8vh,30px);z-index:4;
-  color:#FDF6E8;margin:0;font-size:10.5px;letter-spacing:.2em;
-  text-shadow:0 1px 10px rgba(40,20,10,.6);
-}
-.lm-photo .cap::before{
-  content:"";display:inline-block;width:22px;height:1px;background:rgba(253,246,232,.7);
-  vertical-align:middle;margin-right:9px;
-}
-.lm-badge{
-  position:absolute;left:calc(11% + clamp(18px,2vw,34px));top:clamp(18px,3.4vh,40px);z-index:4;
-  font-family:var(--font-serif);font-size:10px;letter-spacing:.24em;
-  color:#FDF6E8;border:1px solid rgba(253,246,232,.5);
-  padding:5px 12px;border-radius:1px;backdrop-filter:blur(4px);
-  background:rgba(80,30,20,.18);
-}
-.lm-body{
-  flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;
-  padding:clamp(40px,7vh,80px) clamp(28px,3.6vw,64px) clamp(40px,7vh,80px) clamp(30px,4vw,72px);
-  overflow:hidden;
-}
-.lm-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:clamp(8px,1.6vh,14px)}
-.lm-eyebrow .idx{
-  font-family:var(--font-serif);font-size:11px;letter-spacing:.2em;color:var(--crimson);
-}
-.lm-eyebrow .cat{
-  font-size:10.5px;letter-spacing:.22em;color:var(--muted);
-  padding-left:14px;border-left:1px solid var(--hair);
-}
-.lm-title{
-  font-family:var(--font-serif);font-weight:700;
-  font-size:clamp(28px,3.5vw,54px);line-height:1.14;letter-spacing:.03em;
-  color:var(--crimson-d);margin-bottom:clamp(8px,1.6vh,16px);
-}
-.lm-motto{
-  font-family:var(--font-kai);font-size:clamp(12.5px,1.1vw,16.5px);
-  letter-spacing:.12em;color:var(--gold);margin-bottom:clamp(10px,1.8vh,18px);
-}
-.lm-desc{
-  font-size:clamp(12px,.96vw,14.6px);line-height:2.1;color:var(--ink-2);
-  max-width:56ch;margin-bottom:clamp(12px,2vh,20px);
-}
-.metrics{
-  display:flex;gap:clamp(16px,2.6vw,44px);padding:clamp(10px,1.8vh,16px) 0;
-  border-top:1px solid var(--hair-soft);border-bottom:1px solid var(--hair-soft);
-  margin-bottom:clamp(12px,2vh,20px);
-}
-.metric dt{font-size:9.5px;letter-spacing:.2em;color:var(--gold);margin-bottom:4px}
-.metric dd{font-family:var(--font-serif);font-size:clamp(13px,1.1vw,17px);font-weight:700;color:var(--ink)}
-.points{list-style:none;display:flex;flex-direction:column;gap:clamp(5px,.9vh,10px);margin-bottom:clamp(12px,2vh,20px)}
-.points li{
-  position:relative;padding-left:18px;font-size:clamp(11.5px,.92vw,13.8px);
-  line-height:1.95;color:var(--ink-2);
-}
-.points li::before{
-  content:"";position:absolute;left:2px;top:.82em;width:5px;height:5px;
-  background:var(--crimson);transform:rotate(45deg);opacity:.75;
-}
-.curr{
-  display:flex;gap:12px;align-items:flex-start;
-  background:linear-gradient(90deg,rgba(178,49,39,.07),rgba(178,49,39,.02));
-  border-left:3px solid var(--crimson);padding:clamp(10px,1.6vh,15px) clamp(12px,1.6vw,18px);
-}
-.curr b{
-  font-family:var(--font-serif);font-size:11px;letter-spacing:.1em;color:#FDF3DF;
-  background:var(--crimson);width:20px;height:20px;display:grid;place-items:center;
-  border-radius:1px;flex:none;margin-top:2px;
-}
-.curr p{font-size:clamp(10.5px,.86vw,12.8px);line-height:1.95;color:var(--ink-2)}
-.curr-col{flex-direction:column;gap:7px}
-.curr-col b{align-self:flex-start}
+/* ───────── 6 · 資料搜集 ───────── */
+.two{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(20px,3vw,50px);flex:1;min-height:0}
+.fig{position:relative;border-radius:3px;overflow:hidden;box-shadow:0 18px 44px rgba(80,54,28,.16)}
+.fig img{width:100%;height:100%;object-fit:cover;filter:saturate(.86) contrast(1.05)}
+.fig::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,245,225,.35)}
+.fig .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;
+  font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:rgba(255,248,235,.9);
+  background:linear-gradient(0deg,rgba(30,22,14,.66),transparent)}
+.copy{display:flex;flex-direction:column;gap:clamp(8px,1.3vh,15px);min-height:0;overflow:hidden;justify-content:space-between}
+.copy p{font-size:clamp(11.6px,.8vw,14.4px);line-height:1.95}
+.dims{display:grid;grid-template-columns:1fr 1fr;gap:clamp(6px,.8vh,11px) clamp(10px,1.2vw,18px);margin-top:2px}
+.dim{position:relative;padding:clamp(7px,1vh,13px) 11px clamp(7px,1vh,13px) 13px;display:flex;flex-direction:column;justify-content:center;border-left:2px solid var(--celadon);
+  background:linear-gradient(90deg,rgba(92,139,121,.075),transparent 88%);border-radius:0 3px 3px 0}
+.dim dt{font-family:var(--serif);font-size:clamp(11px,.8vw,13.5px);font-weight:700;color:var(--celadon-d);letter-spacing:.1em}
+.dim dd{font-family:var(--sans);font-size:clamp(9.5px,.68vw,11.5px);color:var(--gold-d);
+  letter-spacing:.08em;margin:3px 0 4px}
+.dim p{font-size:clamp(10px,.7vw,12px);line-height:1.7;color:var(--muted);text-align:left}
+.note{display:flex;align-items:center;gap:clamp(10px,1.4vw,20px);padding-top:clamp(8px,1.2vh,14px);
+  border-top:1px solid var(--line-soft)}
+.note .q{font-family:var(--kai);font-size:clamp(11px,.82vw,14px);color:var(--celadon-d);letter-spacing:.06em;line-height:1.7}
+.note .q b{color:var(--gold-d);font-weight:400}
+.note .sk{flex:0 0 auto;width:clamp(34px,2.8vw,46px);height:clamp(34px,2.8vw,46px);border-radius:3px;
+  display:grid;place-items:center;border:1px solid rgba(92,139,121,.5);color:var(--celadon-d);
+  font-family:var(--serif);font-size:clamp(13px,1vw,16px);font-weight:700;transform:rotate(-4deg)}
 
-/* ---------- 10. 探究 ---------- */
-.question{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,1.8vh,18px);padding-top:clamp(8px,1.6vh,16px)}
-.q-tags{display:flex;gap:9px;flex-wrap:wrap}
-.q-tag{
-  font-size:10px;letter-spacing:.22em;color:var(--crimson);
-  border:1px solid var(--hair);padding:5px 12px;border-radius:1px;
-  background:rgba(178,49,39,.04);
-}
-blockquote{
-  font-family:var(--font-serif);font-weight:600;
-  font-size:clamp(20px,2.5vw,38px);line-height:1.62;letter-spacing:.05em;
-  color:var(--ink);position:relative;padding-left:clamp(16px,2vw,30px);
-  border-left:3px solid var(--crimson);max-width:min(1000px,94%);
-}
-blockquote span{color:var(--crimson);white-space:nowrap}
-.q-path{
-  display:flex;align-items:center;gap:clamp(8px,1.2vw,18px);
-  margin-top:clamp(10px,1.8vh,20px);padding:clamp(12px,1.8vh,18px) clamp(16px,2vw,26px);
-  border:1px solid var(--hair-soft);border-left:3px solid var(--crimson);
-  background:linear-gradient(90deg,rgba(178,49,39,.05),rgba(178,49,39,.01));
-  max-width:min(820px,92%);
-}
-.qp{display:flex;flex-direction:column;gap:4px;flex:none}
-.qp span{
-  font-family:var(--font-serif);font-size:9.5px;letter-spacing:.04em;color:var(--crimson);
-  width:19px;height:19px;display:grid;place-items:center;border:1px solid rgba(178,49,39,.45);
-  border-radius:50%;margin-bottom:2px;
-}
-.qp b{font-family:var(--font-serif);font-size:clamp(12.5px,1.05vw,16px);font-weight:700;letter-spacing:.08em;color:var(--ink)}
-.qp i{font-style:normal;font-size:11px;letter-spacing:.1em;color:var(--muted)}
-.q-line{flex:1;height:1px;min-width:14px;position:relative;
-  background:linear-gradient(90deg,rgba(178,49,39,.42),rgba(178,49,39,.14));}
-.q-line::after{content:"";position:absolute;right:0;top:-2.5px;border-left:5px solid rgba(178,49,39,.32);
-  border-top:3px solid transparent;border-bottom:3px solid transparent}
+/* ───────── 7 · 章節頁 ───────── */
+.divider .bg img{filter:saturate(.72) contrast(1.06) brightness(.86)}
+.divider .scrim{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(90deg,rgba(24,17,11,.86) 0%,rgba(30,22,14,.68) 34%,rgba(30,22,14,.16) 64%,rgba(30,22,14,.34) 100%)}
+.divider .inner{justify-content:center}
+.divider .box{max-width:min(760px,66%)}
+.chap{display:flex;align-items:baseline;gap:clamp(12px,1.6vw,26px);margin-bottom:6px}
+.chap .num{font-family:var(--serif);font-weight:900;line-height:.9;
+  font-size:clamp(56px,7.4vw,116px);color:transparent;
+  -webkit-text-stroke:1.6px rgba(230,196,137,.78)}
+.chap .ttl{font-family:var(--serif);font-weight:900;font-size:clamp(34px,4.4vw,72px);
+  color:#FCF4E4;letter-spacing:.12em;line-height:1}
+.divider .eyebrow{color:rgba(230,196,137,.9)}
+.divider p{color:rgba(252,244,228,.78);font-size:clamp(12px,.86vw,14.6px);line-height:2.05;
+  margin-top:clamp(14px,2.2vh,26px);max-width:56ch}
+.divider .quote{font-family:var(--kai);color:rgba(230,196,137,.9);font-size:clamp(13px,1vw,17px);
+  letter-spacing:.1em;margin-top:clamp(14px,2.4vh,28px)}
 
-.args{
-  display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:min-content;
-  gap:clamp(12px,1.6vw,24px);flex:1;min-height:0;margin-top:clamp(12px,2.2vh,22px);
-  align-content:center;
-}
-.arg{
-  position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;
-  padding:clamp(22px,2.4vw,38px);background:#fff;
-  border:1px solid var(--hair-soft);border-top:3px solid var(--crimson);border-radius:2px;
-  transition:transform .6s var(--ease),box-shadow .6s;
-}
-.arg:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(120,80,50,.13)}
-.arg .cn{
-  font-family:var(--font-serif);font-size:10.5px;letter-spacing:.22em;color:var(--crimson);
-  margin-bottom:9px;
-}
-.arg h3{
-  font-family:var(--font-serif);font-size:clamp(14px,1.28vw,19px);font-weight:700;
-  line-height:1.5;color:var(--crimson-d);margin-bottom:10px;letter-spacing:.02em;
-}
-.arg p{font-size:clamp(11.5px,.94vw,13.8px);line-height:2.05;color:var(--ink-2)}
-.arg::after{
-  content:attr(data-wm);position:absolute;right:clamp(8px,1.2vw,18px);bottom:clamp(0px,.4vw,6px);
-  font-family:var(--font-serif);font-weight:900;font-size:clamp(64px,6.4vw,104px);line-height:.8;
-  color:var(--crimson);opacity:.055;pointer-events:none;
-}
-.summary-line{
-  margin-top:clamp(10px,1.8vh,18px);padding-top:clamp(10px,1.6vh,16px);
-  border-top:1px solid var(--hair-soft);
-}
-.summary-line span{font-size:clamp(11.5px,.92vw,13.6px)!important;line-height:1.95!important;color:var(--ink-2)!important}
+/* ───────── 8 · 景點 · 通用骨架 ───────── */
+.site{display:grid;grid-template-columns:47% 1fr;height:100%;position:relative;z-index:3}
+.site.rev{grid-template-columns:1fr 47%}
+.site.rev .photo{order:2}
+.site .photo{position:relative;overflow:hidden}
+.site .photo svg,.site .body>svg{position:absolute;pointer-events:none}
+.site .photo img{width:100%;height:100%;object-fit:cover}
+.site .photo .cap{position:absolute;left:0;bottom:0;right:0;padding:34px 20px 14px;
+  font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:rgba(255,248,236,.88);
+  background:linear-gradient(0deg,rgba(16,11,7,.88) 0%,rgba(16,11,7,.5) 46%,transparent 100%);z-index:3;letter-spacing:.22em}
+.site .body{position:relative;padding:clamp(40px,5vh,66px) var(--pad) clamp(34px,4.4vh,58px);
+  display:flex;flex-direction:column;justify-content:center;gap:clamp(7px,1.1vh,13px);min-width:0}
+.site-idx{display:flex;align-items:center;gap:12px}
+.site-idx .n{font-family:var(--serif);font-size:clamp(11px,.8vw,13px);letter-spacing:.18em;
+  color:var(--gold-d);font-weight:700}
+.site-idx .bar{flex:0 0 clamp(22px,2.4vw,44px);height:1px;background:currentColor;opacity:.42;color:var(--gold-d)}
+.site-idx .cat{font-family:var(--sans);font-size:clamp(9.5px,.68vw,11.5px);letter-spacing:.26em;color:var(--muted)}
+.site-t{font-family:var(--serif);font-weight:900;line-height:1.1;letter-spacing:.05em;
+  font-size:clamp(28px,3.1vw,54px);margin-top:2px}
+.site-m{font-family:var(--kai);font-size:clamp(12px,.92vw,16px);letter-spacing:.08em;
+  color:var(--gold-d);line-height:1.7}
+.site-d{font-size:clamp(11.6px,.8vw,14.2px);line-height:1.95;margin-top:2px}
+.mets{display:flex;gap:clamp(10px,1.6vw,26px);flex-wrap:wrap;margin:clamp(4px,.7vh,9px) 0;
+  padding:clamp(8px,1.2vh,14px) 0;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.met dt{font-family:var(--sans);font-size:9.5px;letter-spacing:.2em;color:var(--muted);margin-bottom:3px}
+.met dd{font-family:var(--serif);font-size:clamp(13px,1.06vw,18px);font-weight:700;color:var(--cinnabar);letter-spacing:.04em}
+.pts{display:flex;flex-direction:column;gap:clamp(3px,.55vh,7px)}
+.pts li{list-style:none;position:relative;padding-left:17px;font-size:clamp(10.8px,.74vw,13.2px);
+  line-height:1.8;color:var(--ink2)}
+.pts li::before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;
+  border:1px solid var(--cinnabar);transform:rotate(45deg)}
+.goal{display:flex;gap:11px;align-items:flex-start;margin-top:clamp(5px,1vh,14px);padding-top:clamp(8px,1.2vh,14px);border-top:1px dashed rgba(178,49,39,.16)}
+.goal b{flex:0 0 auto;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;
+  background:var(--cinnabar);color:#FDF2DC;font-family:var(--serif);font-size:12px;font-weight:700;
+  box-shadow:0 4px 12px rgba(140,35,24,.3)}
+.goal p{font-size:clamp(10px,.7vw,12.2px);line-height:1.78;color:var(--muted);text-align:left}
 
-/* 結論頁 */
-.band{
-  position:relative;height:clamp(120px,26vh,240px);margin-top:clamp(14px,2.6vh,28px);
-  overflow:hidden;border-radius:2px;
-}
-.band img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
-.band::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(251,245,233,.55),transparent 32%,rgba(60,25,15,.42) 100%);
-}
-.band span{
-  position:absolute;right:clamp(18px,3vw,44px);bottom:clamp(12px,2.2vh,24px);z-index:2;
-  font-family:var(--font-kai);font-size:clamp(20px,2.6vw,42px);letter-spacing:.2em;
-  color:#FFF8EA;text-shadow:0 2px 18px rgba(50,20,10,.6);
-}
+/* ───────── 9 · 宣紙景點（滕王閣） ───────── */
+.s-ink{background:
+  radial-gradient(60% 50% at 82% 10%,rgba(190,138,63,.13),transparent 62%),
+  linear-gradient(165deg,#FCF7EC 0%,#FAF1E1 48%,#F4E7D0 100%)}
+.s-ink .site .photo{mask-image:linear-gradient(90deg,#000 0%,#000 82%,transparent 99%);
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 82%,transparent 99%)}
+.s-ink .site .photo img{filter:saturate(.84) contrast(1.06) sepia(.10)}
+.s-ink .site .photo::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(200deg,rgba(190,138,63,.18),transparent 40%,rgba(60,40,20,.24))}
+.s-ink .site-t{color:var(--ink)}
+.s-ink .site-t em{color:var(--cinnabar)}
 
-/* ---------- 11. 反思 ---------- */
-.reflect{
-  display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:min-content;
-  gap:clamp(12px,1.6vw,22px);flex:1;min-height:0;margin-top:clamp(12px,2.2vh,22px);
-  align-content:center;
-}
-.ref{
-  position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;
-  padding:clamp(20px,2.1vw,32px);background:#fff;border:1px solid var(--hair-soft);border-radius:2px;
-  transition:border-color .5s,transform .6s var(--ease),box-shadow .6s;
-}
-.ref:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(120,80,50,.12)}
-.ref .n{
-  font-family:var(--font-serif);font-size:11px;letter-spacing:.2em;color:var(--crimson);
-  margin-bottom:7px;
-}
-.ref h3{
-  font-family:var(--font-serif);font-size:clamp(13px,1.15vw,17px);font-weight:700;
-  color:var(--crimson-d);margin-bottom:8px;letter-spacing:.03em;line-height:1.5;
-}
-.ref p{font-size:clamp(11px,.88vw,13.2px);line-height:2;color:var(--ink-2)}
-.ref::after{
-  content:attr(data-n);position:absolute;right:clamp(8px,1.1vw,16px);bottom:clamp(0px,.4vw,6px);
-  font-family:var(--font-serif);font-weight:900;font-size:clamp(44px,4.4vw,70px);line-height:.8;
-  color:var(--crimson);opacity:.045;pointer-events:none;
-}
+/* ───────── 10 · 毛玻璃景點 ───────── */
+.s-glass{color:#E9F2FB}
+.s-glass .bg{background:radial-gradient(80% 70% at 78% 18%,var(--gl1),transparent 66%),
+  radial-gradient(70% 66% at 12% 88%,var(--gl2),transparent 70%),
+  linear-gradient(158deg,#06121F 0%,#081A2C 52%,#040C16 100%)}
+.s-glass .bg img{opacity:.34;filter:blur(1.6px) saturate(.62) contrast(1.08);transform:scale(1.06)}
+.s-glass .bg .tint{position:absolute;inset:0;
+  background:linear-gradient(158deg,rgba(6,20,38,.82),rgba(8,28,52,.66) 50%,rgba(3,10,20,.9));
+  mix-blend-mode:multiply}
+.s-glass .grain{mix-blend-mode:overlay;opacity:.18}
+.s-glass .vig{background:radial-gradient(120% 100% at 50% 42%,transparent 44%,rgba(0,6,14,.62) 100%)}
+/* 光斑 */
+.blob{position:absolute;border-radius:50%;filter:blur(72px);pointer-events:none;z-index:1;opacity:.62}
+.s-glass .site .photo::before{content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(155deg,#2A6C9E 0%,#12395F 46%,#071A2E 100%);
+  mix-blend-mode:color;opacity:.78;pointer-events:none}
+.s-glass .site .photo{border-right:1px solid rgba(255,255,255,.10)}
+.s-glass .site.rev .photo{border-right:0;border-left:1px solid rgba(255,255,255,.10)}
+.s-glass .site .photo img{filter:saturate(.55) contrast(1.08) brightness(.66)}
+.s-glass .site .photo::after{content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(100deg,rgba(10,34,60,.10) 0%,rgba(12,40,70,.42) 52%,var(--gl3) 100%);
+  mix-blend-mode:multiply}
+.s-glass .site.rev .photo::after{background:linear-gradient(260deg,rgba(10,34,60,.10) 0%,rgba(12,40,70,.42) 52%,var(--gl3) 100%)}
+.s-glass .site .body::before{content:"";position:absolute;z-index:-1;
+  inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);
+  border-radius:20px;
+  background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.035) 46%,rgba(255,255,255,.07));
+  border:1px solid rgba(255,255,255,.17);
+  backdrop-filter:blur(26px) saturate(155%);-webkit-backdrop-filter:blur(26px) saturate(155%);
+  box-shadow:0 26px 70px rgba(0,10,24,.42),inset 0 1px 0 rgba(255,255,255,.34),
+    inset 0 -1px 0 rgba(255,255,255,.06)}
+.s-glass .site .body::after{content:"";position:absolute;z-index:-1;
+  inset:clamp(14px,1.9vh,24px) clamp(12px,1.5vw,26px);border-radius:20px;pointer-events:none;
+  background:radial-gradient(120% 60% at 20% 0%,rgba(255,255,255,.16),transparent 60%)}
+.s-glass .site-t{color:#F4FAFF;text-shadow:0 4px 30px rgba(0,20,40,.6)}
+.s-glass .site-t em{color:var(--glow)}
+.s-glass .site-m{color:var(--glow-soft)}
+.s-glass .site-d{color:rgba(226,240,252,.80)}
+.s-glass .site-idx .n,.s-glass .site-idx .bar{color:var(--glow-soft)}
+.s-glass .site-idx .cat{color:rgba(200,222,242,.6)}
+.s-glass .mets{border-color:rgba(255,255,255,.14)}
+.s-glass .met dt{color:rgba(190,214,236,.62)}
+.s-glass .met dd{color:var(--glow)}
+.s-glass .pts li{color:rgba(226,240,252,.80)}
+.s-glass .pts li::before{border-color:var(--glow)}
+.s-glass .goal b{background:linear-gradient(140deg,var(--glow),var(--glow-d));color:#04101C;
+  box-shadow:0 6px 20px rgba(90,170,235,.35)}
+.s-glass .goal p{color:rgba(200,222,242,.66)}
+.s-glass .pnum{-webkit-text-stroke:1px rgba(140,200,240,.16)}
 
-/* ---------- 12. 影像誌 ---------- */
-.gallery{
-  display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;
-  gap:clamp(12px,1.6vw,22px);flex:1;min-height:0;margin-top:clamp(12px,2.2vh,22px);
-}
-.shot{
-  display:flex;flex-direction:column;background:#fff;
-  border:1px solid var(--hair-soft);border-radius:2px;overflow:hidden;
-}
-.shot .ph{position:relative;flex:1;min-height:0;overflow:hidden;background:#EADFCC}
-.shot .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.shot:hover .ph img{transform:scale(1.05)}
-.shot .tag{
-  position:absolute;left:10px;top:10px;font-size:9.5px;letter-spacing:.18em;
-  color:#FDF6E8;background:rgba(139,35,24,.82);padding:4px 9px;border-radius:1px;
-}
-.shot .bd{padding:clamp(10px,1.4vh,16px) clamp(12px,1.2vw,18px);display:flex;align-items:center;justify-content:space-between;gap:10px}
-.shot .bd h3{font-family:var(--font-serif);font-size:clamp(12px,1vw,15px);color:var(--crimson-d);margin-bottom:3px}
-.shot .bd p{font-size:10px;color:var(--muted);line-height:1.7}
-.upload{
-  font-size:9.5px;letter-spacing:.14em;color:var(--crimson);cursor:pointer;
-  border:1px solid var(--hair);padding:5px 9px;border-radius:1px;white-space:nowrap;
-  transition:.3s;flex:none;
-}
-.upload:hover{background:var(--crimson);color:#FDF6E8;border-color:var(--crimson)}
+/* 玻璃卡 */
+.gcard{position:relative;border-radius:16px;overflow:hidden;
+  background:linear-gradient(150deg,rgba(255,255,255,.105),rgba(255,255,255,.028) 52%,rgba(255,255,255,.06));
+  border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);
+  box-shadow:0 22px 60px rgba(0,10,24,.46),inset 0 1px 0 rgba(255,255,255,.28),
+    inset 0 -1px 0 rgba(255,255,255,.05)}
+.gcard::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent)}
+.gchip{position:relative;border-radius:12px;padding:9px 12px;
+  background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+  box-shadow:0 10px 26px rgba(0,10,24,.34),inset 0 1px 0 rgba(255,255,255,.24)}
+.gchip dt{font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:rgba(190,214,236,.6);margin-bottom:3px}
+.gchip dd{font-family:var(--serif);font-size:clamp(12px,.94vw,16px);font-weight:700;color:#F2F9FF;letter-spacing:.04em}
+.gchip dd em{color:var(--glow);font-size:.8em;margin-left:2px}
+.s-glass .seal{background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.06));
+  color:var(--glow);box-shadow:0 8px 26px rgba(0,0,0,.3),inset 0 0 0 1px rgba(255,255,255,.3)}
+.s-glass .seal::after{border-color:rgba(255,255,255,.32)}
+/* 玻璃頁的科技線 */
+.wire{position:absolute;left:0;right:0;bottom:0;height:30%;z-index:4;pointer-events:none;opacity:.34}
+.wire path{stroke:var(--glow);stroke-width:1;fill:none;opacity:.35;
+  stroke-dasharray:1200;stroke-dashoffset:1200}
+.slide.on .wire path{animation:draw 3.4s var(--ease) forwards .3s}
+.scanline{position:absolute;left:0;right:0;height:1px;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--glow),transparent);opacity:.5;
+  animation:scanY 7s linear infinite}
+@keyframes scanY{0%{top:8%;opacity:0}12%{opacity:.55}88%{opacity:.55}100%{top:92%;opacity:0}}
 
-/* ---------- 13. 參考 ---------- */
-.refs{
-  display:grid;grid-template-columns:1.42fr .78fr;gap:clamp(24px,3.4vw,56px);
-  flex:1;align-content:center;align-items:start;margin-top:clamp(10px,1.8vh,18px);
-}
-.cites{list-style:none;display:flex;flex-direction:column;gap:clamp(9px,1.4vh,16px)}
-.cites li{
-  display:flex;gap:12px;font-size:clamp(10.5px,.86vw,12.8px);line-height:1.9;color:var(--ink-2);
-  padding-bottom:clamp(8px,1.2vh,13px);border-bottom:1px solid rgba(120,90,60,.10);
-}
-.cites li b{color:var(--crimson);font-family:var(--font-serif);flex:none;font-size:11px;padding-top:1px}
-.src-note h4{
-  font-family:var(--font-serif);font-size:11px;letter-spacing:.24em;color:var(--crimson);
-  margin-bottom:10px;padding-bottom:7px;border-bottom:1px solid var(--hair);
-}
-.src-note p{font-size:clamp(9.5px,.78vw,11.5px);line-height:1.95;color:var(--muted)}
-.src-note p+p{margin-top:8px}
-.statbar{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
-  margin-top:clamp(12px,2.2vh,24px);background:var(--hair-soft);
-  border:1px solid var(--hair-soft);
-}
-.stat{
-  background:rgba(255,255,255,.6);padding:clamp(9px,1.3vh,15px) clamp(12px,1.4vw,20px);
-  display:flex;align-items:baseline;justify-content:space-between;gap:10px;
-}
-.stat dt{font-size:9.5px;letter-spacing:.2em;color:var(--muted)}
-.stat dd{font-family:var(--font-serif);font-size:clamp(14px,1.3vw,20px);color:var(--ink);letter-spacing:.04em}
-.stat.total dd{color:var(--crimson)}
+/* ───────── 11 · 黨風景點（軍事公園） ───────── */
+.s-party{background:
+  radial-gradient(66% 58% at 88% 6%,rgba(214,64,48,.20),transparent 62%),
+  radial-gradient(70% 60% at 4% 96%,rgba(160,32,26,.16),transparent 68%),
+  linear-gradient(160deg,#FDF7EC 0%,#FAEEDC 44%,#F3E2C8 100%)}
+.s-party .site .photo{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.s-party .site .photo img{filter:saturate(.92) contrast(1.06) sepia(.06)}
+.s-party .site .photo::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(190deg,rgba(178,49,39,.16),transparent 46%,rgba(60,20,12,.34))}
+.s-party .site-t em{color:var(--cinnabar)}
+.s-party .mets{border-color:rgba(178,49,39,.24)}
+/* 金色畫框 */
+.frame{position:absolute;inset:clamp(14px,2vw,26px);z-index:4;pointer-events:none;
+  border:1px solid rgba(230,196,137,.55)}
+.frame::before,.frame::after{content:"";position:absolute;width:26px;height:26px;
+  border:2px solid rgba(230,196,137,.9)}
+.frame::before{left:-2px;top:-2px;border-right:0;border-bottom:0}
+.frame::after{right:-2px;bottom:-2px;border-left:0;border-top:0}
 
-/* ---------- 14. 封底 ---------- */
-.end{
-  flex:1;display:flex;flex-direction:column;justify-content:center;
-  max-width:min(760px,72%);
-}
-.end h2{
-  font-family:var(--font-kai);font-size:clamp(42px,6vw,96px);line-height:1.1;
-  color:var(--crimson);letter-spacing:.08em;margin-bottom:clamp(12px,2.4vh,24px);
-}
-.end h2 em{font-style:normal;color:var(--gold)}
-.end p{font-size:clamp(12px,1vw,15px);line-height:2.1;color:var(--ink-2);letter-spacing:.06em}
-.end-list{
-  display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:clamp(16px,3vh,30px);
-  padding-top:clamp(12px,2vh,20px);border-top:1px solid var(--hair);
-}
-.end-list span{
-  font-family:var(--font-serif);font-size:10.5px;letter-spacing:.14em;color:var(--crimson);
-  border:1px solid var(--hair);padding:5px 11px;border-radius:1px;
-}
+/* ───────── 12 · 內容頁 · 探究 ───────── */
+.q-wrap{display:flex;flex-direction:column;gap:clamp(10px,1.8vh,22px);flex:1;justify-content:center}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-family:var(--sans);font-size:9.5px;letter-spacing:.2em;padding:4px 10px;border-radius:2px;
+  background:rgba(178,49,39,.09);color:var(--cinnabar);border:1px solid rgba(178,49,39,.18)}
+blockquote{position:relative;font-family:var(--serif);font-weight:700;
+  font-size:clamp(19px,2.05vw,36px);line-height:1.62;color:var(--ink);letter-spacing:.03em;
+  padding-left:clamp(16px,2vw,34px);border-left:3px solid var(--cinnabar)}
+blockquote span{color:var(--cinnabar);position:relative}
+blockquote span::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:8px;
+  background:linear-gradient(90deg,rgba(178,49,39,.16),rgba(178,49,39,.04));z-index:-1}
+.qpath{display:flex;align-items:center;gap:clamp(8px,1.4vw,20px);margin-top:clamp(6px,1vh,14px)}
+.qp{display:flex;flex-direction:column;gap:3px;flex:0 1 auto}
+.qp span{font-family:var(--serif);font-size:10px;color:var(--gold-d);letter-spacing:.3em}
+.qp b{font-family:var(--serif);font-size:clamp(12px,.92vw,16px);color:var(--ink);letter-spacing:.06em}
+.qp i{font-family:var(--sans);font-size:clamp(9.5px,.68vw,11.5px);color:var(--muted);font-style:normal;letter-spacing:.06em}
+.qline{flex:1;height:1px;background:linear-gradient(90deg,rgba(178,49,39,.35),rgba(178,49,39,.08));
+  position:relative;min-width:14px}
+.qline::after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;
+  border-top:1px solid rgba(178,49,39,.5);border-right:1px solid rgba(178,49,39,.5);transform:rotate(45deg)}
 
-/* ---------- 15. 朱砂雙扉捲軸轉場 ---------- */
-.curtain{
-  position:fixed;inset:0;z-index:900;pointer-events:none;
-  opacity:0;visibility:hidden;
-}
-.curtain.on{opacity:1;visibility:visible}
-.leaf{
-  position:absolute;top:0;bottom:0;width:52.5%;
-  background:linear-gradient(135deg,#2A1612 0%,#4E1818 45%,#241310 100%);
-  transition:transform .52s var(--curtain);
-  will-change:transform;
-  box-shadow:0 0 60px rgba(0,0,0,.5);
-}
-.leaf::before{
-  content:"";position:absolute;inset:0;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1' opacity='.16'%3E%3Ccircle cx='30' cy='34' r='12'/%3E%3Ccircle cx='30' cy='34' r='6'/%3E%3Ccircle cx='90' cy='86' r='12'/%3E%3Ccircle cx='90' cy='86' r='6'/%3E%3Cpath d='M42 34h36M30 46v28M90 74v-24M60 60h30'/%3E%3C/g%3E%3C/svg%3E");
-  opacity:.55;
-}
-.leaf::after{
-  content:"";position:absolute;top:0;bottom:0;width:3px;
-  background:linear-gradient(180deg,rgba(212,175,55,.15),#D4AF37 22%,#F3D98B 50%,#D4AF37 78%,rgba(212,175,55,.15));
-}
-.leaf.l{left:0;transform:translateX(-105%)}
-.leaf.l::after{right:0}
-.leaf.r{right:0;transform:translateX(105%);background:linear-gradient(225deg,#2A1612 0%,#4E1818 45%,#241310 100%)}
-.leaf.r::after{left:0}
-.curtain.close .leaf.l,.curtain.close .leaf.r{transform:translateX(0)}
+.footline{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
+  margin-top:clamp(10px,1.6vh,20px);padding-top:clamp(8px,1.2vh,14px);border-top:1px solid var(--line-soft);
+  font-family:var(--sans);font-size:clamp(9.5px,.68vw,11.5px);letter-spacing:.18em;color:var(--muted)}
+.footline b{color:var(--cinnabar);font-weight:500}
 
-.ring{
-  position:absolute;left:50%;top:50%;width:min(46vh,340px);aspect-ratio:1;
-  margin:calc(min(46vh,340px)/-2) 0 0 calc(min(46vh,340px)/-2);
-  border:1.5px solid rgba(212,175,55,.85);border-radius:50%;
-  opacity:0;transform:scale(.3);
-}
-.curtain.close .ring{
-  animation:ringBloom 1.05s cubic-bezier(.16,1,.3,1) .15s forwards;
-}
-@keyframes ringBloom{
-  0%{opacity:0;transform:scale(.3)}
-  22%{opacity:.9}
-  100%{opacity:0;transform:scale(2.8)}
-}
-.ring::after{
-  content:"";position:absolute;inset:14%;border:1px solid rgba(212,175,55,.35);border-radius:50%;
-}
-.plaque{
-  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.88);
-  text-align:center;padding:clamp(20px,3vw,38px) clamp(26px,4vw,64px);
-  background:rgba(38,18,16,.9);backdrop-filter:blur(12px);
-  border:1px solid rgba(251,191,36,.5);border-radius:2px;
-  opacity:0;transition:opacity .25s ease,transform .25s ease;
-  min-width:min(56vw,520px);
-}
-.plaque::before,.plaque::after{
-  content:"";position:absolute;width:10px;height:10px;border:1px solid rgba(212,175,55,.8);
-}
-.plaque::before{left:6px;top:6px;border-right:none;border-bottom:none}
-.plaque::after{right:6px;bottom:6px;border-left:none;border-top:none}
-.curtain.close .plaque{animation:plaqueIn .36s var(--ease) .34s forwards}
-@keyframes plaqueIn{
-  from{opacity:0;transform:translate(-50%,-50%) scale(.88)}
-  to{opacity:1;transform:translate(-50%,-50%) scale(1)}
-}
-.plaque .tag{
-  display:inline-block;font-size:9.5px;letter-spacing:.34em;color:rgba(253,230,138,.82);
-  border:1px solid rgba(212,175,55,.42);padding:4px 12px;margin-bottom:14px;
-}
-.plaque .title{
-  font-family:var(--font-kai);font-size:clamp(30px,4.4vw,62px);font-weight:700;
-  color:#FFFBEB;letter-spacing:.16em;line-height:1.2;margin-bottom:10px;
-}
-.plaque .poem{
-  font-family:var(--font-serif);font-size:clamp(10.5px,.92vw,13.5px);
-  color:rgba(253,230,138,.9);letter-spacing:.22em;line-height:1.9;
-}
-.plaque .rule{
-  width:44px;height:1px;background:rgba(212,175,55,.55);margin:12px auto 0;
-}
+/* ───────── 13 · 三論 ───────── */
+.args{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(11px,1.4vw,22px);flex:1;align-content:center;align-items:stretch}
+.arg{position:relative;padding:clamp(18px,2.8vh,34px) clamp(15px,1.6vw,26px);border-radius:3px;height:100%;
+  background:linear-gradient(165deg,rgba(255,255,255,.72),rgba(255,255,255,.34));
+  border:1px solid var(--line-soft);overflow:hidden;
+  box-shadow:0 12px 32px rgba(90,60,30,.07);transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
+.arg:hover{transform:translateY(-7px);box-shadow:0 22px 50px rgba(90,60,30,.14)}
+.arg .wm{position:absolute;right:-8px;bottom:-24px;font-family:var(--serif);font-weight:900;
+  font-size:clamp(76px,8vw,140px);line-height:.8;color:rgba(178,49,39,.055);pointer-events:none}
+.arg .cn{font-family:var(--serif);font-size:10.5px;letter-spacing:.3em;color:var(--gold-d);margin-bottom:8px}
+.arg h3{font-family:var(--serif);font-size:clamp(15px,1.22vw,21px);font-weight:700;color:var(--ink);
+  letter-spacing:.04em;line-height:1.5;margin-bottom:8px}
+.arg p{font-size:clamp(11.4px,.8vw,14px);line-height:2.02;color:var(--ink2)}
+.arg .top{position:absolute;left:0;top:0;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--cinnabar),rgba(178,49,39,0))}
+.sum{margin-top:clamp(10px,1.6vh,20px);padding:clamp(11px,1.6vh,18px) clamp(14px,1.6vw,24px);
+  background:linear-gradient(100deg,var(--cinnabar),#8A2118);color:#FCF1DC;border-radius:3px;
+  font-size:clamp(10.8px,.76vw,13.2px);line-height:1.9;letter-spacing:.02em;
+  box-shadow:0 14px 34px rgba(140,35,24,.26)}
+.sum strong{color:#FFE7B8}
 
-/* ---------- 16. 彈窗 ---------- */
-.modal{
-  position:fixed;inset:0;z-index:950;display:none;place-items:center;
-  background:rgba(40,26,18,.42);backdrop-filter:blur(4px);
-}
-.modal.open{display:grid}
-.modal-card{
-  width:min(420px,88vw);background:var(--paper);border:1px solid var(--hair);
-  border-radius:3px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 80px rgba(60,30,15,.3);
-}
-.modal-card h3{
-  font-family:var(--font-serif);font-size:17px;color:var(--crimson-d);
-  margin-bottom:18px;letter-spacing:.1em;
-}
-.modal-card label{display:block;font-size:10.5px;letter-spacing:.2em;color:var(--muted);margin-bottom:6px}
-.modal-card input{
-  width:100%;padding:9px 11px;border:1px solid var(--hair-soft);border-radius:2px;
-  background:#fff;font-family:var(--font-sans);font-size:14px;color:var(--ink);
-  margin-bottom:14px;outline:none;transition:.3s;
-}
-.modal-card input:focus{border-color:var(--crimson)}
-.modal-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:6px}
-.btn{
-  font-size:12px;letter-spacing:.14em;padding:9px 20px;border-radius:2px;
-  border:1px solid var(--hair);color:var(--ink-2);transition:.3s;
-}
-.btn:hover{border-color:var(--crimson);color:var(--crimson)}
-.btn.solid{background:var(--crimson);color:#FDF6E8;border-color:var(--crimson)}
-.btn.solid:hover{background:var(--crimson-d)}
+/* ───────── 14 · 反思 ───────── */
+.refs{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;
+  gap:clamp(10px,1.4vw,20px) clamp(12px,2vw,34px);flex:1}
+.ref{position:relative;padding:clamp(10px,1.5vh,18px) 0 clamp(10px,1.5vh,18px) 0;
+  border-bottom:1px solid var(--line-soft);display:grid;grid-template-columns:auto 1fr;
+  grid-template-rows:auto auto;align-content:center;column-gap:clamp(12px,1.2vw,22px)}
+.ref .n{grid-row:1 / span 2;align-self:center;font-family:var(--serif);
+  font-size:clamp(20px,1.7vw,28px);font-weight:900;color:transparent;
+  -webkit-text-stroke:1px rgba(92,139,121,.6);line-height:1}
+.ref h3,.ref p{grid-column:2}
+.ref h3{font-family:var(--serif);font-size:clamp(13px,1vw,17px);font-weight:700;color:var(--ink);
+  letter-spacing:.04em;margin-bottom:5px}
+.ref p{font-size:clamp(11px,.76vw,13.4px);line-height:1.95;color:var(--ink2)}
 
-/* ---------- 17. 裝飾向量 ---------- */
-.deco{position:absolute;pointer-events:none;z-index:2;color:var(--crimson)}
-.deco.tr{right:clamp(16px,3vw,48px);top:clamp(16px,3vh,40px);width:clamp(70px,7vw,120px);opacity:.14}
-.deco.bl{left:clamp(10px,2vw,30px);bottom:clamp(10px,2vh,26px);width:clamp(80px,8vw,140px);opacity:.1}
-.deco.wave{left:0;right:0;bottom:0;width:100%;height:clamp(50px,7vh,90px);opacity:.1}
-.slide::before{
-  content:"";position:absolute;right:0;top:0;width:clamp(120px,16vw,280px);height:clamp(120px,16vw,280px);
-  background:linear-gradient(225deg,rgba(178,49,39,.16),rgba(178,49,39,.05) 42%,transparent 62%);
-  clip-path:polygon(100% 0,100% 100%,0 0);z-index:1;pointer-events:none;
-}
-.slide--lm::before,.cover::before,.divider::before{display:none}
+/* ───────── 15 · 影像誌 ───────── */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(11px,1.4vw,22px);flex:1;align-content:center}
+.shot{position:relative;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.62);
+  border:1px solid var(--line-soft);box-shadow:0 12px 34px rgba(90,60,30,.09);
+  display:flex;flex-direction:column;transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
+.shot:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(90,60,30,.16)}
+.shot .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper3)}
+.shot .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.88) contrast(1.04)}
+.shot .tg{position:absolute;left:9px;top:9px;font-size:9px;letter-spacing:.16em;padding:3px 8px;
+  background:rgba(178,49,39,.9);color:#FDF3DE;border-radius:2px;font-family:var(--sans)}
+.shot .bd{padding:11px 12px 13px;display:flex;flex-direction:column;gap:5px;flex:1}
+.shot h3{font-family:var(--serif);font-size:clamp(11.5px,.84vw,14px);font-weight:700;color:var(--ink);letter-spacing:.04em}
+.shot p{font-size:clamp(9.8px,.66vw,11.4px);line-height:1.7;color:var(--muted);text-align:left}
+.upload{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-family:var(--sans);font-size:9.5px;letter-spacing:.12em;color:var(--cinnabar);
+  padding:6px 9px;border:1px dashed rgba(178,49,39,.34);border-radius:2px;cursor:pointer;
+  transition:.3s;background:rgba(178,49,39,.03)}
+.upload:hover{background:rgba(178,49,39,.10);border-style:solid}
 
-/* ---------- 18. 響應式 ---------- */
+/* ───────── 16 · 註腳 ───────── */
+.refbox{display:grid;grid-template-columns:1.42fr .78fr;gap:clamp(18px,2.6vw,46px);flex:1;min-height:0}
+.cites{list-style:none;display:flex;flex-direction:column;gap:clamp(5px,.9vh,10px);overflow:hidden;flex:1;justify-content:space-between}
+.cites li{display:flex;gap:10px;font-size:clamp(10.8px,.8vw,13.4px);line-height:1.9;color:var(--ink2);
+  padding:clamp(6px,1vh,12px) 0;border-bottom:1px dotted rgba(120,90,60,.2)}
+.cites b{flex:0 0 auto;font-family:var(--serif);color:var(--cinnabar);font-size:1.06em}
+.cites span{text-align:justify}
+.srcnote h4{font-family:var(--serif);font-size:clamp(11px,.8vw,13.5px);color:var(--ink);
+  letter-spacing:.14em;margin-bottom:7px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.srcnote p{font-size:clamp(9.6px,.66vw,11.4px);line-height:1.85;color:var(--muted);margin-bottom:7px;text-align:left}
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1vw,14px);
+  margin-top:clamp(10px,1.6vh,18px);padding-top:clamp(9px,1.4vh,16px);border-top:1px solid var(--line)}
+.stat dt{font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:var(--muted);margin-bottom:3px}
+.stat dd{font-family:var(--serif);font-size:clamp(15px,1.3vw,22px);font-weight:700;color:var(--ink)}
+.stat.total dd{color:var(--cinnabar)}
+
+/* ───────── 17 · 封底 ───────── */
+.end-wrap{display:flex;flex-direction:column;justify-content:center;height:100%;gap:6px}
+.end-t{font-family:var(--serif);font-weight:900;font-size:clamp(38px,5.6vw,92px);line-height:1.06;
+  letter-spacing:.08em;color:var(--ink)}
+.end-t em{color:var(--cinnabar)}
+.end-list{display:flex;gap:clamp(10px,1.6vw,26px);flex-wrap:wrap;margin-top:clamp(14px,2.4vh,28px);
+  padding-top:clamp(12px,2vh,22px);border-top:1px solid var(--line)}
+.end-list span{font-family:var(--serif);font-size:clamp(10px,.74vw,12.5px);color:var(--ink2);letter-spacing:.1em}
+
+/* ───────── 18 · HUD ───────── */
+.progress{position:fixed;left:0;top:0;height:2px;z-index:40;background:transparent;width:100%}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cinnabar),var(--gold-l));
+  transition:width .6s var(--ease);box-shadow:0 0 12px rgba(178,49,39,.4)}
+.hud{position:fixed;right:clamp(18px,2.4vw,38px);bottom:clamp(16px,2.4vh,32px);z-index:40;
+  display:flex;align-items:center;gap:10px;transition:opacity .5s}
+.nav-btn{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid rgba(120,90,60,.28);color:var(--ink2);background:rgba(255,255,255,.5);
+  backdrop-filter:blur(8px);transition:.35s}
+.nav-btn:hover{background:var(--cinnabar);color:#FDF3DE;border-color:var(--cinnabar)}
+.nav-btn:disabled{opacity:.28;cursor:default}
+.nav-btn svg{width:14px;height:14px}
+.count{font-family:var(--serif);font-size:11px;letter-spacing:.14em;color:var(--muted)}
+.count b{color:var(--cinnabar);font-size:1.28em}
+.dots{position:fixed;left:50%;transform:translateX(-50%);bottom:clamp(18px,2.6vh,30px);z-index:40;
+  display:flex;gap:7px;transition:opacity .5s}
+.dots button{width:5px;height:5px;border-radius:50%;background:rgba(120,90,60,.26);transition:.4s}
+.dots button.on{width:20px;border-radius:3px;background:var(--cinnabar)}
+.seclabel{position:fixed;left:clamp(18px,2.4vw,38px);bottom:clamp(16px,2.4vh,32px);z-index:40;
+  font-family:var(--sans);font-size:9.5px;letter-spacing:.28em;color:var(--muted);transition:opacity .5s}
+body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;pointer-events:none}
+
+/* ══════════════════════════════════════════════════════════════
+   19 · 轉場 · 每頁一套（依目標頁 data-trans 選用）
+   ══════════════════════════════════════════════════════════════ */
+.fx{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
+.fx>*,.fx div,.fx span,.fx svg,.fx path{position:absolute}
+.fx>*{inset:0}
+
+/* ① 墨滴暈染 */
+.f-ink span{position:absolute;border-radius:50%;transform:scale(0);transform-origin:center}
+.f-ink .a{left:-18vmax;bottom:-22vmax;width:150vmax;height:150vmax;
+  background:radial-gradient(circle at 42% 58%,#2A2118 0%,#2A2118 52%,rgba(42,33,24,.92) 68%,rgba(42,33,24,0) 84%);
+  animation:inkA 1.02s cubic-bezier(.32,.72,.18,1) forwards}
+.f-ink .b{left:-10vmax;bottom:-14vmax;width:110vmax;height:110vmax;
+  background:radial-gradient(circle at 50% 50%,rgba(178,49,39,.55) 0%,rgba(178,49,39,.16) 58%,transparent 74%);
+  animation:inkB 1.02s cubic-bezier(.32,.72,.18,1) forwards}
+@keyframes inkA{0%{transform:scale(0);opacity:1}42%{transform:scale(.92);opacity:1}
+  58%{transform:scale(1);opacity:1}100%{transform:scale(1.7);opacity:0}}
+@keyframes inkB{0%{transform:scale(0);opacity:.9}46%{transform:scale(1.05);opacity:.7}
+  100%{transform:scale(1.9);opacity:0}}
+
+
+/* ①-b 水墨筆掃 */
+.f-bl .brush{left:-8%;right:-8%;top:50%;height:44vh;margin-top:-22vh;
+  background:linear-gradient(180deg,transparent 0%,rgba(28,22,15,.92) 14%,#1C160F 50%,rgba(28,22,15,.92) 86%,transparent 100%);
+  transform:scaleX(0);transform-origin:left center;
+  animation:blBrush .5s cubic-bezier(.6,.02,.3,1) forwards, blOut .46s cubic-bezier(.5,0,.4,1) .58s forwards}
+.f-bl .bleed{left:-8%;right:-8%;top:50%;height:44vh;margin-top:-22vh;
+  background:radial-gradient(60% 100% at 30% 50%,rgba(178,49,39,.5),transparent 70%);
+  filter:blur(22px);opacity:0;animation:blBleed .9s ease forwards .1s}
+@keyframes blBrush{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes blOut{0%{transform:scaleX(1) scaleY(1);opacity:1}100%{transform:scaleX(1) scaleY(2.6);opacity:0}}
+@keyframes blBleed{0%{opacity:0}40%{opacity:.9}100%{opacity:0}}
+
+/* ② 卷軸橫展 */
+.f-scroll .paper{left:0;right:0;top:50%;height:0;transform:translateY(-50%);
+  background:linear-gradient(180deg,#FDF8ED,#F7EDDA 46%,#FBF4E6);
+  box-shadow:inset 0 0 0 1px rgba(192,144,74,.34);animation:scrPaper .62s var(--ease) forwards}
+.f-scroll .roll{left:-2px;right:-2px;height:20px;z-index:2;
+  background:linear-gradient(180deg,#7A5320,#C0904A 34%,#8C6224 62%,#5E3F16);
+  box-shadow:0 3px 14px rgba(60,36,10,.42);border-radius:2px}
+.f-scroll .roll.t{top:50%;transform:translateY(-50%);animation:rollT .62s var(--ease) forwards}
+.f-scroll .roll.b{top:50%;transform:translateY(-50%);animation:rollB .62s var(--ease) forwards}
+.f-scroll .mk{left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;z-index:3;
+  border:1px solid rgba(178,49,39,.6);border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);color:#B23127;font-size:17px;font-weight:700;
+  animation:mkOut .7s var(--ease) forwards}
+.f-scroll .wrap{inset:0;animation:scrUp .46s var(--ease) .64s forwards}
+@keyframes scrPaper{to{height:100%}}
+@keyframes rollT{to{top:0;transform:translateY(0)}}
+@keyframes rollB{to{top:calc(100% - 20px);transform:translateY(0)}}
+@keyframes mkOut{0%{opacity:0;transform:scale(.6)}40%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.5)}}
+@keyframes scrUp{to{transform:translateY(-101%)}}
+
+/* ③ 山巒升起 */
+.f-mtn{background:linear-gradient(180deg,rgba(46,91,77,0),rgba(46,91,77,.06))}
+.f-mtn svg{position:absolute;left:-2%;width:104%;bottom:0}
+.f-mtn .l1{bottom:-6%;animation:mtnUp .66s var(--ease) forwards}
+.f-mtn .l2{bottom:-4%;animation:mtnUp .72s var(--ease) .06s forwards}
+.f-mtn .l3{bottom:-2%;animation:mtnUp .8s var(--ease) .12s forwards}
+.f-mtn .l4{bottom:0;animation:mtnUp .9s var(--ease) .18s forwards}
+.f-mtn svg path{transform:translateY(102%);animation:mtnUp2 .8s var(--ease) forwards}
+@keyframes mtnUp{0%{transform:translateY(100%)}100%{transform:translateY(0)}}
+@keyframes mtnUp2{to{transform:translateY(0)}}
+.f-mtn .mist{left:0;right:0;bottom:0;height:100%;
+  background:linear-gradient(0deg,rgba(246,236,216,.94),rgba(246,236,216,.5) 46%,rgba(246,236,216,0) 78%);
+  animation:mistIn .9s var(--ease) .2s both}
+@keyframes mistIn{from{opacity:0}to{opacity:1}}
+.f-mtn .out{inset:0;animation:mtnOut .42s var(--ease) .86s forwards}
+@keyframes mtnOut{to{opacity:0}}
+
+/* ④ 朱砂雙扉 */
+.f-cur .door{top:0;bottom:0;width:51.2%;background:
+  linear-gradient(96deg,#A62B22,#C0392B 38%,#96231A 100%)}
+.f-cur .door.l{left:0;transform:translateX(-101%);animation:doorL .56s cubic-bezier(.7,0,.2,1) forwards}
+.f-cur .door.r{right:0;transform:translateX(101%);animation:doorR .56s cubic-bezier(.7,0,.2,1) forwards}
+.f-cur .door::before{content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 50% 50%,rgba(255,228,180,.5) 0 5px,rgba(0,0,0,.24) 6px 8px,transparent 9px);
+  background-size:74px 74px;background-position:22px 22px;opacity:.5}
+.f-cur .door::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,224,170,.3)}
+.f-cur .ring{left:50%;top:50%;width:130px;height:130px;margin:-65px 0 0 -65px;border-radius:50%;
+  border:2px solid rgba(232,196,137,.85);box-shadow:0 0 40px rgba(232,196,137,.4),inset 0 0 30px rgba(232,196,137,.24);
+  animation:ringIn .8s var(--ease) forwards}
+.f-cur .ring::before{content:"贛";position:absolute;inset:0;display:grid;place-items:center;
+  font-family:var(--serif);font-size:46px;color:rgba(255,232,190,.94)}
+.f-cur .open{inset:0;animation:curOpen .46s cubic-bezier(.7,0,.2,1) .56s forwards}
+@keyframes doorL{to{transform:translateX(0)}}
+@keyframes doorR{to{transform:translateX(0)}}
+@keyframes ringIn{0%{opacity:0;transform:scale(.4) rotate(-40deg)}60%{opacity:1;transform:scale(1) rotate(0)}
+  100%{opacity:0;transform:scale(1.7)}}
+@keyframes curOpen{to{opacity:0;transform:scale(1.06)}}
+
+/* ⑤ 毛玻璃橫掠 */
+.f-gl .pane{top:-16%;height:132%;width:52%;transform:skewX(-13deg);
+  background:linear-gradient(100deg,rgba(10,40,70,0),rgba(26,82,130,.72) 42%,rgba(150,214,255,.24) 66%,rgba(10,40,70,0));
+  backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%)}
+.f-gl .pane:nth-child(1){left:-60%;animation:glSweep 1s cubic-bezier(.55,.06,.3,1) forwards}
+.f-gl .pane:nth-child(2){left:-72%;animation:glSweep 1s cubic-bezier(.55,.06,.3,1) .1s forwards;
+  background:linear-gradient(100deg,rgba(10,40,70,0),rgba(30,96,150,.6) 46%,rgba(190,230,255,.3) 70%,rgba(10,40,70,0))}
+.f-gl .pane:nth-child(3){left:-84%;animation:glSweep 1s cubic-bezier(.55,.06,.3,1) .2s forwards;
+  background:linear-gradient(100deg,rgba(10,40,70,0),rgba(16,58,96,.55) 50%,rgba(120,190,240,.2) 74%,rgba(10,40,70,0))}
+@keyframes glSweep{0%{transform:skewX(-13deg) translateX(0)}
+  52%{transform:skewX(-13deg) translateX(150%)}100%{transform:skewX(-13deg) translateX(340%)}}
+
+/* ⑥ 百葉翻簾 */
+.f-sh .blade{top:0;bottom:0;width:20.3%;transform-origin:top center;transform:scaleY(0);
+  background:linear-gradient(180deg,rgba(28,74,160,.96),rgba(16,44,104,.98));
+  box-shadow:inset 1px 0 0 rgba(160,200,255,.18)}
+.f-sh .blade::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(255,255,255,.16),transparent 34%,rgba(0,0,0,.2))}
+.f-sh .blade:nth-child(1){left:0;animation:bladeIn .3s var(--ease-io) 0s forwards,bladeOut .3s var(--ease-io) .62s forwards}
+.f-sh .blade:nth-child(2){left:20%;animation:bladeIn .3s var(--ease-io) .06s forwards,bladeOut .3s var(--ease-io) .58s forwards}
+.f-sh .blade:nth-child(3){left:40%;animation:bladeIn .3s var(--ease-io) .12s forwards,bladeOut .3s var(--ease-io) .54s forwards}
+.f-sh .blade:nth-child(4){left:60%;animation:bladeIn .3s var(--ease-io) .18s forwards,bladeOut .3s var(--ease-io) .5s forwards}
+.f-sh .blade:nth-child(5){left:80%;animation:bladeIn .3s var(--ease-io) .24s forwards,bladeOut .3s var(--ease-io) .46s forwards}
+@keyframes bladeIn{to{transform:scaleY(1)}}
+@keyframes bladeOut{from{transform:scaleY(1);transform-origin:bottom}to{transform:scaleY(0);transform-origin:bottom}}
+
+/* ⑦ 藍圖掃描 */
+.f-bp{background:radial-gradient(70% 60% at 50% 46%,#0A2743,#03101D 78%)}
+.f-bp .grid{inset:-10%;opacity:0;
+  background-image:linear-gradient(rgba(90,190,240,.16) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(90,190,240,.16) 1px,transparent 1px);
+  background-size:46px 46px;animation:bpGrid .9s ease forwards}
+.f-bp .beam{left:0;right:0;height:2px;top:0;
+  background:linear-gradient(90deg,transparent,#8FE6FF,#DFF8FF,#8FE6FF,transparent);
+  box-shadow:0 0 34px 10px rgba(90,200,255,.55);animation:bpBeam .82s cubic-bezier(.5,0,.4,1) forwards}
+.f-bp .glow{left:0;right:0;height:34%;top:0;
+  background:linear-gradient(180deg,rgba(120,210,255,.22),transparent);
+  animation:bpBeam2 .82s cubic-bezier(.5,0,.4,1) forwards}
+.f-bp .out{inset:0;background:#03101D;animation:bpOut .4s ease .8s forwards}
+@keyframes bpGrid{to{opacity:1}}
+@keyframes bpBeam{0%{top:-4%}100%{top:104%}}
+@keyframes bpBeam2{0%{top:-30%;opacity:1}100%{top:74%;opacity:.2}}
+@keyframes bpOut{to{opacity:0}}
+
+/* ⑧ 五角星爆閃 */
+.f-st .field{inset:0;background:radial-gradient(70% 70% at 50% 50%,#B23127,#7A1C14 74%);
+  animation:stField 1s var(--ease) forwards}
+.f-st .rays{left:50%;top:50%;width:220vmax;height:220vmax;margin:-110vmax 0 0 -110vmax;
+  background:conic-gradient(from 0deg,rgba(255,224,160,.30) 0 2.4deg,transparent 2.4deg 13deg);
+  animation:stRays 1.1s cubic-bezier(.3,.6,.2,1) forwards;mix-blend-mode:screen}
+.f-st .star{left:50%;top:50%;width:210px;height:210px;margin:-105px 0 0 -105px;
+  background:linear-gradient(160deg,#FFE6AE,#E8B45C 52%,#C08F45);
+  clip-path:polygon(50% 0%,61.8% 34.5%,98% 34.5%,69% 55.8%,79.4% 90.5%,50% 69.2%,20.6% 90.5%,31% 55.8%,2% 34.5%,38.2% 34.5%);
+  filter:drop-shadow(0 0 40px rgba(255,214,140,.9));
+  animation:stStar .95s cubic-bezier(.2,.9,.24,1) forwards}
+@keyframes stField{0%{opacity:0;transform:scale(1.06)}18%{opacity:1;transform:scale(1)}
+  72%{opacity:1}100%{opacity:0;transform:scale(1.1)}}
+@keyframes stRays{0%{opacity:0;transform:scale(.2) rotate(-25deg)}
+  40%{opacity:1;transform:scale(.7) rotate(0)}100%{opacity:0;transform:scale(1.25) rotate(26deg)}}
+@keyframes stStar{0%{opacity:0;transform:scale(.1) rotate(-45deg)}
+  34%{opacity:1;transform:scale(1.06) rotate(0)}56%{transform:scale(1) rotate(0)}
+  100%{opacity:0;transform:scale(1.9) rotate(14deg)}}
+
+/* ⑨ 紅綢橫掠 */
+.f-rb{overflow:hidden}
+.f-rb svg{position:absolute;left:-8%;width:116%;top:0;height:100%}
+.f-rb path{animation:rbSweep .92s cubic-bezier(.62,.02,.3,1) forwards}
+.f-rb .p1{animation-delay:0s}
+.f-rb .p2{animation-delay:.07s}
+.f-rb .p3{animation-delay:.14s}
+@keyframes rbSweep{0%{transform:translateX(-118%)}100%{transform:translateX(118%)}}
+
+/* ⑩ 三柱垂落 */
+.f-col .c{top:0;bottom:0;width:34.4%;transform:translateY(-101%);
+  background:linear-gradient(180deg,#B23127,#8A2118);box-shadow:0 0 40px rgba(90,20,12,.4)}
+.f-col .c::after{content:"";position:absolute;inset:0;opacity:.16;
+  background-image:repeating-linear-gradient(90deg,transparent 0 12px,rgba(255,226,170,.5) 12px 13px)}
+.f-col .c:nth-child(1){left:0;animation:colDown .42s cubic-bezier(.7,0,.2,1) forwards,colUp .34s cubic-bezier(.7,0,.2,1) .62s forwards}
+.f-col .c:nth-child(2){left:33.3%;animation:colDown .42s cubic-bezier(.7,0,.2,1) .07s forwards,colUp .34s cubic-bezier(.7,0,.2,1) .56s forwards}
+.f-col .c:nth-child(3){left:66.6%;animation:colDown .42s cubic-bezier(.7,0,.2,1) .14s forwards,colUp .34s cubic-bezier(.7,0,.2,1) .5s forwards}
+@keyframes colDown{to{transform:translateY(0)}}
+@keyframes colUp{from{transform:translateY(0)}to{transform:translateY(101%)}}
+
+/* ⑪ 光圈開闔 */
+.f-iris .mask{inset:0;background:radial-gradient(60% 60% at 50% 50%,#1A140D,#0E0A06);
+  clip-path:circle(150% at 50% 50%);animation:irisOpen .9s cubic-bezier(.5,0,.2,1) forwards}
+.f-iris .ring{left:50%;top:50%;width:60vmax;height:60vmax;margin:-30vmax 0 0 -30vmax;border-radius:50%;
+  border:1px solid rgba(230,196,137,.5);animation:irisRing .9s cubic-bezier(.5,0,.2,1) forwards}
+@keyframes irisOpen{0%{clip-path:circle(150% at 50% 50%)}100%{clip-path:circle(0% at 50% 50%)}}
+@keyframes irisRing{0%{opacity:0;transform:scale(.2)}40%{opacity:.9;transform:scale(.6)}
+  100%{opacity:0;transform:scale(1.1)}}
+
+/* ⑫ 疊頁翻轉 */
+.f-flip{perspective:1800px}
+.f-flip .leaf{inset:0;transform-origin:left center;
+  background:linear-gradient(100deg,#FDF8ED,#F3E6CE 60%,#E8D6B6);
+  box-shadow:14px 0 50px rgba(60,40,20,.34);
+  animation:leafOut .92s cubic-bezier(.6,.02,.34,1) forwards}
+.f-flip .leaf::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(140,98,36,.20),transparent 26%)}
+.f-flip .shade{inset:0;background:#3A2A18;opacity:.22;animation:flipShade .92s ease forwards}
+@keyframes leafOut{0%{transform:rotateY(0)}100%{transform:rotateY(-104deg);opacity:.2}}
+@keyframes flipShade{0%{opacity:.3}60%{opacity:.12}100%{opacity:0}}
+
+/* ⑬ 方格拼貼 */
+.f-mos .t{background:linear-gradient(150deg,#FBF3E2,#EBD9BC);box-shadow:inset 0 0 0 1px rgba(192,144,74,.3);
+  transform:scale(0);animation:tileIn .34s var(--ease) forwards,tileOut .32s var(--ease) forwards}
+@keyframes tileIn{to{transform:scale(1)}}
+@keyframes tileOut{from{transform:scale(1)}to{transform:scale(0)}}
+
+/* ⑭ 格線淡入 */
+.f-gr .ln{background:linear-gradient(90deg,rgba(192,144,74,0),rgba(192,144,74,.9),rgba(192,144,74,0));
+  height:1px;left:0;right:0;transform:scaleX(0);transform-origin:left;
+  animation:grLine .5s var(--ease) forwards}
+.f-gr .veil{inset:0;background:rgba(252,247,236,.96);animation:grVeil .9s ease forwards}
+@keyframes grLine{to{transform:scaleX(1)}}
+@keyframes grVeil{0%{opacity:0}20%{opacity:1}40%{opacity:1}100%{opacity:0}}
+
+/* ⑮ 暖光上浮 */
+.f-gw .bloom{left:50%;bottom:-30%;width:150vmax;height:100vmax;margin-left:-75vmax;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,224,166,.92),rgba(214,150,80,.5) 40%,rgba(178,49,39,.16) 66%,transparent 78%);
+  filter:blur(30px);animation:gwRise 1.05s cubic-bezier(.3,.7,.2,1) forwards}
+.f-gw .sp{position:absolute;width:3px;height:3px;border-radius:50%;background:#FFE9BE;
+  box-shadow:0 0 10px #FFD79A;animation:gwSp 1.1s ease-out forwards}
+@keyframes gwRise{0%{opacity:0;transform:translateY(40%) scale(.8)}40%{opacity:1;transform:translateY(0) scale(1)}
+  100%{opacity:0;transform:translateY(-46%) scale(1.2)}}
+@keyframes gwSp{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-140px)}}
+
+/* ══════════════════════════════════════════════════════════════
+   20 · 自適應
+   ══════════════════════════════════════════════════════════════ */
 @media (max-width:1180px){
   .route{grid-template-columns:repeat(3,1fr)}
-  .route-card:nth-child(4),.route-card:nth-child(5){display:none}
+  .route .rc:nth-child(4),.route .rc:nth-child(5){display:none}
 }
-@media (max-width:980px){
-  .slide{overflow:hidden}
-  .slide-inner{
-    overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;
-    padding-top:clamp(46px,7vh,64px);padding-bottom:clamp(64px,10vh,90px);
-    justify-content:flex-start;
-  }
-  .cover-inner{justify-content:flex-start;padding-top:clamp(90px,14vh,140px)}
-  .cover{justify-content:flex-start}
-  .cover-top{position:static;margin-bottom:clamp(18px,4vh,34px)}
-  .cover-meta > div:last-child{max-width:100%}
-  .question{justify-content:flex-start}
-  .divider-bg{width:100%;opacity:.30}
-  .divider-text{max-width:100%}
-  .band{height:clamp(120px,22vh,180px)}
-  .slide--lm{flex-direction:column}
-  .lm-photo{width:100%;height:38vh;clip-path:none}
-  .lm-photo::after{display:none}
-  .lm-body{padding:clamp(20px,4vw,34px);overflow:visible}
-  .two-col{grid-template-columns:1fr;gap:18px}
-  .figure img{max-height:26vh}
-  .args{grid-template-columns:1fr}
-  .reflect{grid-template-columns:1fr}
-  .refs{grid-template-columns:1fr;gap:22px}
-  .gallery{grid-template-columns:1fr}
-  .cover-title{font-size:clamp(46px,13vw,84px)}
-  .cover-top .kicker{display:none}
-  .hint{display:none}
-  .deco{display:none}
+@media (max-width:1024px){
+  .site,.site.rev{grid-template-columns:1fr;grid-template-rows:38% 1fr}
+  .site.rev .photo{order:0}
+  .site .photo .cap{font-size:9px}
+  .site .body{padding:18px var(--pad) 26px;justify-content:flex-start;overflow-y:auto}
+  .two{grid-template-columns:1fr;grid-template-rows:26% 1fr}
+  .two .fig{display:none}
+  .args{grid-template-columns:1fr;gap:8px}
+  .arg p{font-size:11px}
+  .refs{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .gal .shot:last-child{display:none}
+  .refbox{grid-template-columns:1fr}
+  .srcnote{display:none}
+  .divider .box{max-width:88%}
+  .cover-title{font-size:clamp(48px,15vw,96px)}
+  .cover-meta{gap:18px}
+  .cover-meta .wide{max-width:none}
+  .pnum{display:none}
 }
-@media (max-width:860px){
-  :root{--pad:22px}
-  h2{font-size:clamp(20px,5.4vw,28px);letter-spacing:.02em}
-  .agenda-head{flex-wrap:wrap}
-  .kicker{display:none}
+@media (max-width:720px){
+  .inner{padding:26px 22px 54px}
   .route{grid-template-columns:1fr 1fr}
-  .route-card h3{font-size:13px}
-  .cover-inner{padding-bottom:70px}
-  .cover-meta{gap:12px 22px}
-  .cover-meta dd{font-size:12px}
-  .cover-poem{font-size:11.5px}
-  .section-label,.dots{display:none}
-  .route{grid-template-columns:1fr 1fr}
-  .route-card:nth-child(5){display:none}
+  .route .rc:nth-child(3){display:none}
+  .head{flex-direction:column;align-items:flex-start;gap:6px}
+  .dims{grid-template-columns:1fr}
+  .mets{gap:12px}
+  .site-t{font-size:clamp(22px,6vw,30px)}
+  .gal{grid-template-columns:1fr}
+  .gal .shot:nth-child(n+2){display:none}
   .statbar{grid-template-columns:1fr 1fr}
-  .chapter-num{font-size:120px}
-  .divider-text{max-width:100%}
-  .plaque{min-width:82vw}
+  .dots,.seclabel{display:none}
+  .seal{width:52px;font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){
-  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:.01ms !important}
 }
-
 </style>
 </head>
 <body>
 
-<div class="ambient"></div>
-<svg class="cloud-bed a" viewBox="0 0 200 90" aria-hidden="true"><path fill="currentColor" d="M22 74c-13 0-19-11-14-21 4-9 16-12 23-6 1-13 13-22 25-19 5-12 21-15 31-6 8-9 24-8 30 3 13-3 25 7 23 19 12 2 19 12 15 22-3 9-11 14-20 14H22z"/></svg>
-<svg class="cloud-bed b" viewBox="0 0 200 90" aria-hidden="true"><path fill="currentColor" d="M22 74c-13 0-19-11-14-21 4-9 16-12 23-6 1-13 13-22 25-19 5-12 21-15 31-6 8-9 24-8 30 3 13-3 25 7 23 19 12 2 19 12 15 22-3 9-11 14-20 14H22z"/></svg>
-<div class="vignette"></div>
-<div class="curtain" id="curtain" aria-hidden="true">
-  <div class="leaf l"></div>
-  <div class="leaf r"></div>
-  <div class="ring"></div>
-  <div class="plaque">
-    <div class="tag">古韻中國風 · 境隨文轉</div>
-    <div class="title" id="plTitle">贛韻今朝</div>
-    <div class="poem" id="plPoem">落霞與孤鶩齊飛 · 秋水共長天一色</div>
-    <div class="rule"></div>
-  </div>
-</div>
+<!-- ══════════ SVG 紋樣庫 ══════════ -->
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <pattern id="lattice" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M13 0v26M0 13h26M0 0l26 26M26 0L0 26" stroke="currentColor" stroke-width=".8" fill="none"/>
+  </pattern>
+  <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E6C489"/><stop offset=".5" stop-color="#C0904A"/><stop offset="1" stop-color="#8C6224"/>
+  </linearGradient>
+</defs>
+
+<symbol id="ruyi" viewBox="0 0 120 70">
+  <path d="M9 62c0-8 6-15 14-15 1-11 10-19 21-19 6 0 12 2 16 7 3-2 7-3 11-3 10 0 18 7 19 16 9 0 17 6 18 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M44 28c-4-6-2-14 4-17 6-3 13-1 15 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+</symbol>
+
+<symbol id="cloudfill" viewBox="0 0 160 64">
+  <path d="M36 58C22 58 11 49 11 38c0-10 8-18 18-19C31 9 40 3 51 3c10 0 19 6 23 15 2.4-1.2 5.2-1.9 8.1-1.9 10 0 18 7 18.6 16.2C111 33 118 39 118 47c0 6-4.4 11-10 11H36z"/>
+</symbol>
+
+<symbol id="meander" viewBox="0 0 100 100">
+  <path d="M100 4H44v10h46v46h10V4z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M100 22H60v8h32v32h8V22z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M100 40H76v6h18v18h6V40z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+</symbol>
+
+<symbol id="wave" viewBox="0 0 1200 80" preserveAspectRatio="none">
+  <path d="M0 40q25-14 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="currentColor" stroke-width="1.3"/>
+</symbol>
+
+<symbol id="mtn1" viewBox="0 0 1200 320" preserveAspectRatio="none">
+  <path d="M0 320V210l86-66 66 44 92-88 104 82 78-56 96 70 88-104 116 92 96-62 108 84 86-54 148 96v72z" fill="currentColor"/>
+</symbol>
+<symbol id="mtn2" viewBox="0 0 1200 260" preserveAspectRatio="none">
+  <path d="M0 260V150l78-54 62 40 96-72 88 66 84-48 92 62 96-86 104 74 86-50 96 68 74-44 128 74v78z" fill="currentColor"/>
+</symbol>
+<symbol id="mtn3" viewBox="0 0 1200 200" preserveAspectRatio="none">
+  <path d="M0 200V96l70-44 58 34 88-58 80 54 78-38 84 50 88-66 92 58 78-38 84 52 66-34 116 58v56z" fill="currentColor"/>
+</symbol>
+
+<symbol id="eave" viewBox="0 0 260 120">
+  <path d="M6 104c34-24 68-58 124-76 56 18 90 52 124 76" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M6 104h248" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M14 112c-8-2-10-10-4-14M246 112c8-2 10-10 4-14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M52 96c30-18 58-42 78-54 20 12 48 36 78 54" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".55"/>
+  <path d="M74 104v-14M104 104v-18M130 104v-20M156 104v-18M186 104v-14" stroke="currentColor" stroke-width="1" opacity=".45"/>
+</symbol>
+
+
+<symbol id="pagoda" viewBox="0 0 240 300">
+  <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <circle cx="120" cy="44" r="5"/>
+    <path d="M120 49v47"/>
+    <path d="M112 58h16M114 66h12"/>
+    <path d="M56 92q30 16 64-14 34 30 64 14"/>
+    <path d="M56 92q64 22 128 0"/>
+    <path d="M56 92q-8-2-7-10M184 92q8-2 7-10"/>
+    <path d="M82 96v44M158 96v44"/>
+    <path d="M34 146q42 20 86-18 44 38 86 18"/>
+    <path d="M34 146q86 26 172 0"/>
+    <path d="M34 146q-9-2-8-11M206 146q9-2 8-11"/>
+    <path d="M66 150v50M174 150v50"/>
+    <path d="M10 204q54 24 110-22 56 46 110 22"/>
+    <path d="M10 204q110 30 220 0"/>
+    <path d="M10 204q-10-2-9-12M230 204q10-2 9-12"/>
+    <path d="M48 208v46M192 208v46"/>
+    <path d="M52 254h136v9H52z"/>
+    <path d="M44 263h152v10H44z"/>
+    <path d="M96 100h48v24H96z" opacity=".42"/>
+    <path d="M82 158h76v30H82z" opacity=".42"/>
+    <path d="M64 216h112v32H64z" opacity=".42"/>
+  </g>
+</symbol>
+
+<symbol id="lantern" viewBox="0 0 64 112">
+  <path d="M32 2v10M26 106h12M32 96v10" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="19" y="12" width="26" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <ellipse cx="32" cy="56" rx="25" ry="30" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M32 26v60" stroke="currentColor" stroke-width="1" opacity=".5"/>
+  <path d="M13 44h38M13 68h38" stroke="currentColor" stroke-width="1" opacity=".35"/>
+  <rect x="19" y="90" width="26" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+</symbol>
+
+<symbol id="star5" viewBox="0 0 100 100">
+  <path d="M50 4l13.5 30.5 33 3.6-24.6 22.4 6.6 32.5L50 76.6 21.5 93l6.6-32.5L3.5 38.1l33-3.6z"/>
+</symbol>
+
+<symbol id="rays" viewBox="0 0 200 200">
+  <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M100 4v34M100 162v34M4 100h34M162 100h34"/>
+    <path d="M32 32l24 24M144 144l24 24M168 32l-24 24M56 144l-24 24"/>
+    <path d="M100 46v18M100 136v18M46 100h18M136 100h18"/>
+  </g>
+</symbol>
+
+<symbol id="flag" viewBox="0 0 200 140">
+  <path d="M8 12c38 22 78 22 118 4 24-11 48-9 66 2v94c-18-11-42-13-64-3-40 18-82 18-120-4z" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M8 12v122" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+</symbol>
+
+<symbol id="wall" viewBox="0 0 400 100">
+  <path d="M0 98V58h16V42h18v16h18V58h44V42h18v16h18V58h44V42h18v16h18V58h44V42h18v16h18V58h44V42h18v16h18V58h44V42h18v16h18v40z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M0 78h400" stroke="currentColor" stroke-width="1" opacity=".4"/>
+</symbol>
+
+<symbol id="huabiao" viewBox="0 0 80 260">
+  <path d="M40 34v186" stroke="currentColor" stroke-width="2"/>
+  <rect x="16" y="220" width="48" height="12" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="24" y="232" width="32" height="16" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M12 64h56M16 74h48" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M40 34c-9-5-11-16-3-22 6-4 13 0 13 7 0 5-5 8-10 6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M28 96h24M32 116h16" stroke="currentColor" stroke-width="1" opacity=".45"/>
+</symbol>
+
+<symbol id="gear" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="8.5" stroke-dasharray="9.6 7.4"/>
+  <circle cx="50" cy="50" r="31" fill="none" stroke="currentColor" stroke-width="5"/>
+  <circle cx="50" cy="50" r="17" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M50 33v-9M50 67v9M33 50h-9M67 50h9" stroke="currentColor" stroke-width="1.4" opacity=".55"/>
+</symbol>
+
+<symbol id="city" viewBox="0 0 640 200">
+  <path d="M0 200V126h28V96h24v30h18V64h28v62h20V104h32v22h24V52h26v74h22V84h28v42h24V32h32v94h18v-42h26v42h22V72h28v54h18v-32h28v32h24V98h30v28h20v74z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+</symbol>
+
+<symbol id="book" viewBox="0 0 140 100">
+  <path d="M70 24C56 11 36 9 16 15v66c20-6 40-4 54 8 14-12 34-14 54-8V15c-20-6-40-4-54 9z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M70 24v65" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M28 32c12-2 22 0 30 6M28 46c12-2 22 0 30 6M82 38c8-6 18-8 30-6M82 52c8-6 18-8 30-6" stroke="currentColor" stroke-width="1" opacity=".5"/>
+</symbol>
+
+<symbol id="radar" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="1"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width=".9" opacity=".62"/>
+  <circle cx="100" cy="100" r="30" fill="none" stroke="currentColor" stroke-width=".9" opacity=".4"/>
+  <path d="M100 100V6M100 100l66-66M100 100H6M100 100l-66 66" stroke="currentColor" stroke-width=".9" opacity=".55"/>
+</symbol>
+
+<symbol id="blossom" viewBox="0 0 24 24">
+  <g fill="currentColor">
+    <circle cx="12" cy="4.6" r="3.7"/><circle cx="19.2" cy="9.9" r="3.7"/>
+    <circle cx="16.4" cy="18.4" r="3.7"/><circle cx="7.6" cy="18.4" r="3.7"/>
+    <circle cx="4.8" cy="9.9" r="3.7"/>
+  </g>
+  <circle cx="12" cy="12" r="1.9" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".8"/>
+</symbol>
+<symbol id="plum" viewBox="0 0 240 240">
+  <path d="M8 236c34-24 56-50 70-82 14-34 40-62 76-82" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M78 154c-20-8-34-22-40-40M118 112c18 8 36 6 54-6M62 196c-16 2-28-4-38-16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  <g>
+    <use href="#blossom" x="146" y="34" width="30" height="30"/>
+    <use href="#blossom" x="88" y="106" width="26" height="26"/>
+    <use href="#blossom" x="26" y="152" width="24" height="24"/>
+    <use href="#blossom" x="176" y="86" width="22" height="22"/>
+  </g>
+</symbol>
+
+
+<symbol id="bamboo" viewBox="0 0 120 260">
+  <path d="M52 258V8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 62h0M52 118M52 174M52 226" stroke="currentColor" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <path d="M52 92c20-12 40-10 56 4M52 152c-20-10-38-8-52 4M52 202c18-10 36-8 50 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <g fill="currentColor" opacity=".8">
+    <ellipse cx="96" cy="82" rx="15" ry="4.4" transform="rotate(-24 96 82)"/>
+    <ellipse cx="108" cy="98" rx="14" ry="4.2" transform="rotate(-8 108 98)"/>
+    <ellipse cx="14" cy="142" rx="14" ry="4.2" transform="rotate(22 14 142)"/>
+    <ellipse cx="90" cy="192" rx="14" ry="4.2" transform="rotate(-18 90 192)"/>
+  </g>
+</symbol>
+
+<symbol id="plane" viewBox="0 0 200 80">
+  <path d="M100 2l7 24 62 28v8l-62-8v14l18 10v6l-25-5-25 5v6l18-10V66l-62 8v-8l62-28z" fill="currentColor"/>
+</symbol>
+
+<symbol id="scrollline" viewBox="0 0 300 200">
+  <path d="M12 12h276v176H12z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M30 40h240M30 60h200M30 80h240M30 100h170M30 120h240M30 140h210M30 160h150" stroke="currentColor" stroke-width="1" opacity=".35"/>
+</symbol>
+</svg>
 
 <div class="progress"><i id="bar"></i></div>
 
 <main class="deck" id="deck">
 
-  <!-- ============ 01 封面 ============ -->
-  <section class="slide cover is-active" data-accent="#C9A227" data-section="封面">
-    <div class="cover-bg"><img src="assets/img2/cover.jpg" alt="南昌紅谷灘贛江兩岸夜景" fetchpriority="high"></div>
-    <div class="cover-scrim"></div>
-    <div class="slide-inner cover-inner">
-      <div class="cover-top">
-        <div class="school-mark">
-          <div class="dot">贛</div>
-          <p>樂善堂梁銶琚書院<span>2026–2027 年度 · 中五級公民與社會發展科</span></p>
-        </div>
-        <div class="kicker" style="text-align:right">內地考察專題研習<br><span style="font-size:.86em;letter-spacing:.24em">江西 · 南昌</span></div>
+<!-- ════════════════ 01 · 封面 ════════════════ -->
+<section class="slide cover on" data-theme="ink" data-trans="inkSpread" data-accent="#B23127" data-section="封面">
+  <div class="bg"><img src="assets/img2/cover.jpg" alt="南昌紅谷灘贛江兩岸夜景" fetchpriority="high"></div>
+  <div class="scrim"></div><div class="scrim2"></div>
+  <div class="deco">
+    <svg class="drift" style="right:-4%;top:6%;width:min(46vw,660px);height:auto;color:var(--gold);opacity:.16" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="right:6%;top:34%;width:min(18vw,240px);height:auto;color:var(--cinnabar);opacity:.12" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:14vh;color:var(--gold-d);opacity:.30" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg style="left:0;right:0;bottom:6vh;width:100%;height:9vh;color:var(--cinnabar);opacity:.12" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg style="left:3%;bottom:4%;width:min(30vw,420px);height:auto;color:var(--cinnabar);opacity:.14" viewBox="0 0 260 120"><use href="#eave"/></svg>
+    <svg class="tw" style="left:47%;top:22%;width:9px;height:9px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:58%;top:15%;width:6px;height:6px;color:var(--cinnabar);animation-delay:1.1s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:38%;top:30%;width:5px;height:5px;color:var(--gold-d);animation-delay:2s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+  </div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="inner cover-inner">
+    <div class="cover-top">
+      <div class="brand">
+        <div class="dot">贛</div>
+        <p>樂善堂梁銶琚書院<span>2026–2027 年度 · 中五級公民與社會發展科</span></p>
       </div>
+      <div class="kicker" style="text-align:right">內地考察專題研習<br><span style="letter-spacing:.24em">江西 · 南昌</span></div>
+    </div>
 
+    <div>
+      <h1 class="cover-title" aria-label="贛韻今朝"><span class="ch">贛</span><span class="ch">韻</span><span class="ch">今</span><span class="ch">朝</span></h1>
+      <div class="cover-sub" data-anim style="--d:820"><i></i><span>國防歷史 · 城市發展 · 文化保育</span></div>
+      <p class="cover-poem" data-anim style="--d:940">「落霞與孤鶩齊飛，秋水共長天一色。」—— 王勃《滕王閣序》</p>
+    </div>
 
-      <h1 class="cover-title" aria-label="贛韻今朝">
-        <span class="ch">贛</span><span class="ch">韻</span><span class="ch">今</span><span class="ch">朝</span>
-      </h1>
-
-      <div class="cover-sub" data-anim style="--d:760">
-        <i></i>
-        <span>江西南昌 · 國防歷史與城市發展考察</span>
-      </div>
-
-      <p class="cover-poem" data-anim style="--d:880">「落霞與孤鶩齊飛，秋水共長天一色。」—— 王勃《滕王閣序》</p>
-
-      <dl class="cover-meta" data-anim style="--d:1000">
-        <div><dt>Student</dt><dd class="editable" id="stu-name" title="點擊修改">陳大明</dd></div>
-        <div><dt>Class</dt><dd class="editable" id="stu-class" title="點擊修改">5A (01)</dd></div>
-        <div><dt>Field Sites</dt><dd>滕王閣 · 方大特鋼 · 南昌二中 · 規劃展示中心 · 軍事主題公園</dd></div>
+    <div>
+      <dl class="cover-meta" data-anim style="--d:1060">
+        <div><dt>Student</dt><dd class="editable" id="stu-name" title="點擊修改">王劍鋒</dd></div>
+        <div><dt>Class</dt><dd class="editable" id="stu-class" title="點擊修改">5B (23)</dd></div>
+        <div class="wide"><dt>Field Sites</dt><dd>滕王閣 · 方大特鋼 · 南昌二中中加班 · 規劃展示中心 · 軍事主題公園</dd></div>
       </dl>
-
-      <div class="hint" data-anim style="--d:1120"><span class="arrow">→</span> 按方向鍵或滾動滑鼠開始</div>
+      <div class="hint" data-anim style="--d:1180"><span class="arrow">→</span> 按方向鍵或滾動滑鼠開始</div>
     </div>
-    <div class="seal">贛韻<br>今朝</div>
-  </section>
+  </div>
+  <div class="seal">贛韻<br>今朝</div>
+</section>
 
-  <!-- ============ 02 目錄 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="行程總覽">
-    <div class="slide-inner">
-      <div class="agenda-head">
-        <div>
-          <div class="eyebrow" data-anim>Itinerary · Five Sites</div>
-          <h2 data-anim style="--d:80">五境巡禮 · 行程總覽</h2>
-        </div>
-        <div class="kicker" data-anim style="--d:160;text-align:right">五天四夜 · 南昌<br>一景一格調</div>
+<!-- ════════════════ 02 · 目錄 ════════════════ -->
+<section class="slide" data-theme="celadon" data-trans="silkScroll" data-accent="#5C8B79" data-section="行程總覽">
+  <div class="bg" style="background:radial-gradient(62% 54% at 84% 6%,rgba(92,139,121,.16),transparent 62%),linear-gradient(165deg,#FCF7EC,#F8EFDD 48%,#F1E4CC)"></div>
+  <div class="deco">
+    <svg style="left:-4%;bottom:-6%;width:64%;height:auto;color:var(--celadon);opacity:.11" viewBox="0 0 1200 260" preserveAspectRatio="none"><use href="#mtn2"/></svg>
+    <svg style="right:-6%;bottom:-8%;width:56%;height:auto;color:var(--celadon-d);opacity:.07" viewBox="0 0 1200 200" preserveAspectRatio="none"><use href="#mtn3"/></svg>
+    <svg class="drift" style="right:4%;top:8%;width:min(26vw,380px);height:auto;color:var(--gold);opacity:.30" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="right:22%;top:16%;width:min(14vw,200px);height:auto;color:var(--celadon);opacity:.22" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:7vh;color:var(--celadon-d);opacity:.10" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Itinerary · Five Sites</div>
+        <h2 data-anim style="--d:90">五境巡禮 · 行程總覽</h2>
       </div>
-
-      <div class="route">
-        <article class="route-card" data-anim style="--d:220">
-          <span class="no">01</span>
-          <div class="thumb"><img src="assets/img2/tengwang.jpg" alt="滕王閣"></div>
-          <h3>滕王閣</h3>
-          <p>歷史古蹟與文化保育</p>
-        </article>
-        <article class="route-card" data-anim style="--d:300">
-          <span class="no">02</span>
-          <div class="thumb"><img src="assets/img2/fangda.jpg" alt="方大特鋼旅遊區"></div>
-          <h3>方大特鋼</h3>
-          <p>現代企業 · 綠色智造</p>
-        </article>
-        <article class="route-card" data-anim style="--d:380">
-          <span class="no">03</span>
-          <div class="thumb"><img src="assets/img2/erzhong.jpg" alt="南昌二中校園"></div>
-          <h3>南昌二中</h3>
-          <p>兩地學校交流參訪</p>
-        </article>
-        <article class="route-card" data-anim style="--d:460">
-          <span class="no">04</span>
-          <div class="thumb"><img src="assets/img2/planning.jpg" alt="南昌城市天際線"></div>
-          <h3>規劃展示中心</h3>
-          <p>城市發展與現代規劃</p>
-        </article>
-        <article class="route-card" data-anim style="--d:540">
-          <span class="no">05</span>
-          <div class="thumb"><img src="assets/img2/military.jpg" alt="八一南昌起義紀念塔"></div>
-          <h3>軍事主題公園</h3>
-          <p>國防教育與國家安全</p>
-        </article>
-      </div>
-
-      <div class="agenda-foot" data-anim style="--d:620">
-        <span><b>壹</b>出發前資料搜集</span>
-        <span><b>貳</b>五境巡禮</span>
-        <span><b>叁</b>回應探究問題</span>
-        <span><b>肆</b>個人反思</span>
-        <span><b>伍</b>影像誌與註腳</span>
-      </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">五天四夜 · 南昌<br>一景一格調 · 一頁一風景</div>
     </div>
-  </section>
 
-  <!-- ============ 03 資料搜集 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="壹 · 資料搜集">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:clamp(10px,1.6vh,18px)">
-        <div>
-          <div class="eyebrow" data-anim>Part 01 · Pre-trip Research</div>
-          <h2 data-anim style="--d:80">出發前，先認識這座城市</h2>
-        </div>
-        <div class="kicker" data-anim style="--d:160;text-align:right">豫章故郡 · 洪都新府</div>
+    <div class="route">
+      <article class="rc" data-anim style="--d:220">
+        <div class="thumb"><img src="assets/img2/tengwang.jpg" alt="滕王閣"><span class="no">01</span><span class="nm">滕王閣</span></div>
+        <div class="bd"><b>宣紙水墨</b><p>江南三大名樓之首，文以閣名，閣以文傳。</p></div>
+      </article>
+      <article class="rc" data-anim style="--d:300">
+        <div class="thumb"><img src="assets/img2/fangda.jpg" alt="方大特鋼"><span class="no">02</span><span class="nm">方大特鋼</span></div>
+        <div class="bd"><b>毛玻璃 · 鋼藍</b><p>1958 年建廠，4A 級工業旅遊景區。</p></div>
+      </article>
+      <article class="rc" data-anim style="--d:380">
+        <div class="thumb"><img src="assets/img2/erzhong.jpg" alt="南昌二中"><span class="no">03</span><span class="nm">南昌二中</span></div>
+        <div class="bd"><b>毛玻璃 · 鈷藍</b><p>中加班 2007 年創辦，中加雙重學籍。</p></div>
+      </article>
+      <article class="rc" data-anim style="--d:460">
+        <div class="thumb"><img src="assets/img2/planning.jpg" alt="規劃展示中心"><span class="no">04</span><span class="nm">規劃展示中心</span></div>
+        <div class="bd"><b>毛玻璃 · 青藍</b><p>1:2700 水晶數字總規沙盤，15 個展廳。</p></div>
+      </article>
+      <article class="rc" data-anim style="--d:540">
+        <div class="thumb"><img src="assets/img2/military.jpg" alt="軍事主題公園"><span class="no">05</span><span class="nm">軍事主題公園</span></div>
+        <div class="bd"><b>赤金黨風</b><p>我國第一座以軍事為主題的公園。</p></div>
+      </article>
+    </div>
+
+    <div class="agenda-foot" data-anim style="--d:620">
+      <span><b>壹</b>出發前資料搜集</span><span><b>貳</b>五境巡禮</span>
+      <span><b>叁</b>回應探究問題</span><span><b>肆</b>個人反思</span><span><b>伍</b>影像誌與註腳</span>
+    </div>
+  </div>
+  <div class="pnum">02</div>
+</section>
+
+<!-- ════════════════ 03 · 資料搜集 ════════════════ -->
+<section class="slide" data-theme="celadon" data-trans="mountainRise" data-accent="#5C8B79" data-section="壹 · 資料搜集">
+  <div class="bg" style="background:radial-gradient(60% 50% at 10% 10%,rgba(92,139,121,.14),transparent 60%),linear-gradient(160deg,#FCF7EC,#F7EDDA 52%,#EFE0C4)"></div>
+  <div class="deco">
+    <svg style="right:-8%;bottom:-10%;width:62%;height:auto;color:var(--celadon);opacity:.10" viewBox="0 0 1200 320" preserveAspectRatio="none"><use href="#mtn1"/></svg>
+    <svg style="left:-10%;bottom:-12%;width:58%;height:auto;color:var(--celadon-d);opacity:.07" viewBox="0 0 1200 260" preserveAspectRatio="none"><use href="#mtn2"/></svg>
+    <svg class="dy" style="left:34%;top:10%;width:min(20vw,290px);height:auto;color:var(--gold);opacity:.26" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="right:2%;top:0;width:120px;height:100%;color:var(--celadon-d);opacity:.24" viewBox="0 0 120 260" preserveAspectRatio="xMidYMid meet"><use href="#bamboo"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Part 01 · Pre-trip Research</div>
+        <h2 data-anim style="--d:90">出發前，先認識這座城市</h2>
       </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">豫章故郡 · 洪都新府<br>六個關鍵詞</div>
+    </div>
 
-      <div class="two-col">
-        <figure class="figure" data-anim style="--d:200">
-          <img src="assets/img2/research.jpg" alt="南昌城市全景">
-          <figcaption class="cap">南昌城市全景 · 實景</figcaption>
-        </figure>
+    <div class="two">
+      <figure class="fig" data-anim="zoom" style="--d:200">
+        <img src="assets/img2/research.jpg" alt="南昌城市全景">
+        <figcaption class="cap">南昌 · 贛江兩岸實景</figcaption>
+      </figure>
 
-        <div class="p-copy" id="text-research">
-          <p data-anim style="--d:300">
-            南昌古稱「豫章」、「洪都」，建城逾二千二百年。自王勃寫下「物華天寶，人傑地靈」的《滕王閣序》，這座城市便成為江南重要的文化名城<sup class="cite">[1]</sup>。一九二七年「八一南昌起義」在此打響第一槍，令南昌贏得「英雄城」與「軍旗升起的地方」之名<sup class="cite">[2]</sup>。
-          </p>
-          <p data-anim style="--d:380">
-            南昌地處贛江下游、鄱陽湖之濱，水網密布，素有「國際濕地城市」之稱；昌九、滬昆與京港高鐵相繼貫通，使它成為連接長三角、粵港澳大灣區的「米」字形樞紐。近年積極推動製造業綠色轉型與「一江兩岸」城市更新，在航空製造、電子信息、特種鋼鐵與文旅融合上成果顯著<sup class="cite">[3]</sup>。
-          </p>
+      <div class="copy">
+        <p data-anim style="--d:280">
+          出發前，我翻過互聯網和政府網站，搜集了一些南昌的資料，對這個目的地先有個大概認識。南昌是江西省省會，歷史悠久，素有<strong>「英雄城」</strong>之稱——既是八一起義的爆發地，也是一座融合歷史底蘊與現代規劃的城市。
+        </p>
+        <p data-anim style="--d:350">
+          它地處贛江之濱、鄱陽湖之畔，水陸交通便利，地鐵、公交可直達各參訪點。整理完這些資料，我發覺南昌既有歷史底蘊，也有紅色基因和現代化建設，出發前已經頗為期待。
+        </p>
 
-          <div class="dims">
-            <div class="dim" data-anim style="--d:460">
-              <dt>歷史文化</dt><dd>2200+ 年建城史</dd>
-              <p>豫章故郡、滕王閣文脈與八一起義記憶交織。</p>
-            </div>
-            <div class="dim" data-anim style="--d:520">
-              <dt>地理生態</dt><dd>一江兩岸 · 國際濕地</dd>
-              <p>贛江穿城，毗鄰鄱陽湖，亞熱帶季風氣候溫潤。</p>
-            </div>
-            <div class="dim" data-anim style="--d:580">
-              <dt>經濟交通</dt><dd>高鐵樞紐 · 智造升級</dd>
-              <p>京港高鐵串聯香港，特鋼、航空與數碼產業並進。</p>
-            </div>
-            <div class="dim" data-anim style="--d:640">
-              <dt>教育民生</dt><dd>名校林立 · 國際視野</dd>
-              <p>百年名校結合中加等國際課程，孕育多元人才。</p>
-            </div>
+        <div class="dims">
+          <div class="dim" data-anim="left" style="--d:430">
+            <dt>歷史文化</dt><dd>英雄城 · 八一起義爆發地</dd>
+            <p>二千餘年建城史，紅色基因與古城文脈並存。</p>
+          </div>
+          <div class="dim" data-anim="left" style="--d:490">
+            <dt>名樓文脈</dt><dd>滕王閣 · 唐永徽四年（653）</dd>
+            <p>王勃一序名揚天下，江南三大名樓之首。</p>
+          </div>
+          <div class="dim" data-anim="left" style="--d:550">
+            <dt>教育國際</dt><dd>二中中加班 · 2007 年創辦</dd>
+            <p>江西省唯一獲加拿大新斯科舍省教育部認證。</p>
+          </div>
+          <div class="dim" data-anim="left" style="--d:610">
+            <dt>工業轉型</dt><dd>方大特鋼 · 1958 年建廠</dd>
+            <p>國家 4A 級工業旅遊景區，鋼鐵全產業鏈。</p>
+          </div>
+          <div class="dim" data-anim="left" style="--d:670">
+            <dt>城市規劃</dt><dd>1:2700 水晶數字沙盤</dd>
+            <p>四層 15 個展廳，首部「多規合一」總規。</p>
+          </div>
+          <div class="dim" data-anim="left" style="--d:730">
+            <dt>國防教育</dt><dd>首座軍事主題公園</dd>
+            <p>紀念八一起義暨建軍 90 周年，互動式教育基地。</p>
           </div>
         </div>
+
+        <div class="note" data-anim style="--d:790">
+          <div class="sk">識</div>
+          <div class="q">豫章故郡，洪都新府。<b>物華天寶，人傑地靈。</b>—— 王勃《滕王閣序》</div>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+  <div class="pnum">03</div>
+</section>
 
-  <!-- ============ 04 章節：五境巡禮 ============ -->
-  <section class="slide divider" data-accent="#C9A227" data-section="貳 · 五境巡禮">
-    <div class="divider-bg">
-      <img src="assets/img2/tengwang-alt.jpg" alt="滕王閣憑欄遠眺贛江">
-    </div>
-    <div class="slide-inner">
-      <div class="divider-text">
-        <div class="chapter-num" data-anim>貳</div>
-        <div class="eyebrow" data-anim style="--d:180">Five Sites · One Aesthetic Each</div>
-        <h2 data-anim style="--d:260">五境巡禮</h2>
-        <p data-anim style="--d:340">
-          從「江南第一樓」的千載文脈，走進綠色鋼鐵的智造現場、國際課堂的青春對話、城市規劃的未來藍圖，最後站在鋼鐵長城之下。<br>
-          每一站都配以專屬色調與實景影像，讓風格隨場景流轉。
-        </p>
+<!-- ════════════════ 04 · 章節 · 五境巡禮 ════════════════ -->
+<section class="slide divider" data-theme="ink" data-trans="curtain" data-accent="#C0904A" data-section="貳 · 五境巡禮">
+  <div class="bg"><img src="assets/img2/tengwang-alt.jpg" alt="滕王閣憑欄遠眺贛江"></div>
+  <div class="scrim"></div>
+  <div class="deco">
+    <svg style="left:0;right:0;bottom:0;width:100%;height:26vh;color:#0E0A06;opacity:.55" viewBox="0 0 1200 320" preserveAspectRatio="none"><use href="#mtn1"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:16vh;color:#0E0A06;opacity:.75" viewBox="0 0 1200 200" preserveAspectRatio="none"><use href="#mtn3"/></svg>
+    <svg class="drift" style="right:8%;top:12%;width:min(24vw,340px);height:auto;color:var(--gold-l);opacity:.30" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+  </div>
+  <div class="grain" style="opacity:.14;mix-blend-mode:overlay"></div>
+  <div class="inner">
+    <div class="box">
+      <div class="chap">
+        <div class="num" data-anim style="--d:100">貳</div>
+        <div>
+          <div class="eyebrow" data-anim style="--d:200">Five Sites · One Aesthetic Each</div>
+          <div class="ttl" data-anim style="--d:260">五境巡禮</div>
+        </div>
       </div>
+      <p data-anim style="--d:360">
+        從「江南第一樓」的千載文脈，走進綠色鋼鐵的智造現場、國際課堂的青春對話、城市規劃的未來藍圖，最後站在鋼鐵長城之下。<br>
+        每一站配以專屬色調、紋樣與轉場，讓風格隨場景流轉。
+      </p>
+      <div class="quote" data-anim style="--d:460">江南多臨觀之美，而滕王閣獨為第一，有瑰偉絕特之稱。—— 韓愈</div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ 05 滕王閣 ============ -->
-  <section class="slide slide--lm" data-accent="#D8A94A" data-section="貳 · 五境巡禮">
-    <div class="lm-photo">
+<!-- ════════════════ 05 · 滕王閣 · 宣紙水墨 ════════════════ -->
+<section class="slide s-ink" data-theme="ink" data-trans="inkBloom" data-accent="#B23127" data-section="貳 · 五境巡禮">
+  <div class="bg"></div>
+  <div class="deco">
+    <svg class="drift" style="right:24%;top:30%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.24" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:44%;bottom:0;width:56%;height:8vh;color:var(--gold-d);opacity:.16" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg class="tw" style="right:12%;bottom:22%;width:8px;height:8px;color:var(--cinnabar)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+  </div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="site">
+    <div class="photo">
       <img src="assets/img2/tengwang.jpg" alt="滕王閣主閣實景">
-      <div class="lm-badge" data-anim>中國風 · 宣紙水墨</div>
+      <svg class="dy-s" style="left:5%;top:3%;width:min(10vw,140px);height:auto;color:#3F3020;opacity:.34" viewBox="0 0 240 300"><use href="#pagoda"/></svg>
       <div class="cap">滕王閣主閣 · 實景拍攝</div>
+      <div class="seal">滕王<br>閣序</div>
     </div>
-    <div class="lm-body">
-      <div class="lm-eyebrow" data-anim>
-        <span class="idx">01 / 05</span><span class="cat">歷史古蹟與文化保育</span>
+    <div class="body">
+      <div class="site-idx" data-anim>
+        <span class="n">01 / 05</span><i class="bar"></i><span class="cat">歷史古蹟與文化保育</span>
       </div>
-      <h2 class="lm-title" data-anim style="--d:90">滕王閣</h2>
-      <p class="lm-motto" data-anim style="--d:150">「落霞與孤鶩齊飛，秋水共長天一色。」</p>
-      <p class="lm-desc" data-anim style="--d:210">
-        始建於唐永徽四年，因王勃一紙《滕王閣序》而名揚天下。現存主閣依建築大師梁思成的仿宋藍圖重建，飛簷斗拱、明三暗七，莊重典雅。景區以「背誦《滕王閣序》免門票」與數碼光影夜遊，讓千年名樓在當代煥發青春。
+      <h2 class="site-t" data-anim style="--d:90">滕<em>王</em>閣</h2>
+      <p class="site-m" data-anim style="--d:150">「落霞與孤鶩齊飛，秋水共長天一色。」</p>
+      <p class="site-d" data-anim style="--d:210">
+        坐落於贛江與撫河故道交匯處，始建於唐永徽四年（653 年），千多年間屢毀屢建達 29 次。今日所見主閣於 1985 年動工、1989 年 10 月落成，依建築大師梁思成繪製的《重建滕王閣計劃草圖》，參照宋代《營造法式》重建，屬仿宋式樓閣，也是南方唯一一座皇家建築。
       </p>
-      <dl class="metrics" data-anim style="--d:270">
-        <div class="metric"><dt>建築層制</dt><dd>明三暗七</dd></div>
-        <div class="metric"><dt>歷代重修</dt><dd>凡 29 次</dd></div>
-        <div class="metric"><dt>江南名樓</dt><dd>三大之首</dd></div>
+      <dl class="mets" data-anim style="--d:270">
+        <div class="met"><dt>始建</dt><dd>唐 · 653 年</dd></div>
+        <div class="met"><dt>屢毀屢建</dt><dd>凡 29 次</dd></div>
+        <div class="met"><dt>今閣落成</dt><dd>1989</dd></div>
+        <div class="met"><dt>建築形制</dt><dd>仿宋式</dd></div>
       </dl>
-      <ul class="points" data-anim style="--d:330">
-        <li>登臨主閣遠眺贛江「一江兩岸」，古閣飛簷與現代高樓隔江對話。</li>
-        <li>欣賞《時來風送滕王閣》巨幅壁畫與古代建築結構模型。</li>
-        <li>體驗「背誦《滕王閣序》免門票」，感受古典文學魅力。</li>
-        <li>認識傳統木構美學與現代防震防火工藝結合的文物保育。</li>
+      <ul class="pts" data-anim style="--d:330">
+        <li>閣內以多媒體與模型展示歷代形制，並設《滕王閣序》文化展覽。</li>
+        <li>古城樓配上 VR 這類現代展示技術，兩者互相配合。</li>
+        <li>重建並非隨意仿古，而是考證文獻、依循古法——「修舊如舊」。</li>
+        <li>夜間燈光表演與文化展覽，把文物轉化為可供觀賞、體驗的文化空間。</li>
       </ul>
-      <div class="curr" data-anim style="--d:390">
-        <b>課</b>
-        <p>認識「江南三大名樓」的深厚歷史，了解政府以科學修繕與創意活化保育文物古蹟的成效，體會中華優秀傳統文化的當代傳承（學習目標 2）。</p>
+      <div class="goal" data-anim style="--d:390">
+        <b>思</b>
+        <p>樓閣若不存在，這篇千古名文便失去具體的空間依託；「文以閣名，閣以文傳」，保存建築，也就保存了詩文、書畫與文人雅集的物質載體。</p>
       </div>
+      <svg class="dy-s" style="right:-3%;bottom:4%;width:min(14vw,200px);height:auto;color:var(--cinnabar);opacity:.26" viewBox="0 0 240 240"><use href="#plum"/></svg>
     </div>
+  </div>
   </section>
 
-  <!-- ============ 06 方大特鋼 ============ -->
-  <section class="slide slide--lm" data-accent="#4FBF9A" data-section="貳 · 五境巡禮">
-    <div class="lm-photo">
+<!-- ════════════════ 06 · 方大特鋼 · 毛玻璃鋼藍 ════════════════ -->
+<section class="slide s-glass" data-theme="glass" data-trans="glassWipe" data-accent="#6FC3F2" data-section="貳 · 五境巡禮"
+  style="--glow:#6FC3F2;--glow-soft:#A9DCF8;--glow-d:#2E86C4;--gl1:rgba(56,138,198,.30);--gl2:rgba(255,132,70,.13);--gl3:rgba(16,62,104,.62)">
+  <div class="bg">
+    <img src="assets/img2/fangda.jpg" alt="方大特鋼廠區">
+    <div class="tint"></div>
+  </div>
+  <div class="blob" style="right:-8%;top:-12%;width:52vw;height:52vw;background:radial-gradient(circle,rgba(86,180,235,.55),transparent 66%)"></div>
+  <div class="blob" style="left:26%;bottom:-24%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(255,138,72,.34),transparent 66%)"></div>
+  <div class="deco">
+    <g class="tw" style="position:absolute;left:38%;top:44%;width:3px;height:3px;background:var(--glow);border-radius:50%;box-shadow:0 0 12px var(--glow)"></g>
+  </div>
+  <div class="scanline"></div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="site">
+    <div class="photo">
       <img src="assets/img2/fangda.jpg" alt="方大特鋼軋鋼車間">
-      <div class="lm-badge" data-anim>現代風 · 生態智造</div>
-      <div class="cap">方大特鋼軋鋼車間 · 實景拍攝</div>
+      <svg class="spin" style="left:2%;top:6%;width:min(26vw,350px);height:auto;color:#CFEBFF;opacity:.22" viewBox="0 0 100 100"><use href="#gear"/></svg>
+      <svg class="spin-r" style="right:4%;bottom:2%;width:min(15vw,200px);height:auto;color:#CFEBFF;opacity:.16" viewBox="0 0 100 100"><use href="#gear"/></svg>
+      <div class="cap">方大特鋼廠區 · 實景拍攝</div>
+      <div class="seal">綠色<br>智造</div>
     </div>
-    <div class="lm-body">
-      <div class="lm-eyebrow" data-anim>
-        <span class="idx">02 / 05</span><span class="cat">內地現代企業考察</span>
+    <div class="body">
+      <div class="site-idx" data-anim>
+        <span class="n">02 / 05</span><i class="bar"></i><span class="cat">內地現代企業考察</span>
       </div>
-      <h2 class="lm-title" data-anim style="--d:90">方大特鋼旅遊區</h2>
-      <p class="lm-motto" data-anim style="--d:150">鋼鐵叢林與生態花園的極致共生</p>
-      <p class="lm-desc" data-anim style="--d:210">
-        中國彈簧扁鋼與汽車板簧領域的領軍企業，同時是一座綠樹成蔭、碧水環繞的國家 4A 級「花園式工廠」。廠區把超低排放、智能化煉鋼與工業文化觀光融為一體，是傳統製造業綠色轉型與高質量發展的鮮活範例。
+      <h2 class="site-t" data-anim style="--d:90">方大<em>特鋼</em></h2>
+      <p class="site-m" data-anim style="--d:150">鋼鐵叢林與生態花園的極致共生</p>
+      <p class="site-d" data-anim style="--d:210">
+        位於青山湖區，前身為 1958 年建廠的南昌鋼鐵廠，現為國家 4A 級工業旅遊景區。廠區集採礦、煉焦、燒結、煉鐵、煉鋼、軋材於一體，是彈簧扁鋼和汽車板簧的精品生產基地，也是「生態森林旅遊式工廠」——綠樹成蔭，有水有魚，白鷺、錦鯉都看得到。
       </p>
-      <dl class="metrics" data-anim style="--d:270">
-        <div class="metric"><dt>景區級別</dt><dd>國家 4A 級</dd></div>
-        <div class="metric"><dt>核心強項</dt><dd>綠色特鋼</dd></div>
-        <div class="metric"><dt>轉型路徑</dt><dd>工業＋生態</dd></div>
-      </dl>
-      <ul class="points" data-anim style="--d:330">
-        <li>漫步鋼鐵焦點雕塑公園與生態濕地，親見重工業與清澈湖水並存。</li>
-        <li>近距離觀察自動化軋鋼產線與智能環保監測系統運作。</li>
-        <li>了解企業從傳統鋼企轉型「工業＋生態文旅」的創新思維。</li>
-        <li>探討綠色製造與環保工程為香港青年帶來的就業機遇。</li>
+      <div class="gchips" data-anim style="--d:270;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0">
+        <div class="gchip"><dt>建廠</dt><dd>1958</dd></div>
+        <div class="gchip"><dt>景區級別</dt><dd>國家 4A</dd></div>
+        <div class="gchip"><dt>綠化覆蓋</dt><dd>1/3<em>+</em></dd></div>
+        <div class="gchip"><dt>工序</dt><dd>6<em>大</em></dd></div>
+      </div>
+      <ul class="pts" data-anim style="--d:330">
+        <li>親眼見到現代化生產線與「生態森林旅遊式工廠」並存。</li>
+        <li>由採礦、煉焦、燒結到煉鐵、煉鋼、軋材的完整產業鏈。</li>
+        <li>超低排放與智能環保監測，讓重工業與清澈湖水共處。</li>
+        <li>徹底改變了我過去對鋼廠「污染、落後」的印象。</li>
       </ul>
-      <div class="curr" data-anim style="--d:390">
-        <b>課</b>
-        <p>認識內地鋼鐵企業在科技創新、環保升級及產業轉型的成就，探討香港青年在內地創科與實業領域的發展空間（學習目標 4）。</p>
+      <div class="goal" data-anim style="--d:390">
+        <b>思</b>
+        <p>國家工業轉型與綠色發展的成果，就在眼前這片綠蔭與爐火之間；綠色製造也為香港青年帶來全新的就業機遇。</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ 07 南昌二中 ============ -->
-  <section class="slide slide--lm" data-accent="#7FA8F0" data-section="貳 · 五境巡禮">
-    <div class="lm-photo">
+<!-- ════════════════ 07 · 南昌二中 · 毛玻璃鈷藍 ════════════════ -->
+<section class="slide s-glass" data-theme="glass" data-trans="shutter" data-accent="#8AA8FF" data-section="貳 · 五境巡禮"
+  style="--glow:#8FAEFF;--glow-soft:#BCCBFF;--glow-d:#4A6BE0;--gl1:rgba(88,110,232,.32);--gl2:rgba(60,206,222,.12);--gl3:rgba(24,44,116,.62)">
+  <div class="bg">
+    <img src="assets/img2/erzhong.jpg" alt="南昌二中校園">
+    <div class="tint"></div>
+  </div>
+  <div class="blob" style="left:-10%;top:-14%;width:50vw;height:50vw;background:radial-gradient(circle,rgba(112,136,255,.52),transparent 66%)"></div>
+  <div class="blob" style="right:4%;bottom:-26%;width:44vw;height:44vw;background:radial-gradient(circle,rgba(70,214,226,.28),transparent 68%)"></div>
+  <div class="deco">
+    <svg style="left:4%;bottom:4%;width:min(13vw,170px);height:auto;color:var(--glow);opacity:.30" viewBox="0 0 140 100"><use href="#book"/></svg>
+    <svg class="tw" style="left:18%;top:16%;width:7px;height:7px;color:var(--glow)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:30%;top:34%;width:4px;height:4px;color:var(--glow-soft);animation-delay:1.4s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:8%;top:56%;width:5px;height:5px;color:var(--glow);animation-delay:2.3s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+  </div>
+  <div class="scanline" style="animation-delay:2s"></div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="site rev">
+    <div class="photo">
       <img src="assets/img2/erzhong.jpg" alt="南昌二中校園">
-      <div class="lm-badge" data-anim>現代風 · 國際校園</div>
+      <svg class="spin" style="right:2%;top:4%;width:min(24vw,320px);height:auto;color:#D6E2FF;opacity:.26" viewBox="0 0 200 200"><use href="#radar"/></svg>
+      <svg class="spin-r" style="left:6%;bottom:4%;width:min(14vw,190px);height:auto;color:#D6E2FF;opacity:.20" viewBox="0 0 200 200"><use href="#radar"/></svg>
       <div class="cap">南昌二中校園 · 資料圖片</div>
+      <div class="seal">中加<br>雙學</div>
     </div>
-    <div class="lm-body">
-      <div class="lm-eyebrow" data-anim>
-        <span class="idx">03 / 05</span><span class="cat">兩地學校交流參訪</span>
+    <div class="body">
+      <div class="site-idx" data-anim>
+        <span class="n">03 / 05</span><i class="bar"></i><span class="cat">兩地學校交流參訪</span>
       </div>
-      <h2 class="lm-title" data-anim style="--d:90">南昌二中中加班</h2>
-      <p class="lm-motto" data-anim style="--d:150">百年樹人，青春跨越山海</p>
-      <p class="lm-desc" data-anim style="--d:210">
-        走進擁有百餘年辦學歷史的江西省重點名校南昌二中，深入參訪極具特色的中加班。課堂融合中國扎實的學科基礎與加拿大開放探究式教學，同學思維敏捷、自信大方。小組破冰、課堂觀摩與校園導覽，讓我真切感受到內地教育日益國際化的蓬勃氣象。
+      <h2 class="site-t" data-anim style="--d:90">南昌<em>二中</em></h2>
+      <p class="site-m" data-anim style="--d:150">百年樹人，青春跨越山海</p>
+      <p class="site-d" data-anim style="--d:210">
+        中加班於 2007 年創辦，是江西省唯一通過加拿大新斯科舍省教育部認證的海外高中。學生具中加雙重學籍，修讀兩國課程並獲兩國文憑，採用每班不超過 25 人的小班教學。我與當地學生交流，了解兩地課程與校園生活的異同。
       </p>
-      <dl class="metrics" data-anim style="--d:270">
-        <div class="metric"><dt>課程特色</dt><dd>中西融合</dd></div>
-        <div class="metric"><dt>交流焦點</dt><dd>贛港同輩</dd></div>
-        <div class="metric"><dt>辦學底蘊</dt><dd>百年名校</dd></div>
-      </dl>
-      <ul class="points" data-anim style="--d:330">
-        <li>與中加班同學分組交流，比較香港 DSE 與內地國際課程差異。</li>
-        <li>體驗雙語互動課堂、現代化圖書館與創科實驗室。</li>
-        <li>分享興趣、流行文化與升學規劃，建立跨地域真摯友誼。</li>
-        <li>感受重點中學兼容傳統底蘊與國際視野的育人氛圍。</li>
+      <div class="gchips" data-anim style="--d:270;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0">
+        <div class="gchip"><dt>創辦</dt><dd>2007</dd></div>
+        <div class="gchip"><dt>小班教學</dt><dd>≤25<em>人</em></dd></div>
+        <div class="gchip"><dt>學籍</dt><dd>中加<em>雙重</em></dd></div>
+        <div class="gchip"><dt>省內</dt><dd>唯一<em>認證</em></dd></div>
+      </div>
+      <ul class="pts" data-anim style="--d:330">
+        <li>中加雙重學籍，修讀兩國課程，同時取得兩國文憑。</li>
+        <li>小組破冰、課堂觀摩與校園導覽，比較兩地教學模式。</li>
+        <li>同學思維敏捷、自信大方，校園兼具傳統底蘊與國際視野。</li>
+        <li>分享興趣與升學規劃，建立跨地域的真摯友誼。</li>
       </ul>
-      <div class="curr" data-anim style="--d:390">
-        <b>課</b>
-        <p>了解內地基礎教育與國際課程的多元發展，親身體驗當地校園生活，透過與內地同輩坦誠交流建立情誼，拓寬青年發展機遇的視野（學習目標 4）。</p>
+      <div class="goal" data-anim style="--d:390">
+        <b>思</b>
+        <p>這也讓我思考香港年青人在大灣區與內地的發展機遇：兩地青年可以優勢互補，內地廣闊的產業與國際化的教育，正為年輕人提供多元出路。</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ 08 規劃展示中心 ============ -->
-  <section class="slide slide--lm" data-accent="#63C7F0" data-section="貳 · 五境巡禮">
-    <div class="lm-photo">
+<!-- ════════════════ 08 · 規劃展示中心 · 毛玻璃青藍 ════════════════ -->
+<section class="slide s-glass" data-theme="glass" data-trans="scanBlueprint" data-accent="#45D9E0" data-section="貳 · 五境巡禮"
+  style="--glow:#4FE0E6;--glow-soft:#9BF0F3;--glow-d:#1D9AA6;--gl1:rgba(40,186,204,.28);--gl2:rgba(122,86,226,.18);--gl3:rgba(8,74,102,.62)">
+  <div class="bg">
+    <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
+    <div class="tint"></div>
+  </div>
+  <div class="blob" style="right:-12%;bottom:-20%;width:56vw;height:56vw;background:radial-gradient(circle,rgba(64,214,224,.42),transparent 66%)"></div>
+  <div class="blob" style="left:-8%;top:-16%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(126,96,236,.34),transparent 68%)"></div>
+  <div class="deco">
+    <svg class="spin" style="right:8%;top:6%;width:min(20vw,280px);height:auto;color:var(--glow);opacity:.18" viewBox="0 0 200 200"><use href="#radar"/></svg>
+    <div style="position:absolute;inset:0;opacity:.10;background-image:linear-gradient(rgba(120,220,235,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(120,220,235,.5) 1px,transparent 1px);background-size:56px 56px"></div>
+    <svg class="tw" style="left:14%;top:24%;width:6px;height:6px;color:var(--glow)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:26%;top:62%;width:4px;height:4px;color:var(--glow-soft);animation-delay:1.7s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+  </div>
+  <div class="scanline" style="animation-delay:3.4s"></div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="site">
+    <div class="photo">
       <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
-      <div class="lm-badge" data-anim>現代風 · 未來都會</div>
+      <svg class="wire" style="left:0;right:0;bottom:6%;width:100%;height:32%;color:var(--glow);opacity:.42" viewBox="0 0 640 200" preserveAspectRatio="none"><use href="#city"/></svg>
       <div class="cap">規劃展示中心 · 城市沙盤</div>
+      <div class="seal">一江<br>兩岸</div>
     </div>
-    <div class="lm-body">
-      <div class="lm-eyebrow" data-anim>
-        <span class="idx">04 / 05</span><span class="cat">城市發展與現代規劃</span>
+    <div class="body">
+      <div class="site-idx" data-anim>
+        <span class="n">04 / 05</span><i class="bar"></i><span class="cat">城市發展與現代規劃</span>
       </div>
-      <h2 class="lm-title" data-anim style="--d:90">南昌市規劃展示中心</h2>
-      <p class="lm-motto" data-anim style="--d:150">俯瞰一江兩岸，解碼現代都會演化</p>
-      <p class="lm-desc" data-anim style="--d:210">
-        猶如一部立體的城市進化史。巨型聯動沙盤、全息投影與沉浸式環幕影院，勾勒出南昌如何從單核老城跨越贛江，形成老城文脈與紅谷灘中央商務區雙翼齊飛的「一江兩岸」格局；海綿城市、軌道交通與生態廊道的設計，讓我理解現代城市治理如何提升生活質素。
+      <h2 class="site-t" data-anim style="--d:90">規劃<em>展示中心</em></h2>
+      <p class="site-m" data-anim style="--d:150">俯瞰一江兩岸，解碼現代都會演化</p>
+      <p class="site-d" data-anim style="--d:210">
+        位於紅谷灘區九龍湖濕地公園旁，展廳面積約 1 萬平方米，共四層、15 個主題展廳。核心展品為按 1:2700 比例呈現市域模型的水晶數字總規沙盤，並展示首部「多規合一」的《南昌市國土空間總體規劃（2021—2035 年）》。
       </p>
-      <dl class="metrics" data-anim style="--d:270">
-        <div class="metric"><dt>空間格局</dt><dd>一江兩岸</dd></div>
-        <div class="metric"><dt>展示亮點</dt><dd>光影沙盤</dd></div>
-        <div class="metric"><dt>產業佈局</dt><dd>VR · 航空</dd></div>
-      </dl>
-      <ul class="points" data-anim style="--d:330">
-        <li>俯瞰市域總體規劃沙盤與聲光聯動演示，格局恢弘震撼。</li>
-        <li>追溯千年城郭演變至地鐵線網、跨江大橋與贛江新區。</li>
-        <li>認識「還江於民」濱水綠道及濕地保護等可持續政策。</li>
-        <li>了解 VR 產業、航空製造與電子信息的空間佈局。</li>
+      <div class="gchips" data-anim style="--d:270;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0">
+        <div class="gchip"><dt>展廳面積</dt><dd>1<em>萬㎡</em></dd></div>
+        <div class="gchip"><dt>主題展廳</dt><dd>15<em>個</em></dd></div>
+        <div class="gchip"><dt>沙盤比例</dt><dd>1:2700</dd></div>
+        <div class="gchip"><dt>總規年期</dt><dd>2021–35</dd></div>
+      </div>
+      <ul class="pts" data-anim style="--d:330">
+        <li>水晶數字總規沙盤以聲光聯動演示，格局恢弘震撼。</li>
+        <li>追溯由單核老城跨越贛江、形成「一江兩岸」的演化。</li>
+        <li>海綿城市、軌道交通與生態廊道，理解現代城市治理。</li>
+        <li>首部「多規合一」總規，把生態、保育與發展納入同一張圖。</li>
       </ul>
-      <div class="curr" data-anim style="--d:390">
-        <b>課</b>
-        <p>系統認識南昌城市發展歷程、空間更新與新興產業佈局，理解區域規劃治理如何兼顧生態自然、歷史保育與市民生活質素（學習目標 1；公民科主題 2）。</p>
+      <div class="goal" data-anim style="--d:390">
+        <b>思</b>
+        <p>城市規劃不只是畫圖，而是把「還江於民」、濕地保護與產業佈局放在同一張藍圖上權衡——這正是治理能力的體現。</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ 09 軍事主題公園 ============ -->
-  <section class="slide slide--lm" data-accent="#E86A5E" data-section="貳 · 五境巡禮">
-    <div class="lm-photo">
-      <img src="assets/img2/military.jpg" alt="南昌軍事主題公園紅旗雕塑">
-      <div class="lm-badge" data-anim>現代風 · 國防硬核</div>
+<!-- ════════════════ 09 · 軍事主題公園 · 赤金黨風 ════════════════ -->
+<section class="slide s-party" data-theme="party" data-trans="starBurst" data-accent="#B23127" data-section="貳 · 五境巡禮">
+  <div class="bg"></div>
+  <div class="deco">
+    <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.13)"></div>
+    <svg style="right:-4%;bottom:-2%;width:min(42vw,560px);height:auto;color:var(--cinnabar-d);opacity:.10" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
+    <svg class="dy" style="right:3%;top:5%;width:min(20vw,270px);height:auto;color:var(--cinnabar);opacity:.28" viewBox="0 0 200 140"><use href="#flag"/></svg>
+    <svg class="tw" style="right:9%;top:12%;width:22px;height:22px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="drift" style="left:2%;top:6%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.34" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+  </div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="site">
+    <div class="photo">
+      <img src="assets/img2/military.jpg" alt="南昌軍事主題公園">
       <div class="cap">軍事主題公園 · 紅旗雕塑</div>
+      <div class="frame"></div>
+      <div class="seal">八一<br>軍魂</div>
     </div>
-    <div class="lm-body">
-      <div class="lm-eyebrow" data-anim>
-        <span class="idx">05 / 05</span><span class="cat">國防教育與國家安全</span>
+    <div class="body">
+      <div class="site-idx" data-anim>
+        <span class="n">05 / 05</span><i class="bar"></i><span class="cat">國防教育與國家安全</span>
       </div>
-      <h2 class="lm-title" data-anim style="--d:90">南昌軍事主題公園</h2>
-      <p class="lm-motto" data-anim style="--d:150">強國必須強軍，軍強才能國安</p>
-      <p class="lm-desc" data-anim style="--d:210">
-        作為人民軍隊的誕生地，南昌建有氣勢磅礴的軍事主題公園。園區露天陳列多款退役功勳殲擊機、主戰坦克、裝甲戰車、高射火炮及海軍裝備，並設輕武器展館與國防互動區。站在巍峨的戰機與鐵甲面前，我深切感受到國防科技從艱苦創業到自主創新的跨越式成就。
+      <h2 class="site-t" data-anim style="--d:90">軍事<em>主題公園</em></h2>
+      <p class="site-m" data-anim style="--d:150">強國必須強軍，軍強才能國安</p>
+      <p class="site-d" data-anim style="--d:210">
+        為紀念八一起義暨建軍 90 周年而建，是我國第一座以軍事為主題的公園，也是互動式愛國主義教育基地。園區露天陳列多款退役功勳殲擊機、主戰坦克、裝甲戰車、高射火炮及海軍裝備，並設輕武器展館與國防互動區。
       </p>
-      <dl class="metrics" data-anim style="--d:270">
-        <div class="metric"><dt>核心展陳</dt><dd>陸海空重器</dd></div>
-        <div class="metric"><dt>精神傳承</dt><dd>八一軍魂</dd></div>
-        <div class="metric"><dt>城市定位</dt><dd>英雄城</dd></div>
+      <dl class="mets" data-anim style="--d:270">
+        <div class="met"><dt>建園緣起</dt><dd>建軍 90 周年</dd></div>
+        <div class="met"><dt>全國地位</dt><dd>第一座</dd></div>
+        <div class="met"><dt>城市定位</dt><dd>英雄城</dd></div>
+        <div class="met"><dt>教育形式</dt><dd>互動式</dd></div>
       </dl>
-      <ul class="points" data-anim style="--d:330">
+      <ul class="pts" data-anim style="--d:330">
         <li>近距離觀摩功勳戰機、坦克與裝甲車等大型國防裝備實物。</li>
-        <li>了解中國軍工自力更生、不斷突破的現代化發展歷程。</li>
-        <li>結合「英雄城」革命歷史，感悟先烈保家衛國的奉獻精神。</li>
+        <li>從艱苦創業到自主創新，看見國防科技的跨越式成就。</li>
+        <li>南昌是人民軍隊的誕生地，「八一軍魂」在此傳承。</li>
         <li>深化對「總體國家安全觀」的認識，體會國防對發展的保障。</li>
       </ul>
-      <div class="curr" data-anim style="--d:390">
-        <b>課</b>
-        <p>透過現代軍事裝備了解國家軍事現代化與綜合國力提升，深化國民身份認同及維護國家安全的重要性（學習目標 3；公民科主題 1、2）。</p>
+      <div class="goal" data-anim style="--d:390">
+        <b>思</b>
+        <p>參觀軍事主題公園，令我明白國防現代化對維護國家安全的重要性——文化保育與經濟繁榮，皆須建立在穩固的國防之上。</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ 10 探究題目 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="叁 · 回應探究">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:0">
-        <div>
-          <div class="eyebrow" data-anim>Part 02 · Inquiry (30%)</div>
-          <h2 data-anim style="--d:80">回應探究問題</h2>
-        </div>
-        <div class="kicker" data-anim style="--d:160;text-align:right">扣連學習目標 1 · 2 · 3 · 4</div>
+<!-- ════════════════ 10 · 回應探究 ════════════════ -->
+<section class="slide" data-theme="party" data-trans="ribbon" data-accent="#B23127" data-section="叁 · 回應探究">
+  <div class="bg" style="background:radial-gradient(64% 56% at 88% 4%,rgba(214,64,48,.20),transparent 62%),radial-gradient(66% 58% at 2% 98%,rgba(160,32,26,.14),transparent 68%),linear-gradient(160deg,#FDF8EE,#F9EEDC 46%,#F2E0C6)"></div>
+  <div class="deco">
+    <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.075)"></div>
+    <svg style="left:-2%;bottom:-6%;width:min(34vw,450px);height:auto;color:var(--cinnabar-d);opacity:.10" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
+    <svg class="drift" style="left:6%;top:8%;width:min(14vw,200px);height:auto;color:var(--gold);opacity:.30" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg class="tw" style="right:12%;bottom:18%;width:16px;height:16px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Part 02 · Inquiry</div>
+        <h2 data-anim style="--d:90">回應探究問題</h2>
       </div>
-
-      <div class="question" id="text-inquiry">
-        <div class="q-tags" data-anim style="--d:220">
-          <span class="q-tag">選定題目</span>
-          <span class="q-tag">文物保育</span>
-          <span class="q-tag">文化傳承</span>
-        </div>
-        <blockquote data-anim style="--d:300">
-          以<span>滕王閣</span>為例，內地政府對歷史文物的保育，如何有助<span>中華文化</span>的傳承？
-        </blockquote>
-        <p class="lead" data-anim style="--d:400">
-            歷史文物不僅是靜止的磚瓦遺構，更是承載民族集體記憶與美學精神的活態載體。透過實地考察滕王閣，並對照南昌市規劃展示中心的古城保育藍圖，我體會到內地政府採取「保護為主、合理利用、創新活化」的策略，從建築形制、文化體驗與城市空間三個層面推動中華優秀傳統文化的當代傳承。
-          </p>
-
-        <div class="q-path" data-anim style="--d:520">
-          <div class="qp"><span>壹</span><b>守正修繕</b><i>以「形」載「道」</i></div>
-          <div class="q-line"></div>
-          <div class="qp"><span>貳</span><b>創意活化</b><i>讓古蹟「活」起來</i></div>
-          <div class="q-line"></div>
-          <div class="qp"><span>參</span><b>城景共生</b><i>凝聚文化自信</i></div>
-        </div>
-      </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">扣連學習目標 1 · 2 · 3 · 4</div>
     </div>
-  </section>
 
-  <!-- ============ 11 三大論證 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="叁 · 回應探究">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:clamp(10px,1.6vh,18px)">
-        <div>
-          <div class="eyebrow" data-anim>Three Arguments</div>
-          <h2 data-anim style="--d:80">形 · 活 · 城：保育如何承載文化</h2>
-        </div>
+    <div class="q-wrap">
+      <div class="tags" data-anim style="--d:210">
+        <span class="tag">選定題目</span><span class="tag">文物保育</span><span class="tag">文化傳承</span>
       </div>
-
-      <div class="args" id="text-inquiry-2">
-        <article class="arg" data-wm="形" data-anim style="--d:200">
-          <div class="cn">壹</div>
-          <h3>守正修繕：以「形」載「道」</h3>
-          <p>滕王閣歷史上屢毀屢建凡二十九次。現今主閣依梁思成繪製的宋代《營造法式》藍圖重建，既保留重簷飛角、明三暗七的古建神韻，又融入鋼筋混凝土與現代防火防震結構<sup class="cite">[1]</sup>。科學保育令千年名樓長存，讓古典美學有實景可依。</p>
-        </article>
-        <article class="arg" data-wm="活" data-anim style="--d:320">
-          <div class="cn">貳</div>
-          <h3>創意活化：讓古蹟「活」起來</h3>
-          <p>保育若止步於「圍欄參觀」，終究難以打動年輕一代。滕王閣推行「背誦《滕王閣序》免門票」與互動智能背誦亭，並打造實景夜遊與文創產品<sup class="cite">[4]</sup>。青少年熱情參與背詩挑戰，把被動的歷史知識轉化為主動的文化自覺。</p>
-        </article>
-        <article class="arg" data-wm="城" data-anim style="--d:440">
-          <div class="cn">參</div>
-          <h3>城景共生：凝聚文化自信</h3>
-          <p>南昌正推動滕王閣景區北擴與「還江於民」工程，將古閣與大士院老街及對岸紅谷灘天際線有機串聯<sup class="cite">[3]</sup>。當古蹟融入市民散步休憩的城市客廳，中華文化便自然成為日常生活的精神底色。</p>
-        </article>
-      </div>
-
-      <p class="p-copy summary-line" data-anim style="--d:560">
-        <span style="font-size:clamp(12px,.95vw,14px);line-height:1.9;color:var(--paper)">
-          <strong>小結：</strong>文化傳承與現代發展並非對立——「形」的保存是基礎，「活」的體驗是橋樑，「城」的共生才是文化自信真正落地之處。
-        </span>
+      <blockquote data-anim style="--d:280">
+        以<span>滕王閣</span>為例，內地政府對歷史文物的保育，如何有助<span>中華文化</span>的傳承？
+      </blockquote>
+      <p class="lead" data-anim style="--d:360">
+        歷史文物不僅是靜止的磚瓦遺構，更是承載民族集體記憶與美學精神的活態載體。透過實地考察滕王閣，並對照南昌市規劃展示中心的古城保育藍圖，我體會到內地政府採取「保護為主、合理利用、創新活化」的策略，從建築形制、文化體驗與城市空間三個層面推動中華優秀傳統文化的當代傳承。
       </p>
-    </div>
-  </section>
-
-  <!-- ============ 12 綜合結論 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="叁 · 回應探究">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:clamp(10px,1.6vh,18px)">
-        <div>
-          <div class="eyebrow" data-anim>Conclusion</div>
-          <h2 data-anim style="--d:80">軟實力與硬實力，同構一個國家</h2>
-        </div>
-      </div>
-
-      <div class="two-col top" style="grid-template-columns:1.1fr .9fr">
-        <div class="p-copy">
-          <p class="lead-sm" data-anim style="--d:200">
-            是次考察中，滕王閣展現了內地政府以制度與創意守護中華文化<strong>「軟實力」</strong>的決心；與此同時，方大特鋼旅遊區的綠色智造、南昌二中中加班的國際化人才培育，以及南昌軍事主題公園展現的現代國防<strong>「硬實力」</strong>，共同勾勒出國家「古今並蓄、剛柔並濟」的宏闊圖景。
-          </p>
-          <p class="lead-sm" data-anim style="--d:280">
-            唯有在守護歷史根脈的基礎上擁抱科技革新，並以強大國防築牢安全屏障，中華文化方能在新時代薪火相傳、生生不息。
-          </p>
-        </div>
-
-        <div style="display:flex;flex-direction:column;gap:12px">
-          <div class="curr curr-col" data-anim style="--d:360">
-            <b style="align-self:flex-start">國安</b>
-            <p>參觀軍事主題公園的現代化裝備後，我明白「能戰方能止戰」——文化保育與經濟繁榮，皆須建立在穩固的國防安全之上。</p>
-          </div>
-          <div class="curr curr-col" data-anim style="--d:440">
-            <b style="align-self:flex-start">青年</b>
-            <p>方大特鋼的環保轉型與中加班的跨文化交流，可見內地產業正向綠色科技與國際化邁進；香港青年憑雙語優勢與創意視野，在文旅策劃、綠色工程及跨境教育均大有可為。</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="band" data-anim style="--d:560">
-        <img src="assets/img2/band.jpg" alt="南昌贛江兩岸天際線">
-        <span>古今並蓄 · 剛柔並濟</span>
+      <div class="qpath" data-anim style="--d:470">
+        <div class="qp"><span>壹</span><b>守正修繕</b><i>以「形」載「道」</i></div>
+        <div class="qline"></div>
+        <div class="qp"><span>貳</span><b>創意活化</b><i>讓古蹟「活」起來</i></div>
+        <div class="qline"></div>
+        <div class="qp"><span>參</span><b>城景共生</b><i>凝聚文化自信</i></div>
       </div>
     </div>
-  </section>
 
-  <!-- ============ 13 個人反思 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="肆 · 個人反思">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:clamp(8px,1.4vh,16px)">
-        <div>
-          <div class="eyebrow" data-anim>Part 03 · Reflection (30%)</div>
-          <h2 data-anim style="--d:80">讀萬卷書，行萬里路</h2>
-        </div>
-        <div class="kicker" data-anim style="--d:160;text-align:right">四點蛻變</div>
+    <div class="footline" data-anim style="--d:600">
+      <span>考察地點｜<b>滕王閣</b> · <b>南昌市規劃展示中心</b></span>
+      <span>回應學習目標 <b>1</b> · <b>2</b></span>
+    </div>
+  </div>
+  <div class="pnum">10</div>
+</section>
+
+<!-- ════════════════ 11 · 三論 ════════════════ -->
+<section class="slide" data-theme="party" data-trans="columnWipe" data-accent="#B23127" data-section="叁 · 回應探究">
+  <div class="bg" style="background:radial-gradient(60% 50% at 12% 6%,rgba(192,144,74,.16),transparent 60%),linear-gradient(165deg,#FDF8EE,#F9EEDB 50%,#F1DFC4)"></div>
+  <div class="deco">
+    <div class="rays" style="right:-8%;bottom:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.065)"></div>
+    <svg style="left:0;bottom:0;width:100%;height:8vh;color:var(--gold-d);opacity:.14" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg class="drift" style="right:8%;top:6%;width:min(18vw,250px);height:auto;color:var(--gold);opacity:.26" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Three Arguments</div>
+        <h2 data-anim style="--d:90">形 · 活 · 城：保育如何承載文化</h2>
       </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">三個層次 · 一條脈絡</div>
+    </div>
 
-      <div class="reflect" id="text-reflect">
-        <article class="ref" data-n="01" data-anim style="--d:200">
-          <div class="n">01</div>
-          <h3>更立體地認識國家發展</h3>
-          <p>從規劃館的一江兩岸格局，到方大特鋼把重工業轉化為低排放的「生態花園工廠」，再到國防現代化成就——國家發展絕非單一經濟數據，而是生態、治理、安全與保育的全面躍升。</p>
-        </article>
-        <article class="ref" data-n="02" data-anim style="--d:290">
-          <div class="n">02</div>
-          <h3>深化公民科學習</h3>
-          <p>課堂上的「中華文化傳承」、「總體國家安全觀」本是抽象概念；親登滕王閣、置身軍事公園後，理論瞬間立體鮮活。整理網頁報告與標註文獻，也鍛鍊了資訊素養與獨立思考。</p>
-        </article>
-        <article class="ref" data-n="03" data-anim style="--d:380">
-          <div class="n">03</div>
-          <h3>啟發生涯規劃</h3>
-          <p>中加班同學既具扎實數理基礎，又能以流利英語表達國際議題，令我既佩服亦反思：不應把目光局限於香港，而應裝備跨學科知識，在創科、綠色產業與文化創意領域探索更大舞台。</p>
-        </article>
-        <article class="ref" data-n="04" data-anim style="--d:470">
-          <div class="n">04</div>
-          <h3>親眼見證，打破迷思</h3>
-          <p>出發前我以為鋼鐵廠必然濃煙滾滾、內陸城市數碼化不及沿海、古蹟遊覽沉悶老派。踏進綠樹成蔭的廠區、漫步燈火璀璨的贛江兩岸後，偏見煙消雲散——唯有親身走訪，才能看見真實的國家。</p>
-        </article>
+    <div class="args">
+      <article class="arg" data-anim style="--d:210">
+        <div class="top"></div><div class="wm">形</div>
+        <div class="cn">壹</div>
+        <h3>守正修繕：以「形」載「道」</h3>
+        <p>滕王閣歷史上屢毀屢建凡 29 次。今日主閣依梁思成《重建滕王閣計劃草圖》，參照宋代《營造法式》重建，既保留重簷飛角、仿宋樓閣的古建神韻，又融入現代結構與防火防震工藝<sup class="cite">[1]</sup>。重建並非隨意仿古，而是考證文獻、依循古法，令建築工藝與歷史風貌得以延續。</p>
+      </article>
+      <article class="arg" data-anim style="--d:330">
+        <div class="top"></div><div class="wm">活</div>
+        <div class="cn">貳</div>
+        <h3>創意活化：讓古蹟「活」起來</h3>
+        <p>保育若止步於「圍欄參觀」，終究難以打動年輕一代。閣內以多媒體與模型展示歷代形制，設《滕王閣序》文化展覽，古城樓配上 VR 展示技術；夜間燈光表演與旅遊設施，把文物轉化為可觀賞、可體驗的文化空間<sup class="cite">[4]</sup>。文物不再只是玻璃櫃後的展品。</p>
+      </article>
+      <article class="arg" data-anim style="--d:450">
+        <div class="top"></div><div class="wm">城</div>
+        <div class="cn">參</div>
+        <h3>城景共生：凝聚文化自信</h3>
+        <p>文物一旦融入市民與遊客的生活，便不再是孤立的展品。滕王閣與贛江「一江兩岸」的城市格局互相呼應，年輕人在遊覽間接觸古典文學，中華文化也隨之向外傳播<sup class="cite">[3]</sup>。當古蹟成為城市客廳，文化便成了日常的精神底色。</p>
+      </article>
+    </div>
+
+    <div class="sum" data-anim style="--d:570">
+      <strong>小結：</strong>文化傳承與現代發展並非對立——「形」的保存是基礎，「活」的體驗是橋樑，「城」的共生才是文化自信真正落地之處。保育既守住了中華文化的根，也讓它在當代找到新的生長方式。
+    </div>
+  </div>
+  <div class="pnum">11</div>
+</section>
+
+<!-- ════════════════ 12 · 綜合結論 ════════════════ -->
+<section class="slide" data-theme="party" data-trans="iris" data-accent="#C0904A" data-section="叁 · 回應探究">
+  <div class="bg" style="background:radial-gradient(58% 50% at 84% 10%,rgba(192,144,74,.20),transparent 60%),linear-gradient(160deg,#FDF8EE,#F7EBD6 50%,#EEDCBF)"></div>
+  <div class="deco">
+    <svg style="left:-6%;bottom:-14%;width:60%;height:auto;color:var(--celadon-d);opacity:.10" viewBox="0 0 1200 320" preserveAspectRatio="none"><use href="#mtn1"/></svg>
+    <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(192,144,74,.11)"></div>
+    <svg class="drift" style="right:6%;top:8%;width:min(17vw,240px);height:auto;color:var(--cinnabar);opacity:.20" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Conclusion</div>
+        <h2 data-anim style="--d:90">軟實力與硬實力，同構一個國家</h2>
       </div>
     </div>
-  </section>
 
-  <!-- ============ 14 影像誌 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="伍 · 影像誌">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:clamp(8px,1.4vh,16px)">
-        <div>
-          <div class="eyebrow" data-anim>Field Photography</div>
-          <h2 data-anim style="--d:80">考察影像誌</h2>
-        </div>
-        <div class="kicker" data-anim style="--d:160;text-align:right">最少一張景點相片<br>及一張與景點自拍照</div>
-      </div>
-
-      <div class="gallery">
-        <article class="shot" data-anim style="--d:220">
-          <div class="ph">
-            <img id="photo-preview-1" src="assets/img2/tengwang.jpg" alt="滕王閣實地考察相片">
-            <span class="tag">必備 · 景點相片</span>
-          </div>
-          <div class="bd">
-            <div>
-              <h3>滕王閣 · 贛江畔飛簷碧瓦</h3>
-              <p>重簷斗拱與江岸保育景觀，宋式建築的宏偉氣勢。</p>
-            </div>
-            <label class="upload">上傳替換我的景點相片
-              <input type="file" accept="image/*" hidden onchange="handlePhotoUpload(event,'photo-preview-1')">
-            </label>
-          </div>
-        </article>
-
-        <article class="shot" data-anim style="--d:300">
-          <div class="ph">
-            <img id="photo-preview-2" src="assets/img2/tengwang-alt.jpg" alt="與南昌景點的自拍照">
-            <span class="tag">必備 · 景點自拍照</span>
-          </div>
-          <div class="bd">
-            <div>
-              <h3>考察留影 · 與南昌地標自拍</h3>
-              <p>於景點前自拍留念，記錄中五級江西考察團的足跡。</p>
-            </div>
-            <label class="upload">上傳替換我的自拍照
-              <input type="file" accept="image/*" hidden onchange="handlePhotoUpload(event,'photo-preview-2')">
-            </label>
-          </div>
-        </article>
-
-        <article class="shot" data-anim style="--d:380">
-          <div class="ph">
-            <img id="photo-preview-3" src="assets/img2/ending.jpg" alt="南昌城市實景">
-            <span class="tag">延伸 · 城市紀實</span>
-          </div>
-          <div class="bd">
-            <div>
-              <h3>現代南昌 · 企業／校園／國防</h3>
-              <p>可上傳方大特鋼廠區、二中交流或軍事公園裝備合照。</p>
-            </div>
-            <label class="upload">上傳替換現代景點相片
-              <input type="file" accept="image/*" hidden onchange="handlePhotoUpload(event,'photo-preview-3')">
-            </label>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 15 參考資料 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="伍 · 參考註腳">
-    <div class="slide-inner">
-      <div class="agenda-head" style="padding-bottom:clamp(8px,1.4vh,16px)">
-        <div>
-          <div class="eyebrow" data-anim>References &amp; Footnotes</div>
-          <h2 data-anim style="--d:80">參考資料與註腳</h2>
-        </div>
-      </div>
-
-      <div class="refs">
-        <ol class="cites">
-          <li id="cite-1" data-anim style="--d:200"><b>[1]</b><span>南昌市滕王閣管理處：《滕王閣歷史沿革與建築特色》，南昌滕王閣旅遊區官方網站，瀏覽日期 2026 年 11 月 18 日，https://www.jxtengwangge.com/</span></li>
-          <li id="cite-2" data-anim style="--d:260"><b>[2]</b><span>南昌八一起義紀念館：《八一南昌起義歷史簡介與軍史脈絡》，南昌八一起義紀念館官網，瀏覽日期 2026 年 11 月 19 日，https://www.81-china.com/</span></li>
-          <li id="cite-3" data-anim style="--d:320"><b>[3]</b><span>南昌市自然資源和規劃局：《南昌市國土空間總體規劃與「一江兩岸」城市更新介紹》，南昌市人民政府門戶網站，瀏覽日期 2026 年 11 月 20 日，https://www.nc.gov.cn/</span></li>
-          <li id="cite-4" data-anim style="--d:380"><b>[4]</b><span>江西日報記者：《「背誦〈滕王閣序〉免門票」持續升溫：活化古蹟讓中華文化「潮」起來》，江西日報，2025 年 10 月 5 日。</span></li>
-          <li id="cite-5" data-anim style="--d:440"><b>[5]</b><span>香港特別行政區政府教育局：《公民與社會發展科內地考察學習資源手冊（江西篇）》，香港：教育局課程發展處，2026 年。</span></li>
-        </ol>
-
-        <div class="src-note" data-anim style="--d:500">
-          <h4>圖片來源</h4>
-          <p>本簡報實景照片均為 2026 年 11 月江西考察期間之實地拍攝（樂善堂梁銶琚書院中五級考察團），並經統一暖金色調與裁切處理，以保持全書色調一致。</p>
-          <p>南昌二中頁面因課堂進行中未便拍攝，暫以公開資料圖片示意；其餘四站均為同學親攝。</p>
-        </div>
-      </div>
-
-      <div class="statbar" data-anim style="--d:620">
-        <div class="stat"><dt>資料搜集</dt><dd id="wc-research">--</dd></div>
-        <div class="stat"><dt>回應探究</dt><dd id="wc-inquiry">--</dd></div>
-        <div class="stat"><dt>個人反思</dt><dd id="wc-reflect">--</dd></div>
-        <div class="stat total"><dt>全文字數</dt><dd id="wc-total">--</dd></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 16 封底 ============ -->
-  <section class="slide" data-accent="#C9A227" data-section="完">
-    <div class="cover-bg" style="opacity:.92">
-      <img src="assets/img2/cover.jpg" alt="南昌贛江夜景">
-    </div>
-    <div class="cover-scrim" style="background:linear-gradient(100deg,rgba(251,245,233,.97) 0%,rgba(251,245,233,.88) 30%,rgba(251,245,233,.44) 48%,rgba(251,245,233,.06) 62%,rgba(251,245,233,0) 74%)"></div>
-    <div class="slide-inner">
-      <div class="end">
-        <div class="eyebrow" data-anim>Thanks for Watching</div>
-        <h2 data-anim style="--d:120">贛<em>韻</em>今朝</h2>
-        <p data-anim style="--d:240">
-          樂善堂梁銶琚書院 · 2026–2027 年度中五級<br>
-          公民與社會發展科內地考察專題研習
+    <div class="two" style="grid-template-columns:1.08fr .92fr;align-items:center">
+      <div class="copy">
+        <p class="lead" data-anim style="--d:200">
+          是次考察中，滕王閣展現了內地政府以制度與創意守護中華文化<strong>「軟實力」</strong>的決心；與此同時，方大特鋼的綠色智造、南昌二中中加班的國際化人才培育，以及軍事主題公園展現的現代國防<strong>「硬實力」</strong>，共同勾勒出國家「古今並蓄、剛柔並濟」的宏闊圖景。
         </p>
-        <div class="end-list" data-anim style="--d:340">
-          <span>滕王閣</span><span>方大特鋼旅遊區</span><span>南昌二中中加班</span>
-          <span>南昌市規劃展示中心</span><span>南昌軍事主題公園</span>
+        <p data-anim style="--d:280">
+          唯有在守護歷史根脈的基礎上擁抱科技革新，並以強大國防築牢安全屏障，中華文化方能在新時代薪火相傳、生生不息。
+        </p>
+        <div style="position:relative;border-radius:3px;overflow:hidden;margin-top:clamp(10px,1.6vh,18px);box-shadow:0 14px 36px rgba(80,54,28,.18)" data-anim style="--d:360">
+          <img src="assets/img2/band.jpg" alt="南昌贛江兩岸天際線" style="width:100%;height:clamp(120px,22vh,250px);object-fit:cover;filter:saturate(.9)">
+          <span style="position:absolute;left:14px;bottom:10px;font-family:var(--serif);font-size:clamp(10px,.74vw,13px);letter-spacing:.24em;color:#FFF6E4;text-shadow:0 2px 12px rgba(0,0,0,.6)">古今並蓄 · 剛柔並濟</span>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:clamp(9px,1.4vh,15px)">
+        <div class="arg" data-anim style="--d:340;padding:clamp(12px,1.8vh,20px)">
+          <div class="top"></div>
+          <h3 style="margin-bottom:6px">國安為底</h3>
+          <p>參觀軍事主題公園的現代化裝備後，我明白「能戰方能止戰」——文化保育與經濟繁榮，皆須建立在穩固的國防安全之上。</p>
+        </div>
+        <div class="arg" data-anim style="--d:430;padding:clamp(12px,1.8vh,20px)">
+          <div class="top"></div>
+          <h3 style="margin-bottom:6px">青年有為</h3>
+          <p>方大特鋼的環保轉型與中加班的跨文化交流，可見內地產業正向綠色科技與國際化邁進；香港青年憑雙語優勢與創意視野，在文旅策劃、綠色工程及跨境教育均大有可為。</p>
+        </div>
+        <div class="sum" data-anim style="--d:520;margin-top:0">
+          <strong>總結：</strong>保育既守住了根，也讓它在當代找到新的生長方式；傳承與創新兩者並重，同時有助增進文化自信，強化國民身份認同。
         </div>
       </div>
     </div>
-    <div class="hint" style="opacity:.7"><span class="arrow" style="animation-direction:reverse">←</span> 按 ← 回到上一頁</div>
-    <div class="seal">贛韻<br>今朝</div>
-  </section>
+  </div>
+  <div class="pnum">12</div>
+</section>
+
+<!-- ════════════════ 13 · 個人反思 ════════════════ -->
+<section class="slide" data-theme="celadon" data-trans="flipStack" data-accent="#5C8B79" data-section="肆 · 個人反思">
+  <div class="bg" style="background:radial-gradient(58% 50% at 8% 8%,rgba(92,139,121,.14),transparent 60%),linear-gradient(160deg,#FCF7EC,#F7EEDA 52%,#EFE1C6)"></div>
+  <div class="deco">
+    <svg style="right:-10%;bottom:-12%;width:58%;height:auto;color:var(--celadon);opacity:.13" viewBox="0 0 1200 260" preserveAspectRatio="none"><use href="#mtn2"/></svg>
+    <svg style="left:-4%;bottom:-8%;width:46%;height:auto;color:var(--celadon-d);opacity:.09" viewBox="0 0 1200 200" preserveAspectRatio="none"><use href="#mtn3"/></svg>
+    <svg class="drift" style="right:10%;top:10%;width:min(19vw,260px);height:auto;color:var(--gold);opacity:.28" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:1%;top:2%;width:100px;height:100%;color:var(--celadon-d);opacity:.13" viewBox="0 0 120 260"><use href="#bamboo"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Part 03 · Reflection</div>
+        <h2 data-anim style="--d:90">讀萬卷書，行萬里路</h2>
+      </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">四點蛻變</div>
+    </div>
+
+    <div class="refs">
+      <article class="ref" data-anim="left" style="--d:210">
+        <div class="n">01</div>
+        <h3>更立體地認識國家發展</h3>
+        <p>在方大特鋼，我親眼見到現代化生產線與「生態森林旅遊式工廠」並存——廠區綠樹成蔭，有水有魚，白鷺、錦鯉都看得到，綠化面積超過三分之一。這徹底改變了我過去對鋼廠「污染、落後」的印象。</p>
+      </article>
+      <article class="ref" data-anim="left" style="--d:300">
+        <div class="n">02</div>
+        <h3>深化公民科學習</h3>
+        <p>課本上「國防實力」「城市規劃與治理」「國民身份認同」等概念，在軍事公園的裝備、規劃館的沙盤、滕王閣的保育中變得具體可感。理論不再抽象，而是可以走進去、看得見。</p>
+      </article>
+      <article class="ref" data-anim="left" style="--d:390">
+        <div class="n">03</div>
+        <h3>啟發生涯規劃</h3>
+        <p>我意識到內地發展機遇龐大，香港青年可憑雙語優勢與國際視野尋找定位。兩地青年可以優勢互補，內地廣闊的產業與國際化的教育，正為年輕人提供多元出路。</p>
+      </article>
+      <article class="ref" data-anim="left" style="--d:480">
+        <div class="n">04</div>
+        <h3>親眼見證，打破迷思</h3>
+        <p>原來內地不只是高樓與工廠，更是歷史文化與國防科技並重的土地；文物保育也不只是「修舊房子」，而是活化文化、凝聚認同的工作。這是一次結合知識、情感與視野的寶貴學習經歷。</p>
+      </article>
+    </div>
+  </div>
+  <div class="pnum">13</div>
+</section>
+
+<!-- ════════════════ 14 · 影像誌 ════════════════ -->
+<section class="slide" data-theme="ink" data-trans="mosaic" data-accent="#C0904A" data-section="伍 · 影像誌">
+  <div class="bg" style="background:radial-gradient(56% 48% at 84% 8%,rgba(192,144,74,.14),transparent 60%),linear-gradient(165deg,#FCF7EC,#F8EFDD 50%,#F1E4CC)"></div>
+  <div class="deco">
+    <svg class="drift" style="left:4%;top:6%;width:min(16vw,220px);height:auto;color:var(--gold);opacity:.26" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:6vh;color:var(--gold-d);opacity:.12" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>Field Photography</div>
+        <h2 data-anim style="--d:90">考察影像誌</h2>
+      </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">最少一張景點相片<br>及一張與景點自拍照</div>
+    </div>
+
+    <div class="gal">
+      <article class="shot" data-anim style="--d:220">
+        <div class="ph"><img id="photo-preview-1" src="assets/img2/tengwang.jpg" alt="滕王閣實地考察相片"><span class="tg">必備 · 景點相片</span></div>
+        <div class="bd">
+          <h3>滕王閣 · 贛江畔飛簷碧瓦</h3>
+          <p>重簷斗拱與江岸保育景觀，宋式建築的宏偉氣勢。</p>
+          <label class="upload">上傳替換我的景點相片<input type="file" accept="image/*" hidden onchange="handlePhotoUpload(event,'photo-preview-1')"></label>
+        </div>
+      </article>
+      <article class="shot" data-anim style="--d:300">
+        <div class="ph"><img id="photo-preview-2" src="assets/img2/tengwang-alt.jpg" alt="與南昌景點的自拍照"><span class="tg">必備 · 景點自拍照</span></div>
+        <div class="bd">
+          <h3>考察留影 · 與南昌地標自拍</h3>
+          <p>於景點前自拍留念，記錄中五級江西考察團的足跡。</p>
+          <label class="upload">上傳替換我的自拍照<input type="file" accept="image/*" hidden onchange="handlePhotoUpload(event,'photo-preview-2')"></label>
+        </div>
+      </article>
+      <article class="shot" data-anim style="--d:380">
+        <div class="ph"><img id="photo-preview-3" src="assets/img2/ending.jpg" alt="南昌城市實景"><span class="tg">延伸 · 城市紀實</span></div>
+        <div class="bd">
+          <h3>現代南昌 · 企業／校園／國防</h3>
+          <p>可上傳方大特鋼廠區、二中交流或軍事公園裝備合照。</p>
+          <label class="upload">上傳替換現代景點相片<input type="file" accept="image/*" hidden onchange="handlePhotoUpload(event,'photo-preview-3')"></label>
+        </div>
+      </article>
+    </div>
+  </div>
+  <div class="pnum">14</div>
+</section>
+
+<!-- ════════════════ 15 · 參考資料 ════════════════ -->
+<section class="slide" data-theme="ink" data-trans="gridFade" data-accent="#C0904A" data-section="伍 · 參考註腳">
+  <div class="bg" style="background:linear-gradient(168deg,#FCF7EC,#F8EFDD 56%,#F2E5CE)"></div>
+  <div class="deco">
+    <svg style="right:-4%;bottom:-10%;width:min(22vw,300px);height:auto;color:var(--gold);opacity:.12" viewBox="0 0 300 200"><use href="#scrollline"/></svg>
+    <svg class="drift" style="left:6%;bottom:8%;width:min(15vw,200px);height:auto;color:var(--gold);opacity:.24" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+  </div>
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="head">
+      <div>
+        <div class="eyebrow" data-anim>References &amp; Footnotes</div>
+        <h2 data-anim style="--d:90">參考資料與註腳</h2>
+      </div>
+      <div class="kicker" data-anim style="--d:170;text-align:right">言必有據 · 文必有徵</div>
+    </div>
+
+    <div class="refbox">
+      <ol class="cites">
+        <li data-anim style="--d:200"><b>[1]</b><span>南昌市滕王閣管理處：《滕王閣歷史沿革與建築特色》，南昌滕王閣旅遊區官方網站，瀏覽日期 2026 年 11 月 18 日。</span></li>
+        <li data-anim style="--d:250"><b>[2]</b><span>南昌八一起義紀念館：《八一南昌起義歷史簡介與軍史脈絡》，南昌八一起義紀念館官網，瀏覽日期 2026 年 11 月 19 日。</span></li>
+        <li data-anim style="--d:300"><b>[3]</b><span>南昌市自然資源和規劃局：《南昌市國土空間總體規劃（2021—2035 年）》及「一江兩岸」城市更新介紹，南昌市人民政府門戶網站，瀏覽日期 2026 年 11 月 20 日。</span></li>
+        <li data-anim style="--d:350"><b>[4]</b><span>江西日報：《「背誦〈滕王閣序〉免門票」持續升溫：活化古蹟讓中華文化「潮」起來》，2025 年 10 月 5 日。</span></li>
+        <li data-anim style="--d:400"><b>[5]</b><span>香港特別行政區政府教育局：《公民與社會發展科內地考察學習資源手冊（江西篇）》，香港：教育局課程發展處，2026 年。</span></li>
+        <li data-anim style="--d:450"><b>[6]</b><span>方大特鋼科技股份有限公司：《方大特鋼工業旅遊景區簡介》，企業官方網站，瀏覽日期 2026 年 11 月 21 日。</span></li>
+      </ol>
+
+      <div class="srcnote" data-anim="fade" style="--d:500">
+        <h4>圖片來源</h4>
+        <p>本簡報實景照片均為 2026 年 11 月江西考察期間之實地拍攝（樂善堂梁銶琚書院中五級考察團），並經統一暖金色調與裁切處理，以保持全書色調一致。</p>
+        <p>南昌二中頁面因課堂進行中未便拍攝，暫以公開資料圖片示意；其餘四站均為同學親攝。</p>
+        <h4 style="margin-top:10px">排版說明</h4>
+        <p>五個考察點各配專屬色系與紋樣：宣紙水墨、毛玻璃鋼藍／鈷藍／青藍、赤金黨風；每頁轉場動畫亦隨景點風格改變。</p>
+      </div>
+    </div>
+
+    <div class="statbar" data-anim style="--d:600">
+      <div class="stat"><dt>資料搜集</dt><dd id="wc-research">--</dd></div>
+      <div class="stat"><dt>回應探究</dt><dd id="wc-inquiry">--</dd></div>
+      <div class="stat"><dt>個人反思</dt><dd id="wc-reflect">--</dd></div>
+      <div class="stat total"><dt>全文字數</dt><dd id="wc-total">--</dd></div>
+    </div>
+  </div>
+  <div class="pnum">15</div>
+</section>
+
+<!-- ════════════════ 16 · 封底 ════════════════ -->
+<section class="slide cover" data-theme="ink" data-trans="glowRise" data-accent="#B23127" data-section="完">
+  <div class="bg"><img src="assets/img2/cover.jpg" alt="南昌贛江夜景"></div>
+  <div class="scrim" style="background:linear-gradient(100deg,rgba(252,247,236,.975) 0%,rgba(252,247,236,.9) 30%,rgba(250,242,226,.5) 50%,rgba(248,238,218,.1) 64%,rgba(246,234,212,0) 78%)"></div>
+  <div class="scrim2"></div>
+  <div class="deco">
+    <svg class="drift" style="right:2%;top:10%;width:min(30vw,420px);height:auto;color:var(--gold);opacity:.18" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:15vh;color:var(--gold-d);opacity:.28" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg style="left:0;right:0;bottom:7vh;width:100%;height:9vh;color:var(--cinnabar);opacity:.12" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg style="right:-4%;bottom:-10%;width:min(22vw,300px);height:auto;color:var(--cinnabar);opacity:.14" viewBox="0 0 240 300"><use href="#pagoda"/></svg>
+    <svg class="tw" style="left:52%;top:18%;width:8px;height:8px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+  </div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="inner">
+    <div class="end-wrap">
+      <div class="eyebrow" data-anim>Thanks for Watching</div>
+      <h2 class="end-t" data-anim style="--d:120">贛<em>韻</em>今朝</h2>
+      <p data-anim style="--d:240;max-width:38ch">
+        樂善堂梁銶琚書院 · 2026–2027 年度中五級<br>
+        公民與社會發展科內地考察專題研習
+      </p>
+      <div class="end-list" data-anim style="--d:340">
+        <span>滕王閣</span><span>方大特鋼</span><span>南昌二中中加班</span><span>規劃展示中心</span><span>軍事主題公園</span>
+      </div>
+      <div class="hint" data-anim style="--d:440;margin-top:18px"><span class="arrow" style="animation-direction:reverse">←</span> 按 ← 回到上一頁</div>
+    </div>
+  </div>
+  <div class="seal">贛韻<br>今朝</div>
+</section>
 
 </main>
 
-<!-- HUD -->
-<div class="section-label" id="sectionLabel">封面</div>
+<!-- ══════════ HUD ══════════ -->
+<div class="seclabel" id="sectionLabel">封面</div>
 <div class="dots" id="dots"></div>
 <div class="hud">
-  <button class="nav-btn" id="prevBtn" aria-label="上一頁">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </button>
+  <button class="nav-btn" id="prevBtn" aria-label="上一頁"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <span class="count"><b id="curNum">01</b> / <span id="totNum">16</span></span>
-  <button class="nav-btn" id="nextBtn" aria-label="下一頁">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </button>
+  <button class="nav-btn" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 
-<!-- 編輯學生資料 -->
+<!-- ══════════ 編輯學生資料 ══════════ -->
 <div class="modal" id="stuModal">
   <div class="modal-card">
     <h3>編輯呈交資料</h3>
-    <div>
-      <label for="inName">學生姓名</label>
-      <input id="inName" type="text" maxlength="12">
-    </div>
+    <div><label for="inName">學生姓名</label><input id="inName" type="text" maxlength="12"></div>
     <div class="modal-row">
       <div><label for="inClass">班別</label><input id="inClass" type="text" maxlength="6"></div>
       <div><label for="inNo">學號</label><input id="inNo" type="text" maxlength="4"></div>
@@ -1462,276 +1798,288 @@ blockquote span{color:var(--crimson);white-space:nowrap}
   </div>
 </div>
 
+<style>
+.modal{position:fixed;inset:0;z-index:90;display:none;place-items:center;background:rgba(30,20,12,.42);backdrop-filter:blur(6px)}
+.modal.open{display:grid}
+.modal-card{width:min(380px,88vw);background:var(--paper);border-radius:4px;padding:26px;
+  box-shadow:0 30px 80px rgba(40,24,10,.4);border:1px solid var(--line)}
+.modal-card h3{font-family:var(--serif);font-size:16px;letter-spacing:.12em;margin-bottom:16px;color:var(--ink)}
+.modal-card label{display:block;font-size:10px;letter-spacing:.18em;color:var(--muted);margin-bottom:5px}
+.modal-card input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:2px;
+  background:rgba(255,255,255,.7);font-family:var(--serif);font-size:14px;color:var(--ink);outline:none}
+.modal-card input:focus{border-color:var(--cinnabar)}
+.modal-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+.btn{padding:8px 18px;border-radius:2px;font-size:12px;letter-spacing:.1em;border:1px solid var(--line);color:var(--ink2)}
+.btn.solid{background:var(--cinnabar);color:#FDF3DE;border-color:var(--cinnabar)}
+</style>
+
 <script>
 (function(){
-  'use strict';
+'use strict';
 
-  var deck      = document.getElementById('deck');
-  var slides    = Array.prototype.slice.call(deck.querySelectorAll('.slide'));
-  var bar       = document.getElementById('bar');
-  var curNum    = document.getElementById('curNum');
-  var totNum    = document.getElementById('totNum');
-  var sectionEl = document.getElementById('sectionLabel');
-  var dotsEl    = document.getElementById('dots');
-  var curtain   = document.getElementById('curtain');
-  var plTitle   = document.getElementById('plTitle');
-  var plPoem    = document.getElementById('plPoem');
-  var PLAQUES = [
-    {t:'贛韻今朝', p:'落霞與孤鶩齊飛 · 秋水共長天一色'},
-    {t:'五境巡禮', p:'一景一格調 · 五境五重天'},
-    {t:'豫章故郡', p:'物華天寶 · 人傑地靈'},
-    {t:'貳 · 五境巡禮', p:'千年文脈 · 鋼鐵脊樑'},
-    {t:'滕王閣', p:'落霞與孤鶩齊飛 · 秋水共長天一色'},
-    {t:'方大特鋼', p:'爐火照丹心 · 綠意滿鋼城'},
-    {t:'南昌二中', p:'百年樹人 · 青春跨越山海'},
-    {t:'規劃展示中心', p:'一江兩岸 · 城勢如虹'},
-    {t:'軍事主題公園', p:'鐵甲凝光 · 軍魂永鑄'},
-    {t:'回應探究', p:'以形載道 · 以文傳心'},
-    {t:'形 · 活 · 城', p:'守正 · 活化 · 共生'},
-    {t:'綜合結論', p:'古今並蓄 · 剛柔並濟'},
-    {t:'個人反思', p:'讀萬卷書 · 行萬里路'},
-    {t:'考察影像誌', p:'一幀一景 · 皆是親歷'},
-    {t:'參考註腳', p:'言必有據 · 文必有徵'},
-    {t:'贛韻今朝', p:'江山留勝跡 · 我輩復登臨'}
-  ];
-  var prevBtn   = document.getElementById('prevBtn');
-  var nextBtn   = document.getElementById('nextBtn');
-  var cur = 0;
-  var locked = false;
+var deck = document.getElementById('deck');
+var slides = [].slice.call(deck.querySelectorAll('.slide'));
+var bar = document.getElementById('bar');
+var curNum = document.getElementById('curNum');
+var totNum = document.getElementById('totNum');
+var secEl = document.getElementById('sectionLabel');
+var dotsEl = document.getElementById('dots');
+var prevBtn = document.getElementById('prevBtn');
+var nextBtn = document.getElementById('nextBtn');
 
-  totNum.textContent = String(slides.length).padStart(2,'0');
+var cur = 0, locked = false;
+totNum.textContent = String(slides.length).padStart(2,'0');
 
-  /* ---------- 進度點 ---------- */
-  slides.forEach(function(s,i){
-    var b = document.createElement('button');
-    b.setAttribute('aria-label','第 '+(i+1)+' 頁');
-    b.addEventListener('click', function(){ go(i); });
-    dotsEl.appendChild(b);
-  });
-  var dots = Array.prototype.slice.call(dotsEl.children);
+/* ══════════ 轉場庫 · 每頁一套 ══════════ */
+var FX = {
+  inkSpread: {d:1050, m:430, h:'<div class="f-ink"><span class="a"></span><span class="b"></span></div>'},
+  inkBloom:  {d:1080, m:560, h:'<div class="f-bl"><div class="bleed"></div><div class="brush"></div></div>'},
+  inkBloom2: {d:1080, m:560, h:''},
+  silkScroll:{d:1160, m:700, h:'<div class="f-scroll"><div class="wrap"><div class="paper"></div><div class="roll t"></div><div class="roll b"></div></div><div class="mk">贛</div></div>'},
+  mountainRise:{d:1180, m:600, h:'<div class="f-mtn"><div class="out"><svg class="l1" viewBox="0 0 1200 200" preserveAspectRatio="none" style="height:34vh;color:#3C6B5B;opacity:.30"><use href="#mtn3"/></svg><svg class="l2" viewBox="0 0 1200 260" preserveAspectRatio="none" style="height:52vh;color:#2E5B4D;opacity:.45"><use href="#mtn2"/></svg><svg class="l3" viewBox="0 0 1200 320" preserveAspectRatio="none" style="height:76vh;color:#1F4438;opacity:.72"><use href="#mtn1"/></svg><svg class="l4" viewBox="0 0 1200 320" preserveAspectRatio="none" style="height:112vh;color:#123027"><use href="#mtn1"/></svg><div class="mist"></div></div></div>'},
+  curtain:   {d:1060, m:580, h:'<div class="f-cur"><div class="door l"></div><div class="door r"></div><div class="ring"></div><div class="open"></div></div>'},
+  glassWipe: {d:1100, m:520, h:'<div class="f-gl"><div class="pane"></div><div class="pane"></div><div class="pane"></div></div>'},
+  shutter:   {d:1000, m:500, h:'<div class="f-sh"><div class="blade"></div><div class="blade"></div><div class="blade"></div><div class="blade"></div><div class="blade"></div></div>'},
+  scanBlueprint:{d:1220, m:820, h:'<div class="f-bp"><div class="grid"></div><div class="glow"></div><div class="beam"></div><div class="out"></div></div>'},
+  starBurst: {d:1020, m:440, h:'<div class="f-st"><div class="field"></div><div class="rays"></div><div class="star"></div></div>'},
+  ribbon:    {d:980, m:480, h:'<div class="f-rb"><svg viewBox="0 0 1400 900" preserveAspectRatio="none"><g fill="none" stroke-linecap="round"><path class="p1" d="M-120 640C160 560 380 300 700 250s520 40 820-90" stroke="#B23127" stroke-width="210" opacity=".95"/><path class="p2" d="M-120 760C200 700 420 420 760 360s540 30 800-120" stroke="#8A2118" stroke-width="120" opacity=".9"/><path class="p3" d="M-120 540C120 470 340 220 660 180s500 50 800-60" stroke="#D45C4E" stroke-width="54" opacity=".8"/></g></svg></div>'},
+  columnWipe:{d:980, m:520, h:'<div class="f-col"><div class="c"></div><div class="c"></div><div class="c"></div></div>'},
+  iris:      {d:960, m:90,  h:'<div class="f-iris"><div class="mask"></div><div class="ring"></div></div>'},
+  flipStack: {d:980, m:70,  h:'<div class="f-flip"><div class="shade"></div><div class="leaf"></div></div>'},
+  mosaic:    {d:980, m:440, h:'<div class="f-mos"></div>'},
+  gridFade:  {d:1040, m:300, h:'<div class="f-gr"><div class="veil"></div><div class="ln" style="top:22%"></div><div class="ln" style="top:40%;animation-delay:.05s"></div><div class="ln" style="top:58%;animation-delay:.1s"></div><div class="ln" style="top:76%;animation-delay:.15s"></div></div>'},
+  glowRise:  {d:1120, m:480, h:'<div class="f-gw"><div class="bloom"></div></div>'}
+};
 
-  function hexToRgba(hex, a){
-    var h = hex.replace('#','');
-    if(h.length === 3) h = h.split('').map(function(c){return c+c;}).join('');
-    var n = parseInt(h,16);
-    return 'rgba('+((n>>16)&255)+','+((n>>8)&255)+','+(n&255)+','+a+')';
+/* 拼貼格 / 光點：動態生成 */
+function buildMosaic(box){
+  var c = 9, r = 5, html = '';
+  for(var i=0;i<c*r;i++){
+    var x = (i%c)*(100/c), y = Math.floor(i/c)*(100/r);
+    var dl = ((i%c)+(Math.floor(i/c)))*22;
+    html += '<div class="t" style="left:'+x+'%;top:'+y+'%;width:'+(100/c)+.2+'%;height:'+(100/r)+.2+'%;animation-delay:'+dl+'ms,'+(520+dl)+'ms"></div>';
   }
-
-  function paint(i){
-    var s = slides[i];
-    var accent = s.getAttribute('data-accent') || '#C9A227';
-    document.documentElement.style.setProperty('--accent', accent);
-    document.documentElement.style.setProperty('--accent-soft', hexToRgba(accent,.16));
-    document.documentElement.style.setProperty('--hair', hexToRgba(accent,.28));
-    bar.style.width = ((i+1)/slides.length*100).toFixed(2)+'%';
-    curNum.textContent = String(i+1).padStart(2,'0');
-    sectionEl.textContent = s.getAttribute('data-section') || '';
-    dots.forEach(function(d,k){ d.classList.toggle('on', k===i); });
-    prevBtn.disabled = i===0;
-    nextBtn.disabled = i===slides.length-1;
+  box.innerHTML = html;
+}
+function buildSparks(box){
+  var html='';
+  for(var i=0;i<14;i++){
+    html += '<div class="sp" style="left:'+(10+Math.random()*80)+'%;bottom:'+(4+Math.random()*30)+'%;animation-delay:'+(Math.random()*420)+'ms;opacity:'+(.4+Math.random()*.6)+'"></div>';
   }
+  box.insertAdjacentHTML('beforeend', html);
+}
 
-  function go(n){
-    n = Math.max(0, Math.min(slides.length-1, n));
-    if(n === cur || locked) return;
-    locked = true;
+var fxLayer = document.createElement('div');
+fxLayer.className = 'fx';
+document.body.appendChild(fxLayer);
 
-    var dir = n > cur ? 1 : -1;
-    var tgt = n;
+/* ══════════ 進度點 ══════════ */
+slides.forEach(function(s,i){
+  var b = document.createElement('button');
+  b.setAttribute('aria-label','第 '+(i+1)+' 頁');
+  b.addEventListener('click', function(){ go(i); });
+  dotsEl.appendChild(b);
+});
+var dots = [].slice.call(dotsEl.children);
 
-    var pl = PLAQUES[tgt] || PLAQUES[0];
-    plTitle.textContent = pl.t;
-    plPoem.textContent = pl.p;
+function paint(i){
+  var s = slides[i];
+  var accent = s.getAttribute('data-accent') || '#B23127';
+  document.documentElement.style.setProperty('--accent', accent);
+  bar.style.width = ((i+1)/slides.length*100).toFixed(2)+'%';
+  curNum.textContent = String(i+1).padStart(2,'0');
+  secEl.textContent = s.getAttribute('data-section') || '';
+  dots.forEach(function(d,k){ d.classList.toggle('on', k===i); });
+  prevBtn.disabled = i===0;
+  nextBtn.disabled = i===slides.length-1;
+  document.body.classList.toggle('dark', s.getAttribute('data-theme')==='glass');
+}
 
-    /* 1) 雙扉合攏 */
-    curtain.classList.add('on');
-    void curtain.offsetWidth;
-    curtain.classList.add('close');
+function go(n){
+  n = Math.max(0, Math.min(slides.length-1, n));
+  if(n === cur || locked) return;
+  locked = true;
 
-    /* 2) 完全遮蔽的瞬間換頁 */
-    window.setTimeout(function(){
-      var old = slides[cur];
-      old.classList.remove('is-active');
-      old.classList.add(dir > 0 ? 'is-prev' : 'is-next');
-      window.setTimeout(function(){ old.classList.remove('is-prev','is-next'); }, 950);
+  var tgt = slides[n];
+  var cfg = FX[tgt.getAttribute('data-trans')] || FX.inkSpread;
 
-      cur = tgt;
-      var s = slides[cur];
-      s.classList.remove('is-prev','is-next');
-      void s.offsetWidth;
-      s.classList.add('is-active');
-      paint(cur);
-      if(history.replaceState){ history.replaceState(null,'','#'+(cur+1)); }
-    }, 540);
+  /* 建構轉場層 */
+  fxLayer.innerHTML = cfg.h;
+  if(cfg === FX.mosaic){ buildMosaic(fxLayer.querySelector('.f-mos')); }
+  if(cfg === FX.glowRise){ buildSparks(fxLayer.querySelector('.f-gw')); }
 
-    /* 3) 牌匾淡出、帷幕拉開 */
-    window.setTimeout(function(){ curtain.classList.remove('close'); }, 800);
-    window.setTimeout(function(){ curtain.classList.remove('on'); locked = false; }, 1370);
-  }
-  function next(){ go(cur+1); }
-  function prev(){ go(cur-1); }
+  /* 中點換頁 */
+  window.setTimeout(function(){
+    slides[cur].classList.remove('on');
+    cur = n;
+    var s = slides[cur];
+    void s.offsetWidth;
+    s.classList.add('on');
+    paint(cur);
+    if(history.replaceState){ history.replaceState(null,'','#'+(cur+1)); }
+  }, cfg.m);
 
-  /* ---------- 鍵盤 ---------- */
-  document.addEventListener('keydown', function(e){
-    if(document.getElementById('stuModal').classList.contains('open')) return;
-    switch(e.key){
-      case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ':
-        e.preventDefault(); next(); break;
-      case 'ArrowLeft': case 'ArrowUp': case 'PageUp':
-        e.preventDefault(); prev(); break;
-      case 'Home': e.preventDefault(); go(0); break;
-      case 'End':  e.preventDefault(); go(slides.length-1); break;
-      case 'f': case 'F':
-        if(!document.fullscreenElement){ document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(); }
-        else { document.exitFullscreen && document.exitFullscreen(); }
-        break;
-    }
-  });
+  /* 清理 */
+  window.setTimeout(function(){ fxLayer.innerHTML=''; locked=false; }, cfg.d);
+}
 
-  /* ---------- 滾輪（含內層可滾動判斷） ---------- */
-  var wheelLock = false;
-  window.addEventListener('wheel', function(e){
-    if(wheelLock) return;
-    var sc = e.target.closest ? e.target.closest('.lm-body,.args,.gallery,.reflect') : null;
-    if(sc && sc.scrollHeight > sc.clientHeight + 4){
-      var atTop = sc.scrollTop <= 0, atBot = sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 2;
-      if(!(e.deltaY > 0 && atBot) && !(e.deltaY < 0 && atTop)) return;
-    }
-    if(Math.abs(e.deltaY) < 12) return;
-    wheelLock = true;
-    e.deltaY > 0 ? next() : prev();
-    window.setTimeout(function(){ wheelLock = false; }, 780);
-  }, {passive:true});
+function next(){ go(cur+1); }
+function prev(){ go(cur-1); }
 
-  /* ---------- 觸控 ---------- */
-  var tx = 0, ty = 0;
-  window.addEventListener('touchstart', function(e){
-    tx = e.touches[0].clientX; ty = e.touches[0].clientY;
-  }, {passive:true});
-  window.addEventListener('touchend', function(e){
-    var dx = e.changedTouches[0].clientX - tx;
-    var dy = e.changedTouches[0].clientY - ty;
-    if(Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)*1.4){ dx < 0 ? next() : prev(); }
-    else if(window.innerWidth > 980 && Math.abs(dy) > 70 && Math.abs(dy) > Math.abs(dx)*1.4){ dy < 0 ? next() : prev(); }
-  }, {passive:true});
-
-  prevBtn.addEventListener('click', prev);
-  nextBtn.addEventListener('click', next);
-
-  /* ---------- 滑鼠視差（桌面） ---------- */
-  if(window.matchMedia('(pointer:fine)').matches){
-    var raf = null, mx = 0, my = 0;
-    window.addEventListener('mousemove', function(e){
-      mx = (e.clientX / window.innerWidth - .5);
-      my = (e.clientY / window.innerHeight - .5);
-      if(raf) return;
-      raf = requestAnimationFrame(function(){
-        var s = slides[cur];
-        var img = s.querySelector('.lm-photo img, .cover-bg img, .figure img');
-        if(img) img.style.transform = 'scale(1.045) translate3d('+(mx*-9).toFixed(2)+'px,'+(my*-9).toFixed(2)+'px,0)';
-        raf = null;
-      });
-    }, {passive:true});
-  }
-
-  /* ---------- 介面自動隱藏 ---------- */
-  var hideTimer = null;
-  function wake(){
-    document.body.classList.remove('ui-hidden');
-    clearTimeout(hideTimer);
-    hideTimer = setTimeout(function(){ document.body.classList.add('ui-hidden'); }, 3200);
-  }
-  ['mousemove','keydown','touchstart','click'].forEach(function(ev){
-    window.addEventListener(ev, wake, {passive:true});
-  });
-  wake();
-
-  /* ---------- 學生資料 ---------- */
-  var nameEl = document.getElementById('stu-name');
-  var classEl = document.getElementById('stu-class');
+/* ══════════ 鍵盤 ══════════ */
+document.addEventListener('keydown', function(e){
   var modal = document.getElementById('stuModal');
-  var inName = document.getElementById('inName');
-  var inClass = document.getElementById('inClass');
-  var inNo = document.getElementById('inNo');
+  if(modal && modal.classList.contains('open')) return;
+  switch(e.key){
+    case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ':
+      e.preventDefault(); next(); break;
+    case 'ArrowLeft': case 'ArrowUp': case 'PageUp':
+      e.preventDefault(); prev(); break;
+    case 'Home': e.preventDefault(); go(0); break;
+    case 'End': e.preventDefault(); go(slides.length-1); break;
+    case 'f': case 'F':
+      if(!document.fullscreenElement){ document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(); }
+      else { document.exitFullscreen && document.exitFullscreen(); }
+      break;
+  }
+});
 
-  function loadStu(){
-    try{
-      var d = JSON.parse(localStorage.getItem('ganyun_student') || 'null');
-      if(d){
-        nameEl.textContent = d.name || '陳大明';
-        classEl.textContent = (d.cls || '5A') + ' (' + (d.no || '01') + ')';
+/* ══════════ 滾輪 ══════════ */
+var wheelLock = false;
+window.addEventListener('wheel', function(e){
+  if(wheelLock) return;
+  var sc = e.target.closest ? e.target.closest('.site .body,.args,.gal,.refs,.cites') : null;
+  if(sc && sc.scrollHeight > sc.clientHeight + 4){
+    var atTop = sc.scrollTop <= 0, atBot = sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 2;
+    if(!(e.deltaY > 0 && atBot) && !(e.deltaY < 0 && atTop)) return;
+  }
+  if(Math.abs(e.deltaY) < 12) return;
+  wheelLock = true;
+  e.deltaY > 0 ? next() : prev();
+  window.setTimeout(function(){ wheelLock = false; }, 900);
+}, {passive:true});
+
+/* ══════════ 觸控 ══════════ */
+var tx=0, ty=0;
+window.addEventListener('touchstart', function(e){ tx=e.touches[0].clientX; ty=e.touches[0].clientY; }, {passive:true});
+window.addEventListener('touchend', function(e){
+  var dx = e.changedTouches[0].clientX - tx;
+  var dy = e.changedTouches[0].clientY - ty;
+  if(Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)*1.4){ dx < 0 ? next() : prev(); }
+  else if(window.innerWidth > 980 && Math.abs(dy) > 70 && Math.abs(dy) > Math.abs(dx)*1.4){ dy < 0 ? next() : prev(); }
+}, {passive:true});
+
+prevBtn.addEventListener('click', prev);
+nextBtn.addEventListener('click', next);
+
+/* ══════════ 視差 ══════════ */
+if(window.matchMedia('(pointer:fine)').matches){
+  var raf = null, mx = 0, my = 0;
+  window.addEventListener('mousemove', function(e){
+    mx = (e.clientX / window.innerWidth - .5);
+    my = (e.clientY / window.innerHeight - .5);
+    if(raf) return;
+    raf = requestAnimationFrame(function(){
+      var s = slides[cur];
+      var img = s.querySelector('.site .photo img, .bg img, .fig img');
+      if(img) img.style.transform = 'scale(1.05) translate3d('+(mx*-10).toFixed(2)+'px,'+(my*-10).toFixed(2)+'px,0)';
+      var blobs = s.querySelectorAll('.blob');
+      for(var i=0;i<blobs.length;i++){
+        blobs[i].style.transform = 'translate3d('+(mx*26).toFixed(1)+'px,'+(my*22).toFixed(1)+'px,0)';
       }
-    }catch(e){}
-  }
-  function openModal(){
-    var t = classEl.textContent.replace(/[()]/g,'').split(/\s+/);
-    inName.value = nameEl.textContent.trim();
-    inClass.value = t[0] || '5A';
-    inNo.value = t[1] || '01';
-    modal.classList.add('open');
-    inName.focus();
-  }
-  nameEl.addEventListener('click', openModal);
-  classEl.addEventListener('click', openModal);
-  document.getElementById('stuCancel').addEventListener('click', function(){ modal.classList.remove('open'); });
-  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
-  document.getElementById('stuSave').addEventListener('click', function(){
-    var d = {name: inName.value.trim() || '陳大明', cls: inClass.value.trim() || '5A', no: inNo.value.trim() || '01'};
-    nameEl.textContent = d.name;
-    classEl.textContent = d.cls + ' (' + d.no + ')';
-    try{ localStorage.setItem('ganyun_student', JSON.stringify(d)); }catch(e){}
-    modal.classList.remove('open');
-  });
+      raf = null;
+    });
+  }, {passive:true});
+}
 
-  /* ---------- 相片上傳 ---------- */
-  window.handlePhotoUpload = function(ev, id){
-    var f = ev.target.files && ev.target.files[0];
-    if(!f) return;
-    var r = new FileReader();
-    r.onload = function(e){ document.getElementById(id).src = e.target.result; };
-    r.readAsDataURL(f);
-  };
+/* ══════════ 介面自動隱藏 ══════════ */
+var hideTimer = null;
+function wake(){
+  document.body.classList.remove('ui-hidden');
+  clearTimeout(hideTimer);
+  hideTimer = setTimeout(function(){ document.body.classList.add('ui-hidden'); }, 3600);
+}
+['mousemove','keydown','touchstart','click'].forEach(function(ev){
+  window.addEventListener(ev, wake, {passive:true});
+});
+wake();
 
-  /* ---------- 裝飾向量 ---------- */
-  var DECO_MEANDER = '<svg class="deco tr" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">'
-    + '<path d="M100 0H40v10h50v50h10V0z"/><path d="M100 16H56v8h36v36h8V16z"/><path d="M100 30H70v6h24v24h6V30z"/></svg>';
-  var DECO_WAVE = '<svg class="deco wave" viewBox="0 0 1200 90" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">'
-    + '<path d="M0 46q30-16 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0"/>'
-    + '<path d="M0 66q30-16 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0" opacity=".55"/></svg>';
-  slides.forEach(function(sl){
-    if(sl.querySelector('.lm-photo') || sl.querySelector('.cover-bg')) return;
-    sl.insertAdjacentHTML('beforeend', DECO_MEANDER + DECO_WAVE);
-  });
+/* ══════════ 學生資料 ══════════ */
+var nameEl = document.getElementById('stu-name');
+var classEl = document.getElementById('stu-class');
+var modal = document.getElementById('stuModal');
+var inName = document.getElementById('inName');
+var inClass = document.getElementById('inClass');
+var inNo = document.getElementById('inNo');
 
-  /* ---------- 初始化 ---------- */
-  loadStu();
-  var start = parseInt((location.hash || '#1').replace('#',''),10);
-  if(isNaN(start) || start < 1 || start > slides.length) start = 1;
-  cur = start - 1;
-  slides.forEach(function(s,i){ s.classList.toggle('is-active', i === cur); });
-  paint(cur);
+function loadStu(){
+  try{
+    var d = JSON.parse(localStorage.getItem('ganyun_student') || 'null');
+    if(d){
+      nameEl.textContent = d.name || '王劍鋒';
+      classEl.textContent = (d.cls || '5B') + ' (' + (d.no || '23') + ')';
+    }
+  }catch(e){}
+}
+function openModal(){
+  var t = classEl.textContent.replace(/[()]/g,'').split(/\s+/);
+  inName.value = nameEl.textContent.trim();
+  inClass.value = t[0] || '5B';
+  inNo.value = t[1] || '23';
+  modal.classList.add('open');
+  inName.focus();
+}
+nameEl.addEventListener('click', openModal);
+classEl.addEventListener('click', openModal);
+document.getElementById('stuCancel').addEventListener('click', function(){ modal.classList.remove('open'); });
+modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+document.getElementById('stuSave').addEventListener('click', function(){
+  var d = {name: inName.value.trim() || '王劍鋒', cls: inClass.value.trim() || '5B', no: inNo.value.trim() || '23'};
+  nameEl.textContent = d.name;
+  classEl.textContent = d.cls + ' (' + d.no + ')';
+  try{ localStorage.setItem('ganyun_student', JSON.stringify(d)); }catch(e){}
+  modal.classList.remove('open');
+});
+loadStu();
 
-  /* 預載下一張 */
-  slides.forEach(function(s){
-    var im = s.querySelector('img');
-    if(im && im.getAttribute('src')){ var p = new Image(); p.src = im.getAttribute('src'); }
-  });
+/* ══════════ 相片上傳 ══════════ */
+window.handlePhotoUpload = function(ev, id){
+  var f = ev.target.files && ev.target.files[0];
+  if(!f) return;
+  var r = new FileReader();
+  r.onload = function(e){ document.getElementById(id).src = e.target.result; };
+  r.readAsDataURL(f);
+};
 
-  /* ---------- 字數統計 ---------- */
-  function countChars(el){
-    if(!el) return 0;
-    var t = el.textContent.replace(/\s+/g,'').replace(/[，。、；：？！「」『』（）《》〈〉·—…％%0-9a-zA-Z\[\]\.\/:;,"'()]/g,'');
-    return t.length;
-  }
-  (function(){
-    var a = countChars(document.getElementById('text-research'));
-    var b = countChars(document.getElementById('text-inquiry')) + countChars(document.getElementById('text-inquiry-2'));
-    var c = countChars(document.getElementById('text-reflect'));
-    var set = function(id,v){ var el=document.getElementById(id); if(el) el.textContent = v.toLocaleString(); };
-    set('wc-research', a); set('wc-inquiry', b); set('wc-reflect', c); set('wc-total', a+b+c);
-  })();
+/* ══════════ 字數統計 ══════════ */
+function countChars(el){
+  if(!el) return 0;
+  var t = (el.textContent || '').replace(/\s/g,'');
+  return (t.match(/[\u4e00-\u9fff\u3400-\u4dbf]/g) || []).length;
+}
+function sumRange(a,b){
+  var n = 0;
+  for(var i=a;i<=b;i++){ n += countChars(slides[i]); }
+  return n;
+}
+var wcR = countChars(slides[2]);
+var wcI = sumRange(9,11);
+var wcF = countChars(slides[12]);
+var wcT = sumRange(0, slides.length-1);
+var fmt = function(v){ return v.toLocaleString('en-US'); };
+document.getElementById('wc-research').textContent = fmt(wcR);
+document.getElementById('wc-inquiry').textContent = fmt(wcI);
+document.getElementById('wc-reflect').textContent = fmt(wcF);
+document.getElementById('wc-total').textContent = fmt(wcT);
 
-  window.deckGo = go;
+/* ══════════ 初始化 ══════════ */
+var start = 0;
+var hash = parseInt((location.hash||'').replace('#',''),10);
+if(hash >= 1 && hash <= slides.length) start = hash - 1;
+slides.forEach(function(s,i){ s.classList.toggle('on', i===start); });
+cur = start;
+paint(cur);
 })();
 </script>
 </body>
