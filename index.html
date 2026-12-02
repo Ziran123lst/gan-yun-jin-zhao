@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>贛韻今朝｜江西南昌國防歷史與城市發展考察專題研習</title>
+<title>江西南昌｜國防歷史與城市發展考察專題研習</title>
 <meta name="description" content="樂善堂梁銶琚書院 2026–2027 中五級公民與社會發展科內地考察專題研習簡報：滕王閣、方大特鋼、南昌二中中加班、南昌市規劃展示中心、南昌軍事主題公園。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23B23127'/><text x='50' y='72' font-size='62' text-anchor='middle' fill='%23F6E7BE' font-family='serif'>贛</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=LXGW+WenKai+TC:wght@400;700&family=Zhi+Mang+Xing&display=swap" rel="stylesheet">
 <style>
 /* ══════════════════════════════════════════════════════════════
    贛韻今朝 · 一景一格 · 五境五風
@@ -32,6 +32,7 @@
   --serif:'Noto Serif TC',"Songti TC","Source Han Serif TC",serif;
   --sans:'Noto Sans TC',"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   --kai:'LXGW WenKai TC',"Kaiti TC",var(--serif);
+  --xing:'Zhi Mang Xing',"Kaiti TC",var(--serif);
 
   --pad:clamp(30px,4.2vw,84px);
   --ease:cubic-bezier(.16,1,.3,1);
@@ -185,10 +186,10 @@ strong{color:var(--cinnabar);font-weight:600}
 .brand span{display:block;font-family:var(--sans);font-size:clamp(9px,.66vw,11px);letter-spacing:.14em;
   color:var(--muted);font-weight:400;margin-top:2px}
 .cover-title{
-  font-family:var(--serif);font-weight:900;line-height:1;letter-spacing:.06em;
-  font-size:clamp(64px,11.2vw,168px);color:var(--ink);
-  display:flex;gap:.03em;margin:auto 0;
-  text-shadow:0 2px 0 rgba(255,255,255,.5);
+  font-family:var(--xing);font-weight:400;line-height:1;letter-spacing:.02em;
+  font-size:clamp(74px,12.4vw,188px);color:var(--ink);
+  display:flex;gap:.02em;margin:auto 0;
+  text-shadow:0 3px 1px rgba(255,255,255,.45);
 }
 .cover-title .ch{display:inline-block;opacity:0;transform:translateY(46px) rotate(3deg);
   animation:chIn 1.15s var(--ease) forwards}
@@ -196,7 +197,8 @@ strong{color:var(--cinnabar);font-weight:600}
 .cover-title .ch:nth-child(2){animation-delay:.30s}
 .cover-title .ch:nth-child(3){animation-delay:.44s}
 .cover-title .ch:nth-child(4){animation-delay:.58s}
-.cover-title .ch:nth-child(2){color:var(--cinnabar)}
+.cover-title .ch:nth-child(3),.cover-title .ch:nth-child(4){color:var(--cinnabar);
+  text-shadow:0 3px 20px rgba(178,49,39,.22),0 2px 0 rgba(255,255,255,.4)}
 @keyframes chIn{to{opacity:1;transform:none}}
 .cover-sub{display:flex;align-items:center;gap:16px;margin-top:clamp(10px,2vh,22px)}
 .cover-sub i{width:clamp(48px,5vw,84px);height:1px;background:var(--cinnabar);opacity:.6}
@@ -328,6 +330,21 @@ strong{color:var(--cinnabar);font-weight:600}
 .goal p{font-size:clamp(10px,.7vw,12.2px);line-height:1.78;color:var(--muted);text-align:left}
 
 
+/* ── 水墨筆刷融合：照片邊緣以不规则筆觸融入背景 ── */
+/* 遮罩只作用於底圖，摳圖建築浮層不受影響，確保建築完整 */
+/* 照片在左 → 右邊緣暈染融入(遮罩左實右透)；摳圖浮層同步套用，避免硬邊 */
+.photo.fuse.r-fuse .fuse-img,.photo.fuse.r-fuse .cut{
+  -webkit-mask-image:url("assets/mask/photo-left.png");mask-image:url("assets/mask/photo-left.png");
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+}
+/* 照片在右 → 左邊緣暈染融入(遮罩左透右實) */
+.photo.fuse.l-fuse .fuse-img,.photo.fuse.l-fuse .cut{
+  -webkit-mask-image:url("assets/mask/photo-right.png");mask-image:url("assets/mask/photo-right.png");
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+}
+
 /* 照片主题色调 + 建筑抠图浮层 */
 .photo .tone{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:soft-light;opacity:.65}
 .photo .cut{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;
@@ -347,8 +364,9 @@ strong{color:var(--cinnabar);font-weight:600}
 .s-ink{background:
   radial-gradient(60% 50% at 82% 10%,rgba(190,138,63,.13),transparent 62%),
   linear-gradient(165deg,#FCF7EC 0%,#FAF1E1 48%,#F4E7D0 100%)}
-.s-ink .site .photo{mask-image:linear-gradient(90deg,#000 0%,#000 82%,transparent 99%);
-  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 82%,transparent 99%)}
+/* 裝飾層置於照片之下，杜絕矢量覆蓋實景 */
+.s-ink .deco,.s-party .deco{z-index:2}
+.s-ink .site,.s-party .site{z-index:3}
 .s-ink .site .photo img{filter:saturate(.84) contrast(1.06) sepia(.10)}
 .s-ink .site .photo::after{content:"";position:absolute;inset:0;
   background:linear-gradient(200deg,rgba(190,138,63,.18),transparent 40%,rgba(60,40,20,.24))}
@@ -462,6 +480,15 @@ strong{color:var(--cinnabar);font-weight:600}
   background:linear-gradient(190deg,rgba(178,49,39,.16),transparent 46%,rgba(60,20,12,.34))}
 .s-party .site-t em{color:var(--cinnabar)}
 .s-party .mets{border-color:rgba(178,49,39,.24)}
+/* 軍事頁：書法底字「軍魂」+ 朱砂印章印記，強化英雄城氣質 */
+.mil-body{isolation:isolate}
+.mil-body::before{content:"軍魂";position:absolute;right:6%;top:2%;z-index:-1;
+  font-family:var(--xing);font-size:clamp(120px,17vw,270px);line-height:1;color:transparent;
+  -webkit-text-stroke:1.5px rgba(178,49,39,.14);writing-mode:vertical-rl;letter-spacing:.05em;
+  pointer-events:none;user-select:none}
+.mil-body::after{content:"英雄城 · 八一";position:absolute;right:2%;bottom:4%;z-index:-1;
+  font-family:var(--kai);font-size:clamp(11px,.82vw,14px);letter-spacing:.34em;
+  color:rgba(178,49,39,.32);writing-mode:vertical-rl;pointer-events:none}
 /* 金色畫框 */
 .frame{position:absolute;inset:clamp(14px,2vw,26px);z-index:4;pointer-events:none;
   border:1px solid rgba(230,196,137,.55)}
@@ -568,8 +595,8 @@ blockquote span::after{content:"";position:absolute;left:0;right:0;bottom:2px;he
 
 /* ───────── 17 · 封底 ───────── */
 .end-wrap{display:flex;flex-direction:column;justify-content:center;height:100%;gap:6px}
-.end-t{font-family:var(--serif);font-weight:900;font-size:clamp(38px,5.6vw,92px);line-height:1.06;
-  letter-spacing:.08em;color:var(--ink)}
+.end-t{font-family:var(--xing);font-weight:400;font-size:clamp(48px,7vw,116px);line-height:1.02;
+  letter-spacing:.03em;color:var(--ink)}
 .end-t em{color:var(--cinnabar)}
 .end-list{display:flex;gap:clamp(10px,1.6vw,26px);flex-wrap:wrap;margin-top:clamp(14px,2.4vh,28px);
   padding-top:clamp(12px,2vh,22px);border-top:1px solid var(--line)}
@@ -974,13 +1001,13 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 </symbol>
 
 <symbol id="mtn1" viewBox="0 0 1200 320" preserveAspectRatio="none">
-  <path d="M0 320V210l86-66 66 44 92-88 104 82 78-56 96 70 88-104 116 92 96-62 108 84 86-54 148 96v72z" fill="currentColor"/>
+  <path d="M0 320V244c58-6 104-30 150-74 34-33 66-58 98-74 16 30 34 56 58 74 30-46 62-92 98-126 18 40 42 78 74 108 40-58 84-104 132-140 14 44 34 82 62 112 46-38 96-70 150-92 12 42 30 76 56 100 52-22 108-32 168-30v218z" fill="currentColor"/>
 </symbol>
 <symbol id="mtn2" viewBox="0 0 1200 260" preserveAspectRatio="none">
-  <path d="M0 260V150l78-54 62 40 96-72 88 66 84-48 92 62 96-86 104 74 86-50 96 68 74-44 128 74v78z" fill="currentColor"/>
+  <path d="M0 260V196c50-8 92-32 132-70 30-28 58-48 86-60 16 28 34 52 56 70 28-42 58-82 92-114 16 38 38 72 66 100 36-52 76-94 120-124 12 40 30 74 56 100 42-34 88-62 138-82 10 38 26 68 50 90 46-18 96-26 150-24v178z" fill="currentColor"/>
 </symbol>
 <symbol id="mtn3" viewBox="0 0 1200 200" preserveAspectRatio="none">
-  <path d="M0 200V96l70-44 58 34 88-58 80 54 78-38 84 50 88-66 92 58 78-38 84 52 66-34 116 58v56z" fill="currentColor"/>
+  <path d="M0 200V150c44-8 80-28 116-62 26-24 50-42 74-52 14 26 30 48 50 64 24-36 50-70 80-96 14 32 34 62 58 86 32-44 68-80 108-106 10 34 26 62 48 84 36-28 76-52 120-68 10 32 24 58 44 76 40-16 84-22 132-20v146z" fill="currentColor"/>
 </symbol>
 
 <symbol id="eave" viewBox="0 0 260 120">
@@ -1194,7 +1221,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
     </div>
 
     <div>
-      <h1 class="cover-title" aria-label="贛韻今朝"><span class="ch">贛</span><span class="ch">韻</span><span class="ch">今</span><span class="ch">朝</span></h1>
+      <h1 class="cover-title" aria-label="江西南昌"><span class="ch">江</span><span class="ch">西</span><span class="ch">南</span><span class="ch">昌</span></h1>
       <div class="cover-sub" data-anim style="--d:820"><i></i><span>國防歷史 · 城市發展 · 文化保育</span></div>
       <p class="cover-poem" data-anim style="--d:940">「落霞與孤鶩齊飛，秋水共長天一色。」—— 王勃《滕王閣序》</p>
     </div>
@@ -1208,7 +1235,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       <div class="hint" data-anim style="--d:1180"><span class="arrow">→</span> 按方向鍵或滾動滑鼠開始</div>
     </div>
   </div>
-  <div class="seal">贛韻<br>今朝</div>
+  <div class="seal">江西<br>南昌</div>
 </section>
 
 <!-- ════════════════ 02 · 目錄 ════════════════ -->
@@ -1346,21 +1373,23 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 <!-- ════════════════ 05 · 滕王閣 · 宣紙水墨 ════════════════ -->
 <section class="slide s-ink" data-theme="ink" data-trans="curtain" data-accent="#B23127" data-section="貳 · 五境巡禮">
   <div class="bg"></div>
-  <div class="deco">    <svg class="dy" style="left:2%;top:3%;width:min(15vw,190px);height:auto;color:var(--gold);opacity:.30" viewBox="0 0 200 200"><use href="#lotus"/></svg>
-    <svg class="drift" style="left:-4%;top:50%;width:min(34vw,460px);height:auto;color:var(--gold-d);opacity:.20" viewBox="0 0 600 150"><use href="#vine"/></svg>
-    <svg class="dy-s" style="right:2%;bottom:14%;width:min(16vw,200px);height:auto;color:var(--cinnabar);opacity:.28" viewBox="0 0 220 160"><use href="#crane"/></svg>
-    <svg style="left:2%;bottom:6%;width:min(12vw,150px);height:auto;color:var(--gold-d);opacity:.26" viewBox="0 0 180 180"><use href="#corner"/></svg>
-    <svg style="left:0;right:0;bottom:0;width:100%;height:6vh;color:var(--gold-d);opacity:.26" viewBox="0 0 600 160" preserveAspectRatio="none"><use href="#seawave"/></svg>
+  <div class="deco">
+    <!-- 裝飾集中於文字區一側，不覆蓋照片 -->
+    <svg class="dy" style="right:3%;top:3%;width:min(15vw,190px);height:auto;color:var(--gold);opacity:.30" viewBox="0 0 200 200"><use href="#lotus"/></svg>
+    <svg class="drift" style="right:-2%;top:52%;width:min(32vw,440px);height:auto;color:var(--gold-d);opacity:.18" viewBox="0 0 600 150"><use href="#vine"/></svg>
+    <svg class="dy-s" style="right:2%;bottom:12%;width:min(16vw,200px);height:auto;color:var(--cinnabar);opacity:.26" viewBox="0 0 220 160"><use href="#crane"/></svg>
+    <svg style="right:2%;bottom:5%;width:min(12vw,150px);height:auto;color:var(--gold-d);opacity:.24" viewBox="0 0 180 180"><use href="#corner"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:5vh;color:var(--gold-d);opacity:.20" viewBox="0 0 600 160" preserveAspectRatio="none"><use href="#seawave"/></svg>
 
-    <svg class="dy" style="right:6%;top:2%;width:min(13vw,180px);height:auto;color:var(--gold-d);opacity:.30" viewBox="0 0 240 300"><use href="#pagoda"/></svg>
-    <svg class="drift" style="right:24%;top:30%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.36" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
-    <svg style="left:44%;bottom:0;width:56%;height:8vh;color:var(--gold-d);opacity:.26" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+    <svg class="dy" style="right:6%;top:2%;width:min(13vw,180px);height:auto;color:var(--gold-d);opacity:.28" viewBox="0 0 240 300"><use href="#pagoda"/></svg>
+    <svg class="drift" style="right:26%;top:30%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.32" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:44%;bottom:0;width:56%;height:7vh;color:var(--gold-d);opacity:.22" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
     <svg class="tw" style="right:12%;bottom:22%;width:8px;height:8px;color:var(--cinnabar)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
   </div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site">
-    <div class="photo has-cut">
-      <img src="assets/img2/tengwang.jpg" alt="滕王閣主閣實景">
+    <div class="photo has-cut fuse r-fuse">
+      <img class="fuse-img" src="assets/img2/tengwang.jpg" alt="滕王閣主閣實景">
       <img class="cut" src="assets/cutout/tengwang.png" alt="">
       <div class="tone"></div>
       <div class="cap">滕王閣主閣 · 實景拍攝</div>
@@ -1423,8 +1452,8 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <div class="scanline"></div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site">
-    <div class="photo">
-      <img src="assets/img2/fangda.jpg" alt="方大特鋼軋鋼車間">
+    <div class="photo fuse r-fuse">
+      <img class="fuse-img" src="assets/img2/fangda.jpg" alt="方大特鋼軋鋼車間">
       <div class="tone"></div>
       <div class="cap">方大特鋼廠區 · 實景拍攝</div>
       <div class="seal">綠色<br>智造</div>
@@ -1488,8 +1517,8 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <div class="scanline" style="animation-delay:2s"></div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site rev">
-    <div class="photo has-cut">
-      <img src="assets/img2/erzhong.jpg" alt="南昌二中校園">
+    <div class="photo has-cut fuse l-fuse">
+      <img class="fuse-img" src="assets/img2/erzhong.jpg" alt="南昌二中校園">
       <img class="cut" src="assets/cutout/erzhong.png" alt="">
       <div class="tone"></div>
       <div class="cap">南昌二中校園 · 資料圖片</div>
@@ -1552,8 +1581,8 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <div class="scanline" style="animation-delay:3.4s"></div>
   <div class="grain"></div><div class="vig"></div>
   <div class="site">
-    <div class="photo has-cut">
-      <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
+    <div class="photo has-cut fuse r-fuse">
+      <img class="fuse-img" src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
       <img class="cut" src="assets/cutout/planning.png" alt="">
       <div class="tone"></div>
       <div class="cap">規劃展示中心 · 城市沙盤</div>
@@ -1592,28 +1621,29 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 <section class="slide s-party" data-theme="party" data-trans="starBurst" data-accent="#B23127" data-section="貳 · 五境巡禮">
   <div class="bg"></div>
   <div class="deco">
-    <div class="rays spin" style="right:-8%;top:-8%;width:92vmax;height:92vmax;color:rgba(178,49,39,.18)"></div>    <svg class="dy" style="left:3%;top:4%;width:min(13vw,160px);height:auto;color:var(--gold);opacity:.34" viewBox="0 0 120 180"><use href="#knot"/></svg>
-    <svg class="dy-s" style="right:4%;bottom:8%;width:min(13vw,160px);height:auto;color:var(--cinnabar);opacity:.32" viewBox="0 0 120 180"><use href="#knot"/></svg>
-    <svg class="drift" style="left:-4%;top:44%;width:min(32vw,440px);height:auto;color:var(--gold-d);opacity:.22" viewBox="0 0 600 150"><use href="#vine"/></svg>
-    <svg style="right:-2%;top:6%;width:min(15vw,200px);height:auto;color:var(--cinnabar);opacity:.26" viewBox="0 0 300 150"><use href="#clouds"/></svg>
-    <svg style="left:4%;bottom:4%;width:min(11vw,140px);height:auto;color:var(--gold);opacity:.28" viewBox="0 0 200 200"><use href="#lotus"/></svg>
+    <!-- 裝飾集中於左側文字區，不覆蓋右側照片 -->
+    <div class="rays spin" style="left:-24%;top:-16%;width:82vmax;height:82vmax;color:rgba(178,49,39,.13)"></div>
+    <svg class="dy" style="left:3%;top:3%;width:min(12vw,150px);height:auto;color:var(--gold);opacity:.34" viewBox="0 0 120 180"><use href="#knot"/></svg>
+    <svg class="dy-s" style="left:4%;bottom:6%;width:min(12vw,150px);height:auto;color:var(--cinnabar);opacity:.30" viewBox="0 0 120 180"><use href="#knot"/></svg>
+    <svg class="drift" style="left:-3%;top:46%;width:min(28vw,380px);height:auto;color:var(--gold-d);opacity:.18" viewBox="0 0 600 150"><use href="#vine"/></svg>
+    <svg style="left:2%;top:2%;width:min(14vw,180px);height:auto;color:var(--cinnabar);opacity:.24" viewBox="0 0 300 150"><use href="#clouds"/></svg>
 
-    <svg style="right:-4%;bottom:-2%;width:min(42vw,560px);height:auto;color:var(--cinnabar-d);opacity:.18" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
-    <svg class="dy" style="right:3%;top:5%;width:min(20vw,270px);height:auto;color:var(--cinnabar);opacity:.38" viewBox="0 0 200 140"><use href="#flag"/></svg>
-    <svg class="tw" style="right:9%;top:12%;width:22px;height:22px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
-    <svg class="drift" style="left:2%;top:6%;width:min(15vw,210px);height:auto;color:var(--gold);opacity:.34" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
+    <svg style="left:-2%;bottom:-2%;width:min(36vw,480px);height:auto;color:var(--cinnabar-d);opacity:.16" viewBox="0 0 400 100" preserveAspectRatio="none"><use href="#wall"/></svg>
+    <svg class="dy" style="left:2%;top:5%;width:min(18vw,240px);height:auto;color:var(--cinnabar);opacity:.34" viewBox="0 0 200 140"><use href="#flag"/></svg>
+    <svg class="tw" style="left:30%;top:10%;width:20px;height:20px;color:var(--gold)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="tw" style="left:38%;top:16%;width:12px;height:12px;color:var(--cinnabar);animation-delay:1.2s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
+    <svg class="drift" style="left:1%;top:20%;width:min(14vw,190px);height:auto;color:var(--gold);opacity:.30" viewBox="0 0 120 70"><use href="#ruyi"/></svg>
   </div>
   <div class="grain"></div><div class="vig"></div>
-  <div class="site">
-    <div class="photo has-cut">
-      <img src="assets/img2/military.jpg" alt="南昌軍事主題公園">
+  <div class="site rev">
+    <div class="photo has-cut fuse l-fuse">
+      <img class="fuse-img" src="assets/img2/military.jpg" alt="南昌軍事主題公園">
       <img class="cut" src="assets/cutout/military.png" alt="">
       <div class="tone"></div>
       <div class="cap">軍事主題公園 · 紅旗雕塑</div>
-      <div class="frame"></div>
       <div class="seal">八一<br>軍魂</div>
     </div>
-    <div class="body">
+    <div class="body mil-body">
       <div class="site-idx" data-anim>
         <span class="n">05 / 05</span><i class="bar"></i><span class="cat">國防教育與國家安全</span>
       </div>
@@ -1971,7 +2001,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   <div class="inner">
     <div class="end-wrap">
       <div class="eyebrow" data-anim>Thanks for Watching</div>
-      <h2 class="end-t" data-anim style="--d:120">贛<em>韻</em>今朝</h2>
+      <h2 class="end-t" data-anim style="--d:120">江西<em>南昌</em></h2>
       <p data-anim style="--d:240;max-width:38ch">
         樂善堂梁銶琚書院 · 2026–2027 年度中五級<br>
         公民與社會發展科內地考察專題研習
@@ -1982,7 +2012,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
       <div class="hint" data-anim style="--d:440;margin-top:18px"><span class="arrow" style="animation-direction:reverse">←</span> 按 ← 回到上一頁</div>
     </div>
   </div>
-  <div class="seal">贛韻<br>今朝</div>
+  <div class="seal">江西<br>南昌</div>
 </section>
 
 </main>
