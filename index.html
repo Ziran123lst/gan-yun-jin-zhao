@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>江西南昌｜國防歷史與城市發展考察專題研習</title>
-<meta name="description" content="樂善堂梁銶琚書院 2026–2027 中五級公民與社會發展科內地考察專題研習簡報：滕王閣、南昌軍事主題公園、方大特鋼、南昌二中中加班、南昌市規劃展示中心。">
+<meta name="description" content="樂善堂梁銶琚書院 2026–2027 中五級公民與社會發展科內地考察專題研習簡報：滕王閣、南昌市規劃展示中心、南昌軍事主題公園、方大特鋼、南昌二中中加班。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23B23127'/><text x='50' y='72' font-size='62' text-anchor='middle' fill='%23F6E7BE' font-family='serif'>贛</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -467,6 +467,71 @@ strong{color:var(--cinnabar);font-weight:600}
   animation:scanY 7s linear infinite}
 @keyframes scanY{0%{top:8%;opacity:0}12%{opacity:.55}88%{opacity:.55}100%{top:92%;opacity:0}}
 
+/* ───────── 10-B · 界畫 · 一江兩岸（規劃展示中心） ───────── */
+/* 以界畫細筆勾城、青綠寫江、赭石題簽，將現代沙盤納入中國長卷 */
+.s-jie{
+  background:
+    radial-gradient(58% 46% at 80% 4%,rgba(190,138,63,.15),transparent 62%),
+    radial-gradient(54% 44% at 2% 98%,rgba(62,110,122,.13),transparent 64%),
+    linear-gradient(168deg,#FCF7EA 0%,#F9F0DD 46%,#F3E6CE 100%);
+  color:#2B2318}
+.s-jie .deco{z-index:2}
+.s-jie .site{z-index:3}
+.s-jie .grain{opacity:.22}
+.s-jie .vig{background:radial-gradient(120% 100% at 50% 42%,transparent 52%,rgba(110,74,44,.16) 100%)}
+
+/* 立軸裝裱：照片留出綾邊，左側題簽，下方題跋 */
+.s-jie .site .photo{
+  padding:clamp(24px,3vh,34px) clamp(16px,1.7vw,24px) clamp(46px,5.4vh,62px) clamp(48px,4.4vw,72px);
+  background:linear-gradient(90deg,rgba(190,138,63,.06),rgba(255,255,255,.20) 56%,rgba(190,138,63,.05));
+  border-right:1px solid rgba(140,98,36,.22)}
+.s-jie .site .photo img{filter:saturate(.96) contrast(1.04) sepia(.05);
+  border:1px solid rgba(140,98,36,.6);box-shadow:0 16px 38px rgba(80,50,24,.24)}
+.s-jie .site .photo::after{content:"";position:absolute;z-index:2;pointer-events:none;
+  inset:clamp(24px,3vh,34px) clamp(16px,1.7vw,24px) clamp(46px,5.4vh,62px) clamp(48px,4.4vw,72px);
+  box-shadow:inset 0 0 0 1px rgba(255,246,224,.26),inset 0 0 64px rgba(80,44,16,.16);
+  background:linear-gradient(202deg,rgba(255,226,176,.10),transparent 44%,rgba(60,36,12,.10))}
+.s-jie .site .photo .vttl{position:absolute;left:0;top:50%;transform:translateY(-50%);
+  width:clamp(48px,4.4vw,72px);text-align:center;z-index:4;
+  writing-mode:vertical-rl;text-orientation:upright;
+  font-family:var(--kai);font-size:clamp(16px,1.3vw,22px);letter-spacing:.3em;color:#3A2A1B}
+.s-jie .site .photo .seal{left:clamp(4px,.7vw,10px);bottom:clamp(54px,7.2vh,84px);
+  width:clamp(38px,3.2vw,48px);font-size:clamp(9px,.72vw,11px);transform:rotate(-6deg)}
+.slide.s-jie .site .photo .cap{left:clamp(48px,4.4vw,72px);right:clamp(16px,1.7vw,24px);
+  bottom:clamp(22px,2.8vh,32px);padding:0;background:none;color:#7A6448;
+  font-family:var(--kai);font-size:clamp(9.5px,.72vw,11.5px);letter-spacing:.24em;text-align:center}
+
+/* 正文：宣紙墨字 */
+.s-jie .site .body{padding-left:clamp(30px,3.4vw,58px)}
+.s-jie .site-t{color:#2B2318;font-weight:900;letter-spacing:.08em}
+.s-jie .site-t em{color:var(--cinnabar)}
+.s-jie .site-m{color:#8A5A24}
+.s-jie .site-d{color:#4A3B2C}
+.s-jie .site-idx .n,.s-jie .site-idx .bar{color:#8A5A24}
+.s-jie .site-idx .cat{color:#8C7A66}
+.s-jie .pts li{color:#4A3B2C;font-family:var(--kai)}
+.s-jie .pts li::before{border-color:#3E6E7A;background:rgba(62,110,122,.16)}
+.s-jie .goal{border-top-color:rgba(178,49,39,.22)}
+.s-jie .goal b{background:linear-gradient(150deg,#B23127,#8A2118)}
+.s-jie .goal p{color:#7A6448}
+
+/* 四格榜題：以金線分欄，如碑刻之界 */
+.jchips{display:grid;grid-template-columns:repeat(4,1fr);margin:clamp(6px,1vh,10px) 0;
+  border-top:1px solid rgba(140,98,36,.3);border-bottom:1px solid rgba(140,98,36,.3)}
+.jchip{position:relative;padding:clamp(6px,.9vh,10px) clamp(6px,.8vw,12px)}
+.jchip+.jchip::before{content:"";position:absolute;left:0;top:16%;bottom:16%;width:1px;
+  background:linear-gradient(180deg,transparent,rgba(140,98,36,.42),transparent)}
+.jchip dt{font-family:var(--sans);font-size:9px;letter-spacing:.18em;color:#8C7A66;margin-bottom:4px}
+.jchip dd{font-family:var(--serif);font-weight:700;font-size:clamp(13px,1.02vw,17px);
+  color:#8A5A24;letter-spacing:.02em}
+.jchip dd em{font-size:.66em;color:#3E6E7A;margin-left:2px;font-style:normal}
+
+/* 界畫長卷底紋 */
+.jie-wm{right:1.5%;bottom:1%;font-family:var(--serif);font-weight:900;
+  font-size:clamp(150px,20vw,300px);line-height:.8;color:transparent;
+  -webkit-text-stroke:1px rgba(140,98,36,.10);pointer-events:none;user-select:none}
+.jie-city{pointer-events:none}
+
 /* ───────── 11 · 黨風景點（軍事公園） ───────── */
 .s-party{background:
   radial-gradient(66% 58% at 88% 6%,rgba(214,64,48,.20),transparent 62%),
@@ -741,36 +806,121 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   100%{opacity:0;transform:scale(1.7)}}
 @keyframes curOpen{to{opacity:0;transform:scale(1.06)}}
 
-/* ── 城市藍圖轉場（規劃展示中心 · 沙盤線框升起 + 掃描光束） ── */
-.f-cbp{background:radial-gradient(120% 100% at 50% 42%,#0E3450 0%,#061A2C 58%,#030C16 100%)}
-.f-cbp .cbp-grid{inset:-20%;opacity:0;
-  background-image:linear-gradient(rgba(80,200,230,.22) 1px,transparent 1px),
-                   linear-gradient(90deg,rgba(80,200,230,.22) 1px,transparent 1px);
-  background-size:5.2% 6.4%;transform:perspective(780px) rotateX(62deg) scale(1.25);
-  transform-origin:50% 76%;animation:cbpGrid .7s var(--ease) .04s forwards,cbpGridOut .4s ease 1.02s forwards}
-@keyframes cbpGrid{to{opacity:.85}}
-@keyframes cbpGridOut{to{opacity:.12}}
-.f-cbp .cbp-city{left:0;right:0;bottom:20%;height:56%;opacity:.98}
-.f-cbp .cbp-city .tw{position:absolute;bottom:0;background:linear-gradient(180deg,rgba(120,224,240,.85),rgba(20,90,130,.55));
-  border:1px solid rgba(150,235,250,.85);border-bottom:0;transform:scaleY(0);transform-origin:bottom;
-  box-shadow:0 0 14px rgba(80,210,235,.35),inset 0 0 12px rgba(120,220,240,.25)}
-.f-cbp .cbp-city .tw::after{content:"";position:absolute;inset:8% 18% 12%;background:repeating-linear-gradient(0deg,transparent 0 9px,rgba(180,240,255,.35) 9px 10px)}
-@keyframes cbpTower{to{transform:scaleY(1)}}
-.f-cbp .cbp-scan{left:0;right:0;height:16%;top:-20%;opacity:0;
-  background:linear-gradient(180deg,transparent,rgba(90,220,240,.10) 40%,rgba(120,235,250,.55) 88%,rgba(200,250,255,.9) 100%);
-  box-shadow:0 0 40px rgba(110,225,245,.55);animation:cbpScan 1.08s cubic-bezier(.4,0,.6,1) .12s forwards}
-@keyframes cbpScan{0%{top:-20%;opacity:0}14%{opacity:1}86%{opacity:.9}100%{top:96%;opacity:0}}
-.f-cbp .cbp-core{left:50%;top:46%;width:min(30vw,34vh);height:min(30vw,34vh);margin:calc(min(30vw,34vh)/-2) 0 0 calc(min(30vw,34vh)/-2)}
-.f-cbp .cbp-core i{position:absolute;inset:0;border:1px solid rgba(130,225,245,.75);border-radius:50%;
-  opacity:0;animation:cbpRing 1.05s var(--ease) forwards}
-.f-cbp .cbp-core i:nth-child(2){inset:16%;border-style:dashed;animation-delay:.1s}
-.f-cbp .cbp-core i:nth-child(3){inset:32%;border-width:2px;animation-delay:.2s}
-@keyframes cbpRing{0%{opacity:0;transform:scale(.4) rotate(-40deg)}55%{opacity:.9}100%{opacity:.35;transform:scale(1) rotate(24deg)}}
-.f-cbp .cbp-cap{left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font-family:var(--kai);
-  font-size:clamp(15px,1.7vw,26px);letter-spacing:.42em;color:#DCF6FF;text-shadow:0 0 22px rgba(90,220,245,.85),0 2px 10px rgba(0,0,0,.5);
-  opacity:0;animation:cbpCap 1.15s ease forwards}
-@keyframes cbpCap{0%{opacity:0;letter-spacing:.7em}32%{opacity:1}72%{opacity:1}100%{opacity:0;letter-spacing:.5em}}
+/* ── 落霞孤鶩 · 古閣化城（滕王閣 → 規劃展示中心） ──
+   橙色天光自上方沉降；孤雁掠空、雙翼搧動；
+   滕王閣逐層分解、緩緩下墜，解體處生出萬千高樓 */
+.f-pc{overflow:hidden;background:#B0470F}
+.f-pc .pc-sky{inset:0;
+  background:linear-gradient(180deg,#FFE9C6 0%,#FFD09A 18%,#FBA35A 44%,#E2741F 70%,#B4470F 90%,#8E3208 100%);
+  opacity:0;animation:pcSkyIn .5s ease forwards}
+@keyframes pcSkyIn{to{opacity:1}}
+/* 橙色沉積帶：自天頂緩緩沉降，落至地平線 */
+.f-pc .pc-sink{left:-20%;right:-20%;top:-40%;height:48vh;
+  background:linear-gradient(180deg,transparent,rgba(206,88,22,.55) 30%,rgba(158,50,8,.68) 64%,transparent);
+  filter:blur(22px);opacity:0;animation:pcSinkBand 2.6s cubic-bezier(.35,0,.3,1) .05s forwards}
+@keyframes pcSinkBand{0%{top:-40%;opacity:0}18%{opacity:.95}70%{opacity:.72}100%{top:56%;opacity:.45}}
+.f-pc .pc-glow{left:-16%;right:-16%;top:-40%;height:78vh;
+  background:radial-gradient(52% 50% at 50% 50%,rgba(255,232,176,.95),rgba(255,158,64,.5) 44%,transparent 72%);
+  filter:blur(8px);opacity:0;
+  animation:pcGlow 2.1s cubic-bezier(.4,0,.3,1) .06s forwards}
+@keyframes pcGlow{0%{top:-46%;opacity:0}16%{opacity:.95}64%{opacity:.8}100%{top:36%;opacity:.42}}
+.f-pc .pc-glow2{left:-10%;right:-10%;top:8%;height:46vh;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(214,92,22,.55),transparent 70%);
+  filter:blur(18px);opacity:0;animation:pcGlow2 2.2s ease .2s forwards}
+@keyframes pcGlow2{0%{opacity:0;transform:translateY(-14vh)}45%{opacity:.7}100%{opacity:.55;transform:translateY(8vh)}}
+.f-pc .pc-cloud{left:-10%;right:-10%;height:9vh;border-radius:50%;
+  background:linear-gradient(90deg,transparent,rgba(255,235,198,.6),rgba(255,190,126,.36),transparent);
+  filter:blur(7px);opacity:0;animation:pcCloud 2.4s cubic-bezier(.4,0,.5,1) forwards}
+.f-pc .pc-cloud.c1{top:12%;animation-delay:.12s}
+.f-pc .pc-cloud.c2{top:30%;height:6vh;animation-delay:.24s}
+.f-pc .pc-cloud.c3{top:46%;height:4.5vh;animation-delay:.36s}
+@keyframes pcCloud{0%{opacity:0;transform:translate(4%,-6vh) scaleX(.9)}25%{opacity:.85}
+  100%{opacity:0;transform:translate(-3%,9vh) scaleX(1.12)}}
+.f-pc .pc-horizon{left:-12%;right:-12%;bottom:-10%;height:42vh;
+  background:radial-gradient(56% 100% at 50% 100%,rgba(255,214,152,.95),rgba(255,158,78,.5) 42%,transparent 76%);
+  filter:blur(7px);opacity:0;animation:pcHz 1.1s ease .1s forwards}
+@keyframes pcHz{to{opacity:.95}}
+.f-pc .pc-vig{inset:0;z-index:7;
+  background:radial-gradient(120% 96% at 50% 44%,transparent 48%,rgba(74,24,4,.38) 100%)}
 
+/* 新城：由閣身分解而出的樓宇，自上而下沉降、漸次長大 */
+.f-pc .pc-city{inset:0;z-index:3}
+.f-pc .pc-city i{position:absolute;bottom:0;transform-origin:50% 100%;
+  background:linear-gradient(180deg,#5A2A12 0%,#33170A 58%,#1F0C04 100%);
+  border-top:1px solid rgba(255,206,150,.6);
+  box-shadow:0 0 16px rgba(90,30,6,.4);
+  animation:pcTower var(--bd,.95s) cubic-bezier(.22,.7,.24,1) var(--bdl,.4s) both}
+.f-pc .pc-city i.back{background:linear-gradient(180deg,#4A2410,#2A1207 70%,#1A0A03);
+  filter:brightness(.78) saturate(.9);border-top-color:rgba(255,196,140,.32)}
+.f-pc .pc-city i.front{z-index:2}
+.f-pc .pc-city i.step{clip-path:polygon(0 100%,0 14%,22% 14%,22% 0,78% 0,78% 14%,100% 14%,100% 100%)}
+.f-pc .pc-city i.slant{clip-path:polygon(0 100%,0 11%,55% 0,100% 11%,100% 100%)}
+.f-pc .pc-city i u{position:absolute;left:50%;top:-4.6vh;width:1px;height:4.6vh;
+  background:linear-gradient(180deg,rgba(255,214,160,.7),rgba(255,214,160,.2))}
+.f-pc .pc-city i u::after{content:"";position:absolute;left:-2px;top:-3px;width:5px;height:5px;
+  border-radius:50%;background:#FFC27A;box-shadow:0 0 8px rgba(255,170,90,.9)}
+.f-pc .pc-city i::before{content:"";position:absolute;inset:7% 15% 9%;
+  background-image:repeating-linear-gradient(0deg,rgba(255,196,132,.22) 0 1px,transparent 1px 7px),
+                   repeating-linear-gradient(90deg,rgba(255,196,132,.18) 0 1px,transparent 1px 6px)}
+.f-pc .pc-city i::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(255,222,170,.95),transparent)}
+@keyframes pcTower{
+  0%{transform:translateY(5vh) scaleY(.03);opacity:0}
+  16%{opacity:1}
+  100%{transform:translateY(0) scaleY(1);opacity:1}}
+
+/* 古閣：逐層分解下墜 */
+.f-pc .pc-halo{left:50%;top:47%;width:min(52vw,620px);height:min(52vw,620px);
+  margin:calc(min(52vw,620px) / -2) 0 0 calc(min(52vw,620px) / -2);z-index:2;
+  background:radial-gradient(circle,rgba(255,214,150,.5),rgba(255,150,60,.18) 44%,transparent 68%);
+  filter:blur(6px);opacity:0;animation:pcHalo 1.6s ease .1s forwards}
+@keyframes pcHalo{0%{opacity:0;transform:scale(.7)}40%{opacity:.9}100%{opacity:.35;transform:scale(1.08)}}
+.f-pc .pc-pg{left:50%;top:50%;width:min(31vw,450px);height:auto;
+  transform:translate(-50%,-50%);transform-origin:50% 60%;z-index:4;
+  animation:pcDrop 2.6s cubic-bezier(.4,0,.34,1) .1s both;
+  filter:drop-shadow(0 18px 40px rgba(60,16,0,.35))}
+@keyframes pcDrop{
+  0%{transform:translate(-50%,-52%) scale(1);opacity:0}
+  7%{opacity:1}
+  62%{opacity:1}
+  100%{transform:translate(-50%,calc(-50% + 25vh)) scale(.9);opacity:0}}
+.f-pc .pc-pg .pg{transform-box:fill-box;transform-origin:50% 50%;
+  animation:pcTier 2.3s cubic-bezier(.42,0,.3,1) both}
+.f-pc .pg0{animation-delay:.37s;--dx:0px;--dy:16px;--rot:0deg}
+.f-pc .pg1{animation-delay:.32s;--dx:5px;--dy:54px;--rot:1.2deg}
+.f-pc .pg2{animation-delay:.27s;--dx:-6px;--dy:54px;--rot:-1.6deg}
+.f-pc .pg3{animation-delay:.22s;--dx:7px;--dy:76px;--rot:2deg}
+.f-pc .pg4{animation-delay:.17s;--dx:-8px;--dy:98px;--rot:-2.4deg}
+.f-pc .pg5{animation-delay:.12s;--dx:10px;--dy:120px;--rot:3.4deg}
+@keyframes pcTier{
+  0%{transform:none;opacity:1}
+  55%{opacity:1}
+  100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+
+/* 孤雁：近翼大而亮、遠翼小而暗，雙翼反相搧動 */
+.f-pc .pc-birdwrap{left:0;top:0;width:clamp(170px,16vw,270px);aspect-ratio:260/160;z-index:6;
+  animation:pcFly 2.2s cubic-bezier(.42,.02,.58,.98) .12s both}
+@keyframes pcFly{
+  0%{transform:translate(-18vw,17vh) scale(.76)}
+  40%{transform:translate(33vw,7.5vh) scale(1)}
+  100%{transform:translate(112vw,15.5vh) scale(.82)}}
+.f-pc .pc-bird{left:0;top:0;width:100%;height:100%;overflow:visible;
+  filter:drop-shadow(0 6px 10px rgba(80,26,0,.28))}
+.f-pc .pc-bird .bw{transform-box:fill-box}
+.f-pc .pc-bird .bw-near{transform-origin:100% 92%;animation:pcWingN .6s ease-in-out infinite}
+.f-pc .pc-bird .bw-far{transform-origin:0% 92%;animation:pcWingF .6s ease-in-out infinite}
+@keyframes pcWingN{0%,100%{transform:rotate(-22deg)}50%{transform:rotate(16deg)}}
+@keyframes pcWingF{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-12deg)}}
+.f-pc .pc-bird .bob{animation:pcBob .6s ease-in-out infinite}
+@keyframes pcBob{0%,100%{transform:translateY(1px)}50%{transform:translateY(-2px)}}
+
+/* 沉降的金塵 */
+.f-pc .pc-dust{inset:0;z-index:5}
+.f-pc .pc-dust i{position:absolute;width:3px;height:3px;border-radius:50%;
+  background:rgba(255,232,192,.95);box-shadow:0 0 8px rgba(255,190,110,.95);opacity:0;
+  animation:pcDust 2.3s linear var(--dd,0s) forwards}
+@keyframes pcDust{0%{opacity:0;transform:translate(0,-6vh)}14%{opacity:.85}
+  100%{opacity:0;transform:translate(var(--dx,0px),20vh)}}
 
 /* ── 水墨薄霧漸顯（認識城市 · 柔和自然） ── */
 .f-mist{background:linear-gradient(180deg,#F7F2E6,#EFE6D2)}
@@ -1390,7 +1540,7 @@ body.on-site .seclabel{opacity:0}
       <dl class="cover-meta" data-anim style="--d:1060">
         <div><dt>Student</dt><dd class="editable" id="stu-name" title="點擊修改">王劍鋒</dd></div>
         <div><dt>Class</dt><dd class="editable" id="stu-class" title="點擊修改">5B (23)</dd></div>
-        <div class="wide"><dt>Field Sites</dt><dd>滕王閣 · 軍事主題公園 · 方大特鋼 · 南昌二中中加班 · 規劃展示中心</dd></div>
+        <div class="wide"><dt>Field Sites</dt><dd>滕王閣 · 規劃展示中心 · 軍事主題公園 · 方大特鋼 · 南昌二中中加班</dd></div>
       </dl>
       <div class="hint" data-anim style="--d:1180"><span class="arrow">→</span> 按方向鍵或滾動滑鼠開始</div>
     </div>
@@ -1454,6 +1604,90 @@ body.on-site .seclabel{opacity:0}
   </div>
   </section>
 
+<section class="slide s-jie ph-l framed" data-theme="ink" data-trans="pagodaCity" data-accent="#A9702F" data-section="壹 · 實地考察">
+  <div class="bg"></div>
+  <div class="page-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b></div>
+
+  <div class="deco">
+    <!-- 界畫長卷：古閣、江橋、新城皆以細筆界畫勾勒 -->
+    <svg class="jie-city" style="left:47%;right:auto;bottom:0;width:56%;height:36vh;color:#3E6E7A;opacity:.22" viewBox="0 0 1000 320" preserveAspectRatio="xMaxYMax meet">
+      <g fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0 252 C56 216 112 238 162 210 C206 186 248 208 292 194 C338 178 376 210 420 216" opacity=".5"/>
+        <path d="M0 268 H1000"/>
+        <path d="M0 288 q22 -10 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0" opacity=".55"/>
+        <path d="M0 304 q22 -10 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0" opacity=".35"/>
+        <use href="#pagoda" x="34" y="98" width="136" height="170"/>
+        <path d="M196 262 v-30 h34 v30 M192 232 q21 -14 42 0 q-21 6 -42 0Z"/>
+        <path d="M236 262 v-22 h26 v22 M232 240 q17 -11 34 0 q-17 5 -34 0Z"/>
+        <path d="M292 262 V176 h30 v86 M302 176 v-12"/>
+        <path d="M330 262 V198 h24 v64"/>
+        <path d="M362 262 V148 h34 v114 M372 148 v-16 M388 148 v-16"/>
+        <path d="M404 262 V186 h26 v76"/>
+        <path d="M438 262 V120 h30 v142 M448 120 v-14"/>
+        <path d="M476 262 V206 h22 v56"/>
+        <path d="M506 262 V168 h34 v94"/>
+        <path d="M556 262 H840"/>
+        <path d="M640 262 V186 M760 262 V186" stroke-width="1.6"/>
+        <path d="M640 190 L592 254 M640 198 L612 254 M640 206 L632 254 M640 190 L688 254 M640 198 L668 254 M760 190 L712 254 M760 198 L736 254 M760 206 L752 254 M760 190 L808 254 M760 198 L784 254" opacity=".55"/>
+        <path d="M580 262 V214 h22 v48 M608 262 V200 h18 v62"/>
+        <path d="M700 262 V216 h20 v46 M726 262 V204 h18 v58"/>
+        <path d="M800 262 V196 h24 v66 M830 262 V222 h18 v40"/>
+        <path d="M856 262 V158 h32 v104 M866 158 v-14 M878 158 v-10"/>
+        <path d="M894 262 V190 h26 v72"/>
+        <path d="M926 262 V132 h30 v130 M936 132 v-16"/>
+        <path d="M962 262 V200 h24 v62"/>
+        <path d="M300 192 h14 M300 204 h14 M300 216 h14 M300 228 h14 M300 240 h14" opacity=".45"/>
+        <path d="M370 162 h18 M370 178 h18 M370 194 h18 M370 210 h18 M370 226 h18 M370 242 h18" opacity=".45"/>
+        <path d="M446 136 h14 M446 152 h14 M446 168 h14 M446 184 h14 M446 200 h14 M446 216 h14 M446 232 h14" opacity=".45"/>
+        <path d="M514 182 h18 M514 198 h18 M514 214 h18 M514 230 h18" opacity=".45"/>
+        <path d="M864 174 h16 M864 190 h16 M864 206 h16 M864 222 h16 M864 238 h16" opacity=".45"/>
+        <path d="M934 148 h14 M934 164 h14 M934 180 h14 M934 196 h14 M934 212 h14 M934 228 h14 M934 244 h14" opacity=".45"/>
+      </g>
+    </svg>
+    <span class="jie-wm" aria-hidden="true">城</span>
+    <svg style="right:2%;top:3%;width:min(19vw,250px);height:auto;color:var(--gold-d);opacity:.22" viewBox="0 0 300 150"><use href="#clouds"/></svg>
+    <svg class="dy-s" style="right:31%;top:7%;width:min(5.6vw,74px);height:auto;color:#3E6E7A;opacity:.36" viewBox="0 0 120 70"><use href="#bird"/></svg>
+    <svg class="dy-s" style="right:40%;top:12%;width:min(3.6vw,48px);height:auto;color:#3E6E7A;opacity:.28;animation-delay:-2.2s" viewBox="0 0 120 70"><use href="#bird"/></svg>
+    <svg style="left:0;right:0;bottom:0;width:100%;height:5.4vh;color:#3E6E7A;opacity:.18" viewBox="0 0 600 160" preserveAspectRatio="none"><use href="#seawave"/></svg>
+    <svg style="left:38%;bottom:0;width:62%;height:7vh;color:var(--gold-d);opacity:.16" viewBox="0 0 1200 80" preserveAspectRatio="none"><use href="#wave"/></svg>
+  </div>
+  <div class="grain"></div><div class="vig"></div>
+  <div class="site">
+    <div class="photo">
+      <span class="vttl">一江兩岸</span>
+      <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
+      <div class="cap">規劃展示中心 · 城市沙盤</div>
+      <div class="seal">豫章<br>新圖</div>
+    </div>
+    <div class="body">
+      <div class="site-idx" data-anim>
+        <span class="n">02 / 05</span><i class="bar"></i><span class="cat">城市發展與現代規劃</span>
+      </div>
+      <h2 class="site-t" data-anim style="--d:90">規劃<em>展示中心</em></h2>
+      <p class="site-m" data-anim style="--d:150">一江兩岸，豫章新圖</p>
+      <p class="site-d" data-anim style="--d:210">
+        館臨九龍湖濕地，展廳約一萬平方米，四層十五廳。核心展品為按 1:2700 比例製作的「水晶數字總規沙盤」，以聲光聯動演示市域格局；並展出首部「多規合一」的《南昌市國土空間總體規劃（2021—2035 年）》。
+      </p>
+      <dl class="jchips" data-anim style="--d:270">
+        <div class="jchip"><dt>展廳面積</dt><dd>1<em>萬㎡</em></dd></div>
+        <div class="jchip"><dt>主題展廳</dt><dd>15<em>個</em></dd></div>
+        <div class="jchip"><dt>沙盤比例</dt><dd>1:2700</dd></div>
+        <div class="jchip"><dt>總規年期</dt><dd>2021–35</dd></div>
+      </dl>
+      <ul class="pts" data-anim style="--d:330">
+        <li>水晶沙盤以聲光聯動演示，贛江兩岸格局盡收眼底。</li>
+        <li>由單核老城跨越贛江，讀懂「一江兩岸」的城市演化。</li>
+        <li>海綿城市、軌道交通與生態廊道，皆是現代治理的筆墨。</li>
+        <li>首部「多規合一」總規，把生態、保育與發展納入同一張圖。</li>
+      </ul>
+      <div class="goal" data-anim style="--d:390">
+        <b>思</b>
+        <p>城市規劃不只是畫圖，而是把「還江於民」、濕地保護與產業佈局放在同一張藍圖上權衡——這正是治理能力的體現。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="slide s-party ph-r framed" data-theme="party" data-trans="militaryFlag" data-accent="#B23127" data-section="壹 · 實地考察">
   <div class="bg"></div>
   <div class="page-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b></div>
@@ -1481,7 +1715,7 @@ body.on-site .seclabel{opacity:0}
     </div>
     <div class="body mil-body">
       <div class="site-idx" data-anim>
-        <span class="n">02 / 05</span><i class="bar"></i><span class="cat">國防教育與國家安全</span>
+        <span class="n">03 / 05</span><i class="bar"></i><span class="cat">國防教育與國家安全</span>
       </div>
       <h2 class="site-t" data-anim style="--d:90">軍事<em>主題公園</em></h2>
       <p class="site-m" data-anim style="--d:150">強國必須強軍，軍強才能國安</p>
@@ -1545,7 +1779,7 @@ body.on-site .seclabel{opacity:0}
     </div>
     <div class="body">
       <div class="site-idx" data-anim>
-        <span class="n">03 / 05</span><i class="bar"></i><span class="cat">內地現代企業考察</span>
+        <span class="n">04 / 05</span><i class="bar"></i><span class="cat">內地現代企業考察</span>
       </div>
       <h2 class="site-t" data-anim style="--d:90">方大<em>特鋼</em></h2>
       <p class="site-m" data-anim style="--d:150">鋼鐵叢林與生態花園的極致共生</p>
@@ -1607,7 +1841,7 @@ body.on-site .seclabel{opacity:0}
     </div>
     <div class="body">
       <div class="site-idx" data-anim>
-        <span class="n">04 / 05</span><i class="bar"></i><span class="cat">兩地學校交流參訪</span>
+        <span class="n">05 / 05</span><i class="bar"></i><span class="cat">兩地學校交流參訪</span>
       </div>
       <h2 class="site-t" data-anim style="--d:90">南昌<em>二中</em></h2>
       <p class="site-m" data-anim style="--d:150">百年樹人，青春跨越山海</p>
@@ -1629,67 +1863,6 @@ body.on-site .seclabel{opacity:0}
       <div class="goal" data-anim style="--d:390">
         <b>思</b>
         <p>這也讓我思考香港年青人在大灣區與內地的發展機遇：兩地青年可以優勢互補，內地廣闊的產業與國際化的教育，正為年輕人提供多元出路。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="slide s-glass ph-l" data-theme="glass" data-trans="cityBlueprint" data-accent="#45D9E0" data-section="壹 · 實地考察"
-  style="--glow:#00BFA5;--glow-soft:#5FE6D0;--glow-d:#00897B;--gl1:rgba(0,191,165,.22);--gl2:rgba(255,120,180,.20);--gl3:rgba(238,250,248,.6)">
-  <div class="bg">
-    <img src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
-    <div class="tint"></div>
-  </div>
-  <div class="blob" style="right:-10%;bottom:-22%;width:54vw;height:54vw;background:radial-gradient(circle,rgba(0,191,165,.30),transparent 66%)"></div>
-  <div class="blob" style="left:-8%;top:-16%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(255,120,180,.28),transparent 68%)"></div>
-  <div class="blob" style="right:28%;top:4%;width:24vw;height:24vw;background:radial-gradient(circle,rgba(255,214,64,.26),transparent 66%)"></div>
-  <div class="deco">    <svg class="neon-ray" style="left:-14%;top:-20%;width:70vw;height:auto;opacity:.30;transform:scaleX(-1)" viewBox="0 0 800 600"><use href="#streaks"/></svg>
-    <svg class="neon-ray" style="right:-16%;bottom:-24%;width:64vw;height:auto;opacity:.26;transform:rotate(180deg)" viewBox="0 0 800 600"><use href="#streaks"/></svg>
-    <svg class="breathe" style="left:22%;bottom:6%;width:36vw;height:auto;opacity:.55" viewBox="0 0 400 400"><use href="#bokeh"/></svg>
-    <svg class="hexfield" style="left:-4%;top:-6%;width:42vw;height:58vh;color:#00BFA5;opacity:.30" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice"><rect width="300" height="300" fill="url(#hexdense)"/></svg>
-
-    <svg class="hexfield" style="right:-2%;top:-6%;width:48vw;height:72vh;color:#00BFA5;opacity:.36" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice"><rect width="300" height="300" fill="url(#hex)"/></svg>
-    <svg class="neon-ray" style="right:-10%;top:-16%;width:56vw;height:auto;color:#00BFA5;opacity:.52;transform:scaleX(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
-    <svg class="neon-ray" style="left:-12%;bottom:-20%;width:46vw;height:auto;color:#FF78B4;opacity:.4;transform:rotate(180deg)" viewBox="0 0 400 400"><use href="#neon"/></svg>
-    <svg class="neon-ray" style="right:20%;bottom:-22%;width:32vw;height:auto;color:#FFD640;opacity:.26;transform:scaleY(-1)" viewBox="0 0 400 400"><use href="#neon"/></svg>
-    <svg class="wire" style="left:0;right:0;bottom:0;width:100%;height:26vh;color:#00897B;opacity:.30" viewBox="0 0 640 200" preserveAspectRatio="none"><use href="#city"/></svg>
-    <svg class="tw" style="left:14%;top:24%;width:7px;height:7px;color:var(--glow-d)" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
-    <svg class="tw" style="left:26%;top:62%;width:5px;height:5px;color:#FF78B4;animation-delay:1.7s" viewBox="0 0 100 100" fill="currentColor"><use href="#star5"/></svg>
-  </div>
-  <div class="scanline" style="animation-delay:3.4s"></div>
-  <div class="grain"></div><div class="vig"></div>
-  <div class="site">
-    <div class="photo has-cut diag diag-l">
-      <img class="fuse-img" src="assets/img2/planning.jpg" alt="規劃展示中心城市沙盤">
-      <img class="cut" src="assets/cutout/planning.png" alt="">
-      <div class="tone"></div>
-      <div class="cap">規劃展示中心 · 城市沙盤</div>
-      <div class="seal">一江<br>兩岸</div>
-    </div>
-    <div class="body">
-      <div class="site-idx" data-anim>
-        <span class="n">05 / 05</span><i class="bar"></i><span class="cat">城市發展與現代規劃</span>
-      </div>
-      <h2 class="site-t" data-anim style="--d:90">規劃<em>展示中心</em></h2>
-      <p class="site-m" data-anim style="--d:150">俯瞰一江兩岸，解碼現代都會演化</p>
-      <p class="site-d" data-anim style="--d:210">
-        位於紅谷灘區九龍湖濕地公園旁，展廳面積約 1 萬平方米，共四層、15 個主題展廳。核心展品為按 1:2700 比例呈現市域模型的水晶數字總規沙盤，並展示首部「多規合一」的《南昌市國土空間總體規劃（2021—2035 年）》。
-      </p>
-      <div class="gchips" data-anim style="--d:270;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0">
-        <div class="gchip"><dt>展廳面積</dt><dd>1<em>萬㎡</em></dd></div>
-        <div class="gchip"><dt>主題展廳</dt><dd>15<em>個</em></dd></div>
-        <div class="gchip"><dt>沙盤比例</dt><dd>1:2700</dd></div>
-        <div class="gchip"><dt>總規年期</dt><dd>2021–35</dd></div>
-      </div>
-      <ul class="pts" data-anim style="--d:330">
-        <li>水晶數字總規沙盤以聲光聯動演示，格局恢弘震撼。</li>
-        <li>追溯由單核老城跨越贛江、形成「一江兩岸」的演化。</li>
-        <li>海綿城市、軌道交通與生態廊道，理解現代城市治理。</li>
-        <li>首部「多規合一」總規，把生態、保育與發展納入同一張圖。</li>
-      </ul>
-      <div class="goal" data-anim style="--d:390">
-        <b>思</b>
-        <p>城市規劃不只是畫圖，而是把「還江於民」、濕地保護與產業佈局放在同一張藍圖上權衡——這正是治理能力的體現。</p>
       </div>
     </div>
   </div>
@@ -2021,7 +2194,7 @@ body.on-site .seclabel{opacity:0}
         公民與社會發展科內地考察專題研習
       </p>
       <div class="end-list" data-anim style="--d:340">
-        <span>滕王閣</span><span>軍事主題公園</span><span>方大特鋼</span><span>南昌二中中加班</span><span>規劃展示中心</span>
+        <span>滕王閣</span><span>規劃展示中心</span><span>軍事主題公園</span><span>方大特鋼</span><span>南昌二中中加班</span>
       </div>
       <div class="hint" data-anim style="--d:440;margin-top:18px"><span class="arrow" style="animation-direction:reverse">←</span> 按 ← 回到上一頁</div>
     </div>
@@ -2089,6 +2262,106 @@ var nextBtn = document.getElementById('nextBtn');
 var cur = 0, locked = false;
 totNum.textContent = String(slides.length).padStart(2,'0');
 
+/* ══════════ 古閣化城 · 轉場構件 ══════════ */
+/* 五重飛簷：以連續曲線勾出翹角，分層成組以便解體 */
+function pcRoof(cx,rw,ra,re){
+  var k=re-ra;
+  function n(v){return Math.round(v*10)/10}
+  return 'M'+n(cx)+' '+n(ra)+
+    'C'+n(cx+rw*.50)+' '+n(ra+k*.32)+' '+n(cx+rw*.86)+' '+n(re-6)+' '+n(cx+rw+13)+' '+n(re-17)+
+    'C'+n(cx+rw+4)+' '+n(re-3)+' '+n(cx+rw-2)+' '+n(re+2)+' '+n(cx+rw*.55)+' '+n(re+7)+
+    'C'+n(cx+rw*.20)+' '+n(re+10)+' '+n(cx-rw*.20)+' '+n(re+10)+' '+n(cx-rw*.55)+' '+n(re+7)+
+    'C'+n(cx-rw+2)+' '+n(re+2)+' '+n(cx-rw-4)+' '+n(re-3)+' '+n(cx-rw-13)+' '+n(re-17)+
+    'C'+n(cx-rw*.86)+' '+n(re-6)+' '+n(cx-rw*.50)+' '+n(ra+k*.32)+' '+n(cx)+' '+n(ra)+'Z';
+}
+function pcTierBody(cx,bw,by,bh,cols){
+  var x=cx-bw,w=bw*2,s='',i,c;
+  s+='<rect x="'+x+'" y="'+by+'" width="'+w+'" height="'+bh+'" fill="url(#pgBody)"/>';
+  var rows=bh>=44?2:1;
+  for(var r=0;r<rows;r++){
+    for(i=0;i<cols-1;i++){
+      var ww=Math.min(14,w/cols-8), wx=x+w*(i+1)/cols-ww/2, wy=by+8+r*(bh-16)/rows;
+      s+='<rect x="'+wx.toFixed(1)+'" y="'+wy.toFixed(1)+'" width="'+ww.toFixed(1)+'" height="'+(rows===2?7:9)+'" fill="#FFCE8C" opacity=".52"/>';
+    }
+  }
+  for(c=1;c<cols;c++){
+    var px=x+w*c/cols;
+    s+='<path d="M'+px.toFixed(1)+' '+(by+bh)+'V'+(by+3)+'" stroke="#F0B368" stroke-opacity=".4" stroke-width="1"/>';
+  }
+  s+='<path d="M'+(x-4)+' '+by+'H'+(x+w+4)+'" stroke="#F0B368" stroke-opacity=".45" stroke-width="1.2"/>';
+  return s;
+}
+function pcPagodaSVG(){
+  var cx=210,s='';
+  var tiers=[
+    {bw:94,by:396,bh:52,rw:146,ra:346,re:392,cols:5},
+    {bw:76,by:300,bh:50,rw:124,ra:252,re:296,cols:4},
+    {bw:60,by:214,bh:44,rw:104,ra:170,re:210,cols:4},
+    {bw:46,by:140,bh:36,rw:86,ra:100,re:136,cols:3},
+    {bw:34,by:78,bh:26,rw:70,ra:42,re:74,cols:3}
+  ];
+  s+='<g class="pg pg0">'+
+     '<path d="M60 448h300v13H60z" fill="#2A150B"/>'+
+     '<path d="M46 461h328v11H46z" fill="#24120A"/>'+
+     '<path d="M46 461h328" stroke="#F0B368" stroke-opacity=".35"/>'+
+     '<path d="M150 472h120v10H150z" fill="#1E0E06"/>'+
+     '<path d="M120 448h180" stroke="#F0B368" stroke-opacity=".4"/>'+
+     '</g>';
+  for(var i=0;i<tiers.length;i++){
+    var t=tiers[i];
+    s+='<g class="pg pg'+(i+1)+'">'+pcTierBody(cx,t.bw,t.by,t.bh,t.cols)+
+       '<path d="'+pcRoof(cx,t.rw,t.ra,t.re)+'" fill="url(#pgRoof)" stroke="#F0B368" stroke-opacity=".5" stroke-width="1.2"/>'+
+       '<path d="M'+Math.round(cx-t.rw*.9)+' '+(t.re+2)+'Q'+cx+' '+(t.re+8)+' '+(cx+t.rw*.9)+' '+(t.re+2)+'" fill="none" stroke="#F0B368" stroke-opacity=".35" stroke-width="1"/>'+
+       (i===4?'<path d="M210 44V18" stroke="#F0B368" stroke-opacity=".7" stroke-width="2"/>'+
+         '<circle cx="210" cy="14" r="4.5" fill="#F0B368" opacity=".85"/>'+
+         '<path d="M204 24h12M202 32h16" stroke="#F0B368" stroke-opacity=".55" stroke-width="1.4"/>':'')+
+       '</g>';
+  }
+  return '<svg class="pc-pg" viewBox="0 0 420 500"><defs>'+
+    '<linearGradient id="pgBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6B2E18"/><stop offset="1" stop-color="#3A1A0D"/></linearGradient>'+
+    '<linearGradient id="pgRoof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1B0C"/><stop offset="1" stop-color="#241007"/></linearGradient>'+
+    '</defs>'+s+'</svg>';
+}
+/* 樓宇：隨古閣沉降，自地面次第升起，由閣心向外長成天際線 */
+function buildPagodaCity(box){
+  var html='', i, n=22, left, w, h, dl, dur;
+  /* 遠景：低矮、偏暗，拉出景深 */
+  for(i=0;i<n;i++){
+    left = i*(99/n) + Math.random()*1.2;
+    w = 1.4 + Math.random()*2.1;
+    h = 3 + Math.random()*9;
+    dl = .42 + Math.abs(left-50)/50*.62 + Math.random()*.18;
+    dur = .92 + Math.random()*.26;
+    html += '<i class="b back" style="left:'+left.toFixed(2)+'%;width:'+w.toFixed(2)+'vw;height:'+h.toFixed(1)+'vh;--bd:'+dur.toFixed(2)+'s;--bdl:'+dl.toFixed(2)+'s"></i>';
+  }
+  /* 近景：高低錯落，天台、斜頂與塔尖 */
+  n=24;
+  for(i=0;i<n;i++){
+    left = .5 + i*(99/n) + (Math.random()*2-1);
+    if(left<0) left=0; if(left>98) left=98;
+    w = 1.6 + Math.random()*2.6;
+    h = 6 + Math.random()*17;
+    if(i%6===2) h += 8;
+    dl = .46 + Math.abs(left-50)/50*.62 + Math.random()*.20;
+    dur = .95 + Math.random()*.28;
+    var cls = 'b front';
+    if(i%5===0) cls += ' step';
+    if(i%7===3) cls += ' slant';
+    if(i%6===2) cls += ' tall';
+    var child = (i%6===2) ? '<u></u>' : '';
+    html += '<i class="'+cls+'" style="left:'+left.toFixed(2)+'%;width:'+w.toFixed(2)+'vw;height:'+h.toFixed(1)+'vh;--bd:'+dur.toFixed(2)+'s;--bdl:'+dl.toFixed(2)+'s">'+child+'</i>';
+  }
+  box.innerHTML = html;
+}
+/* 沉降金塵 */
+function buildPagodaDust(box){
+  var html='';
+  for(var i=0;i<30;i++){
+    html += '<i style="left:'+(6+Math.random()*88)+'%;top:'+(16+Math.random()*58)+'%;--dx:'+((Math.random()*10-5).toFixed(1))+'vw;--dd:'+(Math.random()*1.3).toFixed(2)+'s"></i>';
+  }
+  box.innerHTML = html;
+}
+
 /* ══════════ 轉場庫 · 每頁一套 ══════════ */
 var FX = {
   inkSpread: {d:1050, m:430, h:'<div class="f-ink"><span class="a"></span><span class="b"></span></div>'},
@@ -2110,7 +2383,24 @@ var FX = {
   mosaic:    {d:980, m:440, h:'<div class="f-mos"></div>'},
   gridFade:  {d:1040, m:300, h:'<div class="f-gr"><div class="veil"></div><div class="ln" style="top:22%"></div><div class="ln" style="top:40%;animation-delay:.05s"></div><div class="ln" style="top:58%;animation-delay:.1s"></div><div class="ln" style="top:76%;animation-delay:.15s"></div></div>'},
   glowRise:  {d:1120, m:480, h:'<div class="f-gw"><div class="bloom"></div></div>'},
-  cityBlueprint:{d:1460, m:800, h:'<div class="f-cbp"><div class="cbp-grid"></div><div class="cbp-city"></div><div class="cbp-scan"></div><div class="cbp-core"><i></i><i></i><i></i></div><div class="cbp-cap">城市規劃 · 願景藍圖</div></div>'}
+  pagodaCity:{d:2800, m:1400, h:'<div class="f-pc">'+
+    '<div class="pc-sky"></div><div class="pc-sink"></div><div class="pc-glow"></div><div class="pc-glow2"></div>'+
+    '<div class="pc-cloud c1"></div><div class="pc-cloud c2"></div><div class="pc-cloud c3"></div>'+
+    '<div class="pc-horizon"></div><div class="pc-halo"></div><div class="pc-city"></div>'+
+    pcPagodaSVG()+
+    '<div class="pc-birdwrap"><svg class="pc-bird" viewBox="0 0 260 160">'+
+      '<g class="bob">'+
+        '<g class="bw bw-far"><path d="M140 76 C152 58 168 42 186 32 C202 22 218 18 234 20 C230 30 226 38 220 46 C230 44 238 48 244 54 C232 56 222 62 214 68 C222 70 228 76 232 82 C218 82 206 86 194 92 C178 98 154 96 140 86 Z" fill="#24120A"/></g>'+
+        '<path d="M34 86 C50 72 90 66 124 68 C148 69 162 76 166 84 C158 95 136 100 110 98 C82 96 54 93 34 86 Z" fill="#3A2114" stroke="#F7B36B" stroke-opacity=".26" stroke-width=".9"/>'+
+        '<path d="M36 86 L12 76 L24 90 L10 94 L32 94 Z" fill="#3A2114"/>'+
+        '<path d="M156 82 C166 71 178 63 190 59 C197 56 203 54 209 55" fill="none" stroke="#F7B36B" stroke-opacity=".3" stroke-width="7.6" stroke-linecap="round"/>'+
+        '<path d="M156 82 C166 71 178 63 190 59 C197 56 203 54 209 55" fill="none" stroke="#3A2114" stroke-width="6" stroke-linecap="round"/>'+
+        '<ellipse cx="212" cy="54" rx="6.6" ry="5" fill="#3A2114"/>'+
+        '<path d="M218 53 L236 57 L218 60 Z" fill="#2E180D"/>'+
+        '<circle cx="214" cy="52" r="1.1" fill="#FFD9A0"/>'+
+        '<g class="bw bw-near"><path d="M126 78 C112 58 96 40 78 28 C62 18 46 14 30 14 C34 24 38 32 44 40 C34 38 26 42 20 48 C32 50 42 56 50 62 C42 64 36 70 32 76 C46 76 58 80 70 86 C86 92 110 92 126 78 Z" fill="#5A3219" stroke="#F7B36B" stroke-opacity=".2" stroke-width=".9"/></g>'+
+      '</g></svg></div>'+
+    '<div class="pc-dust"></div><div class="pc-vig"></div></div>'}
 };
 
 /* 拼貼格 / 光點：動態生成 */
@@ -2130,19 +2420,6 @@ function buildSparks(box){
   }
   box.insertAdjacentHTML('beforeend', html);
 }
-/* 城市天際線線框：動態生成高低錯落的樓宇 */
-function buildCity(box){
-  var html='', n=26;
-  for(var i=0;i<n;i++){
-    var w = 2.2 + Math.random()*3.4;
-    var h = 16 + Math.random()*66;
-    var left = i*(100/n) + .4;
-    var dl = .18 + Math.random()*.42;
-    html += '<div class="tw" style="left:'+left.toFixed(2)+'%;width:'+w.toFixed(2)+'%;height:'+h.toFixed(1)+'%;animation:cbpTower .62s cubic-bezier(.2,.75,.25,1) '+dl.toFixed(2)+'s both"></div>';
-  }
-  box.innerHTML = html;
-}
-
 var fxLayer = document.createElement('div');
 fxLayer.className = 'fx';
 document.body.appendChild(fxLayer);
@@ -2183,7 +2460,7 @@ function go(n){
   fxLayer.classList.remove('fade-out');
   if(cfg === FX.mosaic){ buildMosaic(fxLayer.querySelector('.f-mos')); }
   if(cfg === FX.glowRise){ buildSparks(fxLayer.querySelector('.f-gw')); }
-  if(cfg === FX.cityBlueprint){ buildCity(fxLayer.querySelector('.cbp-city')); }
+  if(cfg === FX.pagodaCity){ buildPagodaCity(fxLayer.querySelector('.pc-city')); buildPagodaDust(fxLayer.querySelector('.pc-dust')); }
 
   /* 統一遍隱：轉場尾段整層淡出，讓畫面銜接順滑 */
   window.setTimeout(function(){ fxLayer.classList.add('fade-out'); }, Math.max(0, cfg.d - 260));
@@ -2358,8 +2635,8 @@ var hash = parseInt((location.hash||'').replace('#',''),10);
 if(hash >= 1 && hash <= slides.length) start = hash - 1;
 slides.forEach(function(s,i){ s.classList.toggle('on', i===start); });
 cur = start;
-paint(cur);
-})();
+paint(cur);})();
+
 </script>
 </body>
 </html>
