@@ -317,7 +317,7 @@ strong{color:var(--cinnabar);font-weight:600}
   font-size:clamp(56px,6.2vw,108px);margin-top:2px}
 .site-m{font-family:var(--kai);font-size:clamp(12px,.92vw,16px);letter-spacing:.08em;
   color:var(--gold-d);line-height:1.7}
-.site-d{font-size:clamp(11.6px,.8vw,14.2px);line-height:1.95;margin-top:2px}
+.site-d{font-size:clamp(12.8px,.88vw,15.6px);line-height:1.88;margin-top:2px}
 .mets{display:flex;gap:clamp(10px,1.6vw,26px);flex-wrap:wrap;margin:clamp(4px,.7vh,9px) 0;
   padding:clamp(8px,1.2vh,14px) 0;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
 .met dt{font-family:var(--sans);font-size:9.5px;letter-spacing:.2em;color:var(--muted);margin-bottom:3px}
@@ -1188,12 +1188,13 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 .kicker{font-family:var(--display);font-size:clamp(11px,.8vw,13.5px);font-weight:500;letter-spacing:.14em}
 .site-idx .n{font-family:var(--display);font-size:clamp(12px,.92vw,15px);letter-spacing:.14em}
 .cover-meta dt{font-family:var(--display);letter-spacing:.2em}
+/* 所有景點頁「地點名字」統一宋體（serif），其餘字距／字重／字號照原樣 */
 .site-t{font-family:var(--serif)}
-.s-ink .site-t{font-family:var(--kai);font-weight:700;letter-spacing:.1em}
+.s-ink .site-t{font-family:var(--serif);font-weight:700;letter-spacing:.1em}
 .s-party .site-t{font-family:var(--serif);font-weight:900;letter-spacing:.12em}
-.s-glass .site-t{font-family:var(--sans);font-weight:700;letter-spacing:.03em}
-/* 毛筆行楷：滕王閣、軍事主題公園標題放大並改用書法字 */
-.site-t.maobi-t{font-family:var(--maobi);font-weight:700;letter-spacing:.06em;
+.s-glass .site-t{font-family:var(--serif);font-weight:700;letter-spacing:.03em}
+/* 滕王閣、軍事主題公園標題沿用放大字號，字體改宋體 */
+.site-t.maobi-t{font-family:var(--serif);font-weight:700;letter-spacing:.06em;
   line-height:1.16;font-size:clamp(88px,10vw,176px)}
 .site-t.maobi-t em{font-family:inherit;font-weight:inherit;font-style:normal}
 /* 軍事主題公園：6 字單行，避免換行 */
