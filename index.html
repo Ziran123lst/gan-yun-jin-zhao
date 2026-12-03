@@ -73,6 +73,8 @@ svg{display:block}
 .slide.out-l{opacity:0;transform:scale(1.04) translateX(-2%)}
 .slide.out-r{opacity:0;transform:scale(1.04) translateX(2%)}
 .slide.out-z{opacity:0;transform:scale(.94)}
+/* 日落轉場：換頁在遮罩下瞬間就位，避免與遮罩淡出叠加出現亮度塌陷 */
+.slide.no-fade{transition:none!important}
 
 /* 背景層（每頁自帶） */
 .bg{position:absolute;inset:0;z-index:0;overflow:hidden}
@@ -704,6 +706,8 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
    ══════════════════════════════════════════════════════════════ */
 .fx{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;transition:opacity .25s ease}
 .fx.fade-out{opacity:0}
+/* 日落轉場：更平滑的長淡出，讓夜景城市缓缓溶入下一页 */
+.fx.pc-fade{transition:opacity .46s cubic-bezier(.45,0,.25,1)}
 .fx>*,.fx div,.fx span,.fx svg,.fx path{position:absolute}
 .fx>*{inset:0}
 
@@ -2493,20 +2497,23 @@ function go(n){
   var cfg = FX[tgt.getAttribute('data-trans')] || FX.inkSpread;
 
   /* 建構轉場層 */
+  var isPC = (cfg === FX.pagodaCity);
   fxLayer.innerHTML = cfg.h;
   fxLayer.classList.remove('fade-out');
+  fxLayer.classList.toggle('pc-fade', isPC);
   if(cfg === FX.mosaic){ buildMosaic(fxLayer.querySelector('.f-mos')); }
   if(cfg === FX.glowRise){ buildSparks(fxLayer.querySelector('.f-gw')); }
-  if(cfg === FX.pagodaCity){ buildPagodaCity(fxLayer.querySelector('.pc-city')); buildPagodaShards(fxLayer.querySelector('.pc-frag')); buildPagodaDust(fxLayer.querySelector('.pc-dust')); }
+  if(isPC){ buildPagodaCity(fxLayer.querySelector('.pc-city')); buildPagodaShards(fxLayer.querySelector('.pc-frag')); buildPagodaDust(fxLayer.querySelector('.pc-dust')); }
 
-  /* 統一遍隱：轉場尾段整層淡出，讓畫面銜接順滑 */
-  window.setTimeout(function(){ fxLayer.classList.add('fade-out'); }, Math.max(0, cfg.d - 260));
+  /* 統一遍隱：尾段整層淡出。日落轉場提前並拉長淡出，讓夜景缓缓溶入下一页 */
+  window.setTimeout(function(){ fxLayer.classList.add('fade-out'); }, Math.max(0, cfg.d - (isPC ? 460 : 260)));
 
-  /* 中點換頁 */
+  /* 中點換頁：日落轉場讓新頁在遮罩下瞬間就位，避免與淡出叠加造成亮度塌陷 */
   window.setTimeout(function(){
     slides[cur].classList.remove('on');
     cur = n;
     var s = slides[cur];
+    if(isPC) s.classList.add('no-fade');
     void s.offsetWidth;
     s.classList.add('on');
     paint(cur);
@@ -2514,7 +2521,12 @@ function go(n){
   }, cfg.m);
 
   /* 清理 */
-  window.setTimeout(function(){ fxLayer.innerHTML=''; locked=false; }, cfg.d);
+  window.setTimeout(function(){
+    fxLayer.innerHTML='';
+    fxLayer.classList.remove('pc-fade');
+    slides[n].classList.remove('no-fade');
+    locked=false;
+  }, cfg.d);
 }
 
 function next(){ go(cur+1); }
