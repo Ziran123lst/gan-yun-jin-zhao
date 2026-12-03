@@ -11,9 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=LXGW+WenKai+TC:wght@400;700&family=Zhi+Mang+Xing&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 @font-face{
-  font-family:'ZhiMangXing';
-  src:url('assets/fonts/ZhiMangXingTC.ttf') format('truetype');
-  font-weight:400;font-style:normal;font-display:swap;
+  font-family:'WenKaiTC';
+  src:url('assets/fonts/LXGWWenKaiTC-Titles.ttf') format('truetype');
+  font-weight:400 900;font-style:normal;font-display:swap;
 }
 /* ══════════════════════════════════════════════════════════════
    江西南昌 · 一景一格 · 五處印記
@@ -38,7 +38,7 @@
   --sans:'Noto Sans TC',"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   --kai:'LXGW WenKai TC',"Kaiti TC",var(--serif);
   --xing:'Zhi Mang Xing',"Kaiti TC",var(--serif);
-  --maobi:'ZhiMangXing',"Kaiti TC",var(--serif);
+  --maobi:'WenKaiTC',"LXGW WenKai TC",var(--serif);
   --display:'Cormorant Garamond','Noto Serif TC',serif;
 
   --pad:clamp(30px,4.2vw,84px);
@@ -1118,6 +1118,7 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   .mets{gap:12px}
   .site-t{font-size:clamp(44px,12vw,60px)}
   .site-t.maobi-t{font-size:clamp(52px,14vw,88px)}
+  .s-party .site-t.maobi-t{font-size:clamp(34px,8.5vw,56px)}
   .gal{grid-template-columns:1fr}
   .gal .shot:nth-child(n+2){display:none}
   .statbar{grid-template-columns:1fr 1fr}
@@ -1192,9 +1193,11 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
 .s-party .site-t{font-family:var(--serif);font-weight:900;letter-spacing:.12em}
 .s-glass .site-t{font-family:var(--sans);font-weight:700;letter-spacing:.03em}
 /* 毛筆行楷：滕王閣、軍事主題公園標題放大並改用書法字 */
-.site-t.maobi-t{font-family:var(--maobi);font-weight:400;letter-spacing:.04em;
+.site-t.maobi-t{font-family:var(--maobi);font-weight:700;letter-spacing:.06em;
   line-height:1.16;font-size:clamp(88px,10vw,176px)}
 .site-t.maobi-t em{font-family:inherit;font-weight:inherit;font-style:normal}
+/* 軍事主題公園：6 字單行，避免換行 */
+.s-party .site-t.maobi-t{font-size:clamp(68px,6.5vw,104px);letter-spacing:.02em}
 .s-ink .site-d,.s-party .site-d{font-family:var(--kai);line-height:2.02}
 .s-ink .pts li,.s-party .pts li{font-family:var(--kai);line-height:1.9}
 .mets dd{font-family:var(--serif);font-weight:700}
