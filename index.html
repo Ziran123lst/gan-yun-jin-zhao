@@ -1001,14 +1001,41 @@ body.ui-hidden .hud,body.ui-hidden .dots,body.ui-hidden .seclabel{opacity:0;poin
   34%{opacity:1;transform:scale(1.06) rotate(0)}56%{transform:scale(1) rotate(0)}
   100%{opacity:0;transform:scale(1.9) rotate(14deg)}}
 
-/* ⑨ 紅綢橫掠 */
-.f-rb{overflow:hidden}
-.f-rb svg{position:absolute;left:-8%;width:116%;top:0;height:100%}
-.f-rb path{animation:rbSweep .92s cubic-bezier(.62,.02,.3,1) forwards}
-.f-rb .p1{animation-delay:0s}
-.f-rb .p2{animation-delay:.07s}
-.f-rb .p3{animation-delay:.14s}
-@keyframes rbSweep{0%{transform:translateX(-118%)}100%{transform:translateX(118%)}}
+/* ⑨ 朱綢啟幕 · 回應探究問題入場（雙幕合攏時換頁，杜絕硬切） */
+.f-rb{overflow:hidden;background:transparent}
+.f-rb .rb-top,.f-rb .rb-bot{position:absolute;left:0;right:0;height:51%;will-change:transform}
+.f-rb .rb-top{top:0;transform-origin:50% 0;transform:scaleY(0);
+  background:linear-gradient(180deg,#6E1610 0%,#A8281E 22%,#C53A2E 62%,#8A2118 100%);
+  box-shadow:0 8px 34px rgba(66,10,4,.55);
+  animation:rbHalf 1.16s cubic-bezier(.66,0,.24,1) forwards}
+.f-rb .rb-bot{bottom:0;transform-origin:50% 100%;transform:scaleY(0);
+  background:linear-gradient(0deg,#6E1610 0%,#A8281E 22%,#C53A2E 62%,#8A2118 100%);
+  box-shadow:0 -8px 34px rgba(66,10,4,.55);
+  animation:rbHalf 1.16s cubic-bezier(.66,0,.24,1) forwards}
+.f-rb .rb-top::after,.f-rb .rb-bot::after{content:"";position:absolute;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,transparent,rgba(255,216,148,.95) 50%,transparent);
+  box-shadow:0 0 16px rgba(255,196,116,.75)}
+.f-rb .rb-top::after{bottom:0}
+.f-rb .rb-bot::after{top:0}
+.f-rb .rb-glint{position:absolute;left:0;top:0;bottom:0;width:24%;
+  background:linear-gradient(90deg,transparent,rgba(255,228,176,.30),transparent);
+  mix-blend-mode:screen;animation:rbGlint 1.16s ease-in-out forwards}
+.f-rb .rb-seal{position:absolute;left:50%;top:50%;width:132px;height:132px;margin:-66px 0 0 -66px;
+  border-radius:50%;border:2px solid rgba(255,214,140,.9);
+  background:radial-gradient(circle at 40% 35%,rgba(200,60,46,.96),rgba(110,22,16,.98));
+  box-shadow:0 0 46px rgba(255,190,110,.55),inset 0 0 22px rgba(255,200,130,.32);
+  display:flex;align-items:center;justify-content:center;
+  color:#FFE3AE;font-family:var(--serif);font-size:52px;font-weight:700;
+  text-shadow:0 2px 12px rgba(90,10,4,.6);
+  opacity:0;transform:scale(.4) rotate(-18deg);
+  animation:rbSeal 1.16s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes rbHalf{0%{transform:scaleY(0)}48%{transform:scaleY(1)}55%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes rbGlint{0%{transform:translateX(-70%)}100%{transform:translateX(520%)}}
+@keyframes rbSeal{0%{opacity:0;transform:scale(.4) rotate(-18deg)}
+  40%{opacity:0;transform:scale(.92) rotate(0)}
+  52%{opacity:1;transform:scale(1) rotate(0)}
+  70%{opacity:1;transform:scale(1) rotate(0)}
+  100%{opacity:0;transform:scale(1.22) rotate(8deg)}}
 
 /* ⑩ 三柱垂落 */
 .f-col .c{top:0;bottom:0;width:34.4%;transform:translateY(-101%);
@@ -2468,7 +2495,7 @@ var FX = {
   scanBlueprint:{d:1220, m:820, h:'<div class="f-bp"><div class="grid"></div><div class="glow"></div><div class="beam"></div><div class="out"></div></div>'},
   militaryFlag:{d:1280, m:640, h:'<div class="f-mf"><div class="flag-w"><div class="flag"></div></div><div class="glint"></div><div class="star"></div><div class="cap"><b>八一 · 軍魂</b><em>HERO CITY · NANCHANG</em></div></div>'},
   starBurst: {d:1020, m:440, h:'<div class="f-st"><div class="field"></div><div class="rays"></div><div class="star"></div></div>'},
-  ribbon:    {d:980, m:480, h:'<div class="f-rb"><svg viewBox="0 0 1400 900" preserveAspectRatio="none"><g fill="none" stroke-linecap="round"><path class="p1" d="M-120 640C160 560 380 300 700 250s520 40 820-90" stroke="#B23127" stroke-width="210" opacity=".95"/><path class="p2" d="M-120 760C200 700 420 420 760 360s540 30 800-120" stroke="#8A2118" stroke-width="120" opacity=".9"/><path class="p3" d="M-120 540C120 470 340 220 660 180s500 50 800-60" stroke="#D45C4E" stroke-width="54" opacity=".8"/></g></svg></div>'},
+  ribbon:    {d:1240, m:620, h:'<div class="f-rb"><div class="rb-top"></div><div class="rb-bot"></div><div class="rb-glint"></div><div class="rb-seal">問</div></div>'},
   columnWipe:{d:980, m:520, h:'<div class="f-col"><div class="c"></div><div class="c"></div><div class="c"></div></div>'},
   iris:      {d:960, m:90,  h:'<div class="f-iris"><div class="mask"></div><div class="ring"></div></div>'},
   flipStack: {d:980, m:70,  h:'<div class="f-flip"><div class="shade"></div><div class="leaf"></div></div>'},
@@ -2552,7 +2579,7 @@ function go(n){
     slides[cur].classList.remove('on');
     cur = n;
     var s = slides[cur];
-    if(isPC) s.classList.add('no-fade');
+    if(isPC || cfg === FX.ribbon) s.classList.add('no-fade');
     void s.offsetWidth;
     s.classList.add('on');
     paint(cur);
