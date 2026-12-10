@@ -1694,8 +1694,8 @@ h2,.site-t{text-shadow:0 1px 0 rgba(255,255,255,.65)}
 
     <div>
       <dl class="cover-meta" data-anim style="--d:1060">
-        <div><dt>Student</dt><dd class="editable is-empty" id="stu-name" title="點擊修改">姓名</dd></div>
-        <div><dt>Class</dt><dd class="editable is-empty" id="stu-class" title="點擊修改">班別（學號）</dd></div>
+        <div><dt>Student</dt><dd class="editable" id="stu-name" title="點擊修改">王劍鋒</dd></div>
+        <div><dt>Class</dt><dd class="editable" id="stu-class" title="點擊修改">5B (23號)</dd></div>
         <div class="wide"><dt>Field Sites</dt><dd>滕王閣 · 規劃展示中心 · 軍事主題公園 · 方大特鋼 · 南昌二中中加班</dd></div>
       </dl>
       <div class="hint" data-anim style="--d:1180"><span class="arrow">→</span> 按方向鍵或滾動滑鼠開始</div>
@@ -2863,8 +2863,8 @@ var inName = document.getElementById('inName');
 var inClass = document.getElementById('inClass');
 var inNo = document.getElementById('inNo');
 
-/* 不在原始碼裡預設任何真實姓名／班別／學號，開啟時保持空白提示 */
-var PH_NAME = '姓名', PH_CLASS = '班別（學號）';
+/* 封面預設顯示繁體姓名／班別學號，與演講稿一致 */
+var PH_NAME = '王劍鋒', PH_CLASS = '5B (23號)';
 function loadStu(){
   try{
     var d = JSON.parse(localStorage.getItem('ganyun_student') || 'null');
