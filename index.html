@@ -227,9 +227,6 @@ strong{color:var(--cinnabar);font-weight:600}
 .cover-meta dt{font-family:var(--sans);font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;
   color:var(--muted);margin-bottom:6px}
 .cover-meta dd{font-family:var(--serif);font-size:clamp(13px,1vw,17px);color:var(--ink);letter-spacing:.06em;font-weight:600}
-.cover-meta dd.editable{cursor:pointer;border-bottom:1px dashed rgba(178,49,39,.35);transition:.3s}
-.cover-meta dd.editable:hover{color:var(--cinnabar)}
-.cover-meta dd.editable.is-empty{color:var(--muted);font-family:var(--sans);font-size:.62em;letter-spacing:.14em}
 .cover .kicker{color:rgba(52,36,24,.88);padding:.62em .95em;letter-spacing:.2em;
   background:linear-gradient(180deg,rgba(253,249,241,.82),rgba(247,240,228,.7));
   border:1px solid rgba(255,255,255,.6);border-radius:2px;
@@ -1694,8 +1691,8 @@ h2,.site-t{text-shadow:0 1px 0 rgba(255,255,255,.65)}
 
     <div>
       <dl class="cover-meta" data-anim style="--d:1060">
-        <div><dt>Student</dt><dd class="editable" id="stu-name" title="點擊修改">王劍鋒</dd></div>
-        <div><dt>Class</dt><dd class="editable" id="stu-class" title="點擊修改">5B (23號)</dd></div>
+        <div><dt>Student</dt><dd id="stu-name">王劍鋒</dd></div>
+        <div><dt>Class</dt><dd id="stu-class">5B (23號)</dd></div>
         <div class="wide"><dt>Field Sites</dt><dd>滕王閣 · 規劃展示中心 · 軍事主題公園 · 方大特鋼 · 南昌二中中加班</dd></div>
       </dl>
       <div class="hint" data-anim style="--d:1180"><span class="arrow">→</span> 按方向鍵或滾動滑鼠開始</div>
@@ -2321,36 +2318,7 @@ h2,.site-t{text-shadow:0 1px 0 rgba(255,255,255,.65)}
   <button class="nav-btn" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 
-<!-- ══════════ 編輯學生資料 ══════════ -->
-<div class="modal" id="stuModal">
-  <div class="modal-card">
-    <h3>編輯呈交資料</h3>
-    <div><label for="inName">學生姓名</label><input id="inName" type="text" maxlength="12"></div>
-    <div class="modal-row">
-      <div><label for="inClass">班別</label><input id="inClass" type="text" maxlength="6"></div>
-      <div><label for="inNo">學號</label><input id="inNo" type="text" maxlength="4"></div>
-    </div>
-    <div class="modal-actions">
-      <button class="btn" id="stuCancel">取消</button>
-      <button class="btn solid" id="stuSave">儲存</button>
-    </div>
-  </div>
-</div>
-
 <style>
-.modal{position:fixed;inset:0;z-index:90;display:none;place-items:center;background:rgba(30,20,12,.42);backdrop-filter:blur(6px)}
-.modal.open{display:grid}
-.modal-card{width:min(380px,88vw);background:var(--paper);border-radius:4px;padding:26px;
-  box-shadow:0 30px 80px rgba(40,24,10,.4);border:1px solid var(--line)}
-.modal-card h3{font-family:var(--serif);font-size:16px;letter-spacing:.12em;margin-bottom:16px;color:var(--ink)}
-.modal-card label{display:block;font-size:10px;letter-spacing:.18em;color:var(--muted);margin-bottom:5px}
-.modal-card input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:2px;
-  background:rgba(255,255,255,.7);font-family:var(--serif);font-size:14px;color:var(--ink);outline:none}
-.modal-card input:focus{border-color:var(--cinnabar)}
-.modal-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
-.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
-.btn{padding:8px 18px;border-radius:2px;font-size:12px;letter-spacing:.1em;border:1px solid var(--line);color:var(--ink2)}
-.btn.solid{background:var(--cinnabar);color:#FDF3DE;border-color:var(--cinnabar)}
 
 /* ══════════ 列印 / 轉 PDF：一頁一張 16:9，所見即所印 ══════════ */
 /* ═══════════ 裝飾增補：灑金 · 回紋押邊 · 角隅 · 科技 HUD ═══════════ */
@@ -2779,8 +2747,6 @@ function prev(){ go(cur-1); }
 
 /* ══════════ 鍵盤 ══════════ */
 document.addEventListener('keydown', function(e){
-  var modal = document.getElementById('stuModal');
-  if(modal && modal.classList.contains('open')) return;
   switch(e.key){
     case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ':
       e.preventDefault(); next(); break;
@@ -2855,50 +2821,10 @@ function wake(){
 });
 wake();
 
-/* ══════════ 學生資料 ══════════ */
-var nameEl = document.getElementById('stu-name');
-var classEl = document.getElementById('stu-class');
-var modal = document.getElementById('stuModal');
-var inName = document.getElementById('inName');
-var inClass = document.getElementById('inClass');
-var inNo = document.getElementById('inNo');
-
-/* 封面預設顯示繁體姓名／班別學號，與演講稿一致 */
-var PH_NAME = '王劍鋒', PH_CLASS = '5B (23號)';
-function loadStu(){
-  try{
-    var d = JSON.parse(localStorage.getItem('ganyun_student') || 'null');
-    if(d && (d.name || d.cls || d.no)){
-      nameEl.textContent = d.name || PH_NAME;
-      classEl.textContent = (d.cls || '') + (d.no ? ' (' + d.no + ')' : '');
-      nameEl.classList.toggle('is-empty', !d.name);
-      classEl.classList.toggle('is-empty', !(d.cls || d.no));
-    }
-  }catch(e){}
-}
-function openModal(){
-  var empty = nameEl.classList.contains('is-empty');
-  var t = empty ? [] : classEl.textContent.replace(/[()]/g,'').split(/\s+/);
-  inName.value = empty ? '' : nameEl.textContent.trim();
-  inClass.value = t[0] || '';
-  inNo.value = t[1] || '';
-  modal.classList.add('open');
-  inName.focus();
-}
-nameEl.addEventListener('click', openModal);
-classEl.addEventListener('click', openModal);
-document.getElementById('stuCancel').addEventListener('click', function(){ modal.classList.remove('open'); });
-modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
-document.getElementById('stuSave').addEventListener('click', function(){
-  var d = {name: inName.value.trim(), cls: inClass.value.trim(), no: inNo.value.trim()};
-  nameEl.textContent = d.name || PH_NAME;
-  classEl.textContent = (d.cls || '') + (d.no ? ' (' + d.no + ')' : '') || PH_CLASS;
-  nameEl.classList.toggle('is-empty', !d.name);
-  classEl.classList.toggle('is-empty', !(d.cls || d.no));
-  try{ localStorage.setItem('ganyun_student', JSON.stringify(d)); }catch(e){}
-  modal.classList.remove('open');
-});
-loadStu();
+/* ══════════ 學生資料（固定，不提供改名） ══════════ */
+/* 姓名／班別學號强制固定為繁體「王劍鋒　5B (23號)」，與演講稿一致。
+   清除舊版可能殘留的 localStorage 資料，避免覆蓋封面顯示。 */
+try{ localStorage.removeItem('ganyun_student'); }catch(e){}
 
 /* ══════════ 相片上傳 ══════════ */
 window.handlePhotoUpload = function(ev, id){
